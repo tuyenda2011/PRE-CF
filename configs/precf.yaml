@@ -1,0 +1,63 @@
+# Shared zero-diagonal inductive backbone, PRE-CF validation grid, and diagnostic PEF-CF
+
+backbone:
+  embedding_dim: 64
+  learning_rate: 0.0006
+  item_regularization: 0.1
+  item_bias_regularization: 0.0001
+  item_radius: 100.0
+  history_normalization: 0.5
+  singleton_history_weight: 1.0   # users with one interaction keep their history vector
+  ranking_temperature: 1.0
+  zero_diagonal: true
+  use_short_history_training: false
+  short_context_prob: 0.0
+  max_short_len: 5
+  short_length_dist: "inverse"
+  mask_target_edges: false
+
+# Per-dataset changes to `backbone`, selected on validation (used for the paper's Games results).
+backbone_dataset_overrides:
+  amazon2023_video_games:
+    learning_rate: 0.003
+    item_regularization: 0.03
+
+precf_grid:
+  gamma: [0.5, 1.0, 2.0, 3.0, 5.0]
+  kappa: [1.0, 3.0, 10.0, 30.0]
+  user_weight: [0.0, 0.5]
+  popularity: [0.0, 0.25, 0.5, 1.0]
+
+diagnostic_pefcf:
+  embedding_dim: 64
+  learning_rate: 0.0006
+  precision_lr: 0.004
+  item_regularization: 0.1
+  item_bias_regularization: 0.0001
+  item_radius: 100.0
+  ranking_temperature: 1.0
+  fusion_mode: "bayesian"
+  precision_mode: "inductive"
+  use_diffusion: true
+  use_prior: true
+  learn_mu0: false
+  mask_isolated_diffusion: true
+  cooc_include_self: false
+  history_power: 1.0
+  init_tau0: 1.0
+  init_tau_direct: 1.0
+  init_tau_diffused: 1.0
+  uncertainty_beta: 0.0
+  learn_uncertainty_beta: false
+  short_context_prob: 0.7
+  max_short_len: 5
+  short_length_dist: "inverse"
+  mask_target_edges: true
+
+training:
+  epochs: 300
+  batch_size: 8192
+  eval_batch_size: 2048
+  patience: 0   # 0 disables early stopping: train all epochs, keep the best validation checkpoint
+  eval_every: 1
+  seeds: [42, 43, 44]

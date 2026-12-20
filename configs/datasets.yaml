@@ -1,0 +1,17 @@
+# Benchmark datasets for PRE-CF experiments
+controlled_dataset:
+  name: "amazon_electronics"
+  data_dir: "data/amazon_electronics"
+  densities: [0.25, 0.50, 0.75, 1.00]
+  density_seed: 42
+
+natural_dataset:
+  name: "amazon2023_video_games"
+  category: "Video_Games"
+  raw_dir: "data/raw_amazon2023"
+  min_rating: 4.0
+  min_user_interactions: 3
+  min_item_interactions: 5
+  max_items_criterion: 105000
+  min_short_test_users_criterion: 10000
+  seed: 42

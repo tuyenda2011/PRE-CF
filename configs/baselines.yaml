@@ -1,0 +1,26 @@
+# Validation hyperparameter grids for the four official baselines in Table 2
+# (FISM, Mult-VAE, LightGCN, LightCCF), all with embedding_dim / latent_dim = 64.
+
+fism:
+  grid:
+    - {alpha: 0.0, learning_rate: 0.01, reg_weight: 1.0e-7, loss_type: "bce", num_negatives: 4}
+    - {alpha: 0.5, learning_rate: 0.01, reg_weight: 1.0e-7, loss_type: "bce", num_negatives: 4}
+    - {alpha: 0.5, learning_rate: 0.05, reg_weight: 1.0e-7, loss_type: "bce", num_negatives: 4}
+
+multvae:
+  grid:
+    - {latent_dim: 64, hidden_dim: 256, input_dropout: 0.5, anneal_cap: 0.2, learning_rate: 0.001}
+    - {latent_dim: 64, hidden_dim: 256, input_dropout: 0.3, anneal_cap: 0.1, learning_rate: 0.001}
+    - {latent_dim: 64, hidden_dim: 256, input_dropout: 0.5, anneal_cap: 0.5, learning_rate: 0.0005}
+
+lightgcn:
+  grid:
+    - {num_layers: 1, learning_rate: 0.001, reg_weight: 0.001}
+    - {num_layers: 2, learning_rate: 0.001, reg_weight: 0.0005}
+    - {num_layers: 3, learning_rate: 0.001, reg_weight: 0.0001}
+
+lightccf:
+  grid:
+    - {num_layers: 3, ssl_weight: 5.0, temperature: 0.22, learning_rate: 0.001, reg_weight: 0.0001}
+    - {num_layers: 0, ssl_weight: 1.0, temperature: 0.28, learning_rate: 0.001, reg_weight: 0.0001}
+    - {num_layers: 0, ssl_weight: 5.0, temperature: 0.24, learning_rate: 0.001, reg_weight: 0.0001}
