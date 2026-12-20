@@ -1,0 +1,205 @@
+{
+  "num_users": 124895,
+  "num_items": 44843,
+  "num_interactions": 1072740,
+  "density": 0.00019153791836615673,
+  "mean_user_interactions": 8.589134873293567,
+  "median_user_interactions": 6.0,
+  "min_user_interactions": 5,
+  "max_user_interactions": 354,
+  "mean_item_interactions": 23.922128314341144,
+  "min_item_interactions": 5,
+  "kcore_iterations": 13,
+  "metadata_quality": {
+    "num_items": 44843,
+    "missing_or_fallback_titles": 888,
+    "missing_or_unknown_brands": 7351,
+    "generic_or_missing_categories": 0,
+    "missing_title_fraction": 0.019802421782663962,
+    "missing_brand_fraction": 0.16392748032022836,
+    "complete_metadata": 37472,
+    "partial_metadata": 7371,
+    "no_usable_text": 0,
+    "category_only_text": 868
+  },
+  "filter_ledger": {
+    "input_ratings": 1689188,
+    "positive_ratings": 1356067,
+    "removed_by_rating": 333121,
+    "removed_duplicates": 0,
+    "after_dedup": 1356067,
+    "kcore_rounds": [
+      {
+        "round": 1,
+        "before": 1356067,
+        "removed": 213614,
+        "after": 1142453
+      },
+      {
+        "round": 2,
+        "before": 1142453,
+        "removed": 42317,
+        "after": 1100136
+      },
+      {
+        "round": 3,
+        "before": 1100136,
+        "removed": 18733,
+        "after": 1081403
+      },
+      {
+        "round": 4,
+        "before": 1081403,
+        "removed": 5069,
+        "after": 1076334
+      },
+      {
+        "round": 5,
+        "before": 1076334,
+        "removed": 2288,
+        "after": 1074046
+      },
+      {
+        "round": 6,
+        "before": 1074046,
+        "removed": 766,
+        "after": 1073280
+      },
+      {
+        "round": 7,
+        "before": 1073280,
+        "removed": 360,
+        "after": 1072920
+      },
+      {
+        "round": 8,
+        "before": 1072920,
+        "removed": 88,
+        "after": 1072832
+      },
+      {
+        "round": 9,
+        "before": 1072832,
+        "removed": 68,
+        "after": 1072764
+      },
+      {
+        "round": 10,
+        "before": 1072764,
+        "removed": 16,
+        "after": 1072748
+      },
+      {
+        "round": 11,
+        "before": 1072748,
+        "removed": 4,
+        "after": 1072744
+      },
+      {
+        "round": 12,
+        "before": 1072744,
+        "removed": 4,
+        "after": 1072740
+      },
+      {
+        "round": 13,
+        "before": 1072740,
+        "removed": 0,
+        "after": 1072740
+      }
+    ],
+    "output_interactions": 1072740
+  },
+  "ingestion_ledger": {
+    "reviews": {
+      "total_lines": 1689188,
+      "blank_lines": 0,
+      "parsed_rows": 1689188,
+      "invalid_lines": 0,
+      "error_examples": []
+    },
+    "metadata": {
+      "total_lines": 498196,
+      "blank_lines": 0,
+      "parsed_rows": 498196,
+      "invalid_lines": 0,
+      "error_examples": []
+    }
+  },
+  "raw_metadata_quality": {
+    "rows": 498196,
+    "fields": {
+      "title": {
+        "column_present": true,
+        "missing_or_placeholder": 7004,
+        "null_or_blank": 7002,
+        "placeholder": 2
+      },
+      "brand": {
+        "column_present": true,
+        "missing_or_placeholder": 360234,
+        "null_or_blank": 356826,
+        "placeholder": 4570
+      },
+      "categories": {
+        "column_present": true,
+        "missing_or_placeholder": 0,
+        "null_or_blank": 0,
+        "placeholder": 0
+      }
+    }
+  },
+  "metadata_overrides": {
+    "path": "data/metadata_overrides.csv",
+    "sha256": "2a65656f4101c5fd3ca5c44c7769455597aa908be7954fcde1992d85b70c71e6",
+    "applied": 38,
+    "entries": 38
+  },
+  "metadata_resolution": {
+    "raw_meta_records": 498196,
+    "raw_meta_records_with_brand": 137962,
+    "filtered_asin_count": 44843,
+    "filtered_asin_matched": 44843,
+    "matched_items_with_brand": 22382,
+    "processed_brands_before": 22420,
+    "processed_brands_after": 37492,
+    "brand_sources": {
+      "metadata": 22382,
+      "title_fallback": 15072,
+      "missing": 7351,
+      "override": 38
+    },
+    "title_sources": {
+      "metadata": 43955,
+      "missing": 888
+    },
+    "brand_candidate_count": 3080,
+    "fallback_policy": "official_brand_frequency_ge3_or_curated_short_title_prefix_v2",
+    "short_brand_allowlist": [
+      "GE",
+      "HP",
+      "IBM",
+      "JVC",
+      "KLH",
+      "LG",
+      "RCA",
+      "WD"
+    ]
+  },
+  "train_interactions": 858192,
+  "validation_interactions": 107274,
+  "test_interactions": 107274,
+  "actual_split_ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "brand_review_queue": {
+    "path": ".tmp/data-pipeline/staging/prepare-88v4lull/brand_review_queue.csv",
+    "rows": 22423,
+    "candidate_rows": 18152,
+    "auto_fallback_rows": 15072,
+    "sample_path": ".tmp/data-pipeline/staging/prepare-88v4lull/brand_review_sample.csv",
+    "sample_rows": 300
+  }
+}

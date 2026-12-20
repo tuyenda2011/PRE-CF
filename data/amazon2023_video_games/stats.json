@@ -1,0 +1,46 @@
+{
+  "dataset_name": "amazon2023_video_games_0core",
+  "category": "Video_Games",
+  "min_rating": 4.0,
+  "min_user_interactions": 3,
+  "min_item_interactions": 5,
+  "filter_rounds": 6,
+  "raw_interactions": 4555500,
+  "positive_interactions": 3393913,
+  "filtered_interactions": 1052199,
+  "num_users": 210238,
+  "num_items": 28966,
+  "train_edges": 631723,
+  "val_edges": 210238,
+  "test_edges": 210238,
+  "mean_train_user_degree": 3.0047993226723997,
+  "median_train_user_degree": 2.0,
+  "warm_val": {
+    "total_targets": 210238,
+    "warm_targets": 209675,
+    "cold_item_targets": 563,
+    "cold_item_rate": 0.0026779174078901055,
+    "unique_cold_items": 227,
+    "users_without_train_history": 0,
+    "evaluable_users": 209675,
+    "user_coverage": 0.9973220825921099
+  },
+  "warm_test": {
+    "total_targets": 210238,
+    "warm_targets": 209202,
+    "cold_item_targets": 1036,
+    "cold_item_rate": 0.004927748551641473,
+    "unique_cold_items": 249,
+    "users_without_train_history": 0,
+    "evaluable_users": 209202,
+    "user_coverage": 0.9950722514483585
+  },
+  "warm_test_by_train_degree": {
+    "n_u==1": 96237,
+    "n_u==2": 43605,
+    "n_u<=2": 139842,
+    "3<=n_u<=5": 44743,
+    "n_u>5": 24617
+  },
+  "criteria_passed": true
+}
