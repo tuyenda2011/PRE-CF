@@ -1,0 +1,50 @@
+{
+  "started_at_utc": "2026-12-18T09:22:11.170873+00:00",
+  "model_class": "BackboneCF",
+  "dataset": "amazon_electronics",
+  "density": 0.25,
+  "density_seed": 42,
+  "seed": 42,
+  "num_users": 124895,
+  "num_items": 44843,
+  "train_edges": 214548,
+  "active_items": 44803,
+  "total_parameters": 5784747,
+  "extra_parameters": 0,
+  "config": {
+    "embedding_dim": 64,
+    "learning_rate": 0.0006,
+    "item_regularization": 0.1,
+    "item_bias_regularization": 0.0001,
+    "item_radius": 100.0,
+    "history_normalization": 0.5,
+    "singleton_history_weight": 1.0,
+    "ranking_temperature": 1.0,
+    "zero_diagonal": true,
+    "use_short_history_training": false,
+    "short_context_prob": 0.0,
+    "max_short_len": 5,
+    "short_length_dist": "inverse",
+    "mask_target_edges": false
+  },
+  "training_args": {
+    "seed": 42,
+    "epochs": 300,
+    "batch_size": 8192,
+    "patience": 0,
+    "eval_every": 1,
+    "eval_batch_size": 2048
+  },
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.14.0+cu130",
+    "cuda_version": "13.0",
+    "device": "cuda",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "gpu_name": "NVIDIA GeForce RTX 5050",
+    "gpu_total_vram_mb": 8150.6,
+    "cpu_threads": 8,
+    "cuda_tf32": true,
+    "amp_dtype": "torch.bfloat16"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "popularity_only": {
+    "row": "popularity prior only",
+    "config": {
+      "gamma": 0.0,
+      "kappa": 1.0,
+      "user_weight": 0.0,
+      "popularity": 0.25
+    },
+    "val_ndcg20_seed_mean": 0.0691521093249321,
+    "same_as_proposed": false
+  },
+  "log_count": {
+    "row": "log count (no kappa)",
+    "config": {
+      "gamma": 2.0,
+      "kappa": 1.0,
+      "user_weight": 0.0,
+      "popularity": 0.0
+    },
+    "val_ndcg20_seed_mean": 0.07566773146390915,
+    "same_as_proposed": false
+  },
+  "no_popularity": {
+    "row": "PRE-CF without popularity prior",
+    "config": {
+      "gamma": 3.0,
+      "kappa": 3.0,
+      "user_weight": 0.0,
+      "popularity": 0.0
+    },
+    "val_ndcg20_seed_mean": 0.0756838321685791,
+    "same_as_proposed": true
+  }
+}

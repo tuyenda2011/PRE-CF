@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "model": "LightCCF",
+  "config": {
+    "embedding_dim": 64,
+    "num_layers": 0,
+    "ssl_weight": 1.0,
+    "temperature": 0.28,
+    "learning_rate": 0.001,
+    "reg_weight": 0.0001
+  },
+  "protocol": [
+    "amazon_electronics",
+    0.75,
+    42,
+    124895,
+    44843,
+    "bf372a22b55d54675dd178bcfc250ca6aab3918c5b1c691b17ab87a5d8c3a35d"
+  ],
+  "seed": 44,
+  "epochs": 300,
+  "batch_size": 8192,
+  "patience": 0,
+  "eval_every": 1,
+  "eval_batch_size": 2048,
+  "device": "cuda"
+}

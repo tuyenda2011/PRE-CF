@@ -1,0 +1,37 @@
+{
+  "params": {
+    "num_layers": 2,
+    "learning_rate": 0.001,
+    "reg_weight": 0.0005
+  },
+  "trial": 1,
+  "trials": [
+    {
+      "trial": 0,
+      "params": {
+        "num_layers": 1,
+        "learning_rate": 0.001,
+        "reg_weight": 0.001
+      },
+      "val_NDCG@20": 0.041116575653911636
+    },
+    {
+      "trial": 1,
+      "params": {
+        "num_layers": 2,
+        "learning_rate": 0.001,
+        "reg_weight": 0.0005
+      },
+      "val_NDCG@20": 0.049351331015315754
+    },
+    {
+      "trial": 2,
+      "params": {
+        "num_layers": 3,
+        "learning_rate": 0.001,
+        "reg_weight": 0.0001
+      },
+      "val_NDCG@20": 0.04768745208214363
+    }
+  ]
+}

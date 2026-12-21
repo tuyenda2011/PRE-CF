@@ -1,0 +1,280 @@
+{
+  "dataset": "amazon_electronics",
+  "density": 1.0,
+  "base": "results/amazon_electronics/d100/backbone_zero_diag",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "picked": {
+    "popularity prior only": [
+      {
+        "gamma": 0.0,
+        "kappa": 1.0,
+        "user_weight": 0.0,
+        "popularity": 0.25
+      },
+      {
+        "gamma": 0.0,
+        "kappa": 1.0,
+        "user_weight": 0.0,
+        "popularity": 0.25
+      }
+    ],
+    "log count (no kappa)": [
+      {
+        "gamma": 1.0,
+        "kappa": 1.0,
+        "user_weight": 0.0,
+        "popularity": 0.0
+      },
+      {
+        "gamma": 2.0,
+        "kappa": 1.0,
+        "user_weight": 0.0,
+        "popularity": 0.0
+      }
+    ],
+    "PRE-CF without popularity prior": [
+      {
+        "gamma": 2.0,
+        "kappa": 1.0,
+        "user_weight": 0.5,
+        "popularity": 0.0
+      },
+      {
+        "gamma": 2.0,
+        "kappa": 1.0,
+        "user_weight": 0.5,
+        "popularity": 0.0
+      }
+    ],
+    "PRE-CF": [
+      {
+        "gamma": 2.0,
+        "kappa": 1.0,
+        "user_weight": 0.5,
+        "popularity": 0.0
+      },
+      {
+        "gamma": 2.0,
+        "kappa": 1.0,
+        "user_weight": 0.5,
+        "popularity": 0.0
+      }
+    ]
+  },
+  "strata": {
+    "3<=n_u<=5": {
+      "backbone": {
+        "NDCG@20": 0.03933093324303627,
+        "precf_change_pct": [
+          8.831698916395379,
+          7.75775644422146,
+          10.042198833036522
+        ]
+      },
+      "popularity prior only": {
+        "NDCG@20": 0.038965269356558606,
+        "precf_change_pct": [
+          9.853012758001364,
+          8.689223763655033,
+          11.044207179420841
+        ]
+      },
+      "log count (no kappa)": {
+        "NDCG@20": 0.0422832609554713,
+        "precf_change_pct": [
+          1.232784203960914,
+          0.7389499879093295,
+          1.761150355223348
+        ]
+      },
+      "PRE-CF without popularity prior": {
+        "NDCG@20": 0.042804522317449925,
+        "precf_change_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "PRE-CF": {
+        "NDCG@20": 0.042804522317449925,
+        "precf_change_pct": null
+      },
+      "fism [3 seeds]": {
+        "NDCG@20": 0.032100931615117956,
+        "precf_change_pct": [
+          33.34355161608799,
+          31.095742275907035,
+          35.7432744326702
+        ]
+      },
+      "multvae [3 seeds]": {
+        "NDCG@20": 0.02586969328583812,
+        "precf_change_pct": [
+          65.46204025110131,
+          62.45206812840675,
+          68.50867907364758
+        ]
+      },
+      "lightgcn [3 seeds]": {
+        "NDCG@20": 0.02732964154016984,
+        "precf_change_pct": [
+          56.62306530634399,
+          53.71408846129293,
+          59.37366417602148
+        ]
+      },
+      "lightccf [3 seeds]": {
+        "NDCG@20": 0.03630015253328825,
+        "precf_change_pct": [
+          17.918298768020286,
+          16.252315505152236,
+          19.89300601810562
+        ]
+      }
+    },
+    "n_u>5": {
+      "backbone": {
+        "NDCG@20": 0.028672395274043083,
+        "precf_change_pct": [
+          13.24411213837241,
+          11.082203366730875,
+          15.407993746889446
+        ]
+      },
+      "popularity prior only": {
+        "NDCG@20": 0.029059686623841688,
+        "precf_change_pct": [
+          11.73485813261932,
+          9.742546688657688,
+          13.549372948448067
+        ]
+      },
+      "log count (no kappa)": {
+        "NDCG@20": 0.03215613419952267,
+        "precf_change_pct": [
+          0.9754450627191567,
+          0.19634671155853375,
+          1.7969034775382382
+        ]
+      },
+      "PRE-CF without popularity prior": {
+        "NDCG@20": 0.03246979962293326,
+        "precf_change_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "PRE-CF": {
+        "NDCG@20": 0.03246979962293326,
+        "precf_change_pct": null
+      },
+      "fism [3 seeds]": {
+        "NDCG@20": 0.026398830841746535,
+        "precf_change_pct": [
+          22.997112325089134,
+          20.196087289849782,
+          25.646677636453898
+        ]
+      },
+      "multvae [3 seeds]": {
+        "NDCG@20": 0.020124197488192254,
+        "precf_change_pct": [
+          61.347053178069395,
+          56.61819809983536,
+          65.8182755687777
+        ]
+      },
+      "lightgcn [3 seeds]": {
+        "NDCG@20": 0.022546983495227768,
+        "precf_change_pct": [
+          44.009506326226436,
+          40.32735559830577,
+          47.563313197345586
+        ]
+      },
+      "lightccf [3 seeds]": {
+        "NDCG@20": 0.026412651891059083,
+        "precf_change_pct": [
+          22.93275115598891,
+          19.89910166255119,
+          26.05255176073257
+        ]
+      }
+    },
+    "all": {
+      "backbone": {
+        "NDCG@20": 0.03543544188141823,
+        "precf_change_pct": [
+          10.136567664670652,
+          9.146344169674562,
+          11.169978020776814
+        ]
+      },
+      "popularity prior only": {
+        "NDCG@20": 0.03534497126970964,
+        "precf_change_pct": [
+          10.418485312073715,
+          9.531991258864666,
+          11.34824802765007
+        ]
+      },
+      "log count (no kappa)": {
+        "NDCG@20": 0.038581992831310995,
+        "precf_change_pct": [
+          1.1543962507000405,
+          0.7510805865796412,
+          1.6085962714025914
+        ]
+      },
+      "PRE-CF without popularity prior": {
+        "NDCG@20": 0.03902738191000101,
+        "precf_change_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "PRE-CF": {
+        "NDCG@20": 0.03902738191000101,
+        "precf_change_pct": null
+      },
+      "fism [3 seeds]": {
+        "NDCG@20": 0.03001692453770753,
+        "precf_change_pct": [
+          30.01792325850858,
+          28.33591339520557,
+          31.795321414106315
+        ]
+      },
+      "multvae [3 seeds]": {
+        "NDCG@20": 0.02376982616994246,
+        "precf_change_pct": [
+          64.18875607660989,
+          61.785777532802335,
+          66.5530132147501
+        ]
+      },
+      "lightgcn [3 seeds]": {
+        "NDCG@20": 0.025581672921123486,
+        "precf_change_pct": [
+          52.559928470413034,
+          50.41992498017105,
+          54.70406890486405
+        ]
+      },
+      "lightccf [3 seeds]": {
+        "NDCG@20": 0.032686463099293475,
+        "precf_change_pct": [
+          19.39921976704967,
+          17.921816490353276,
+          21.006706414934847
+        ]
+      }
+    }
+  }
+}

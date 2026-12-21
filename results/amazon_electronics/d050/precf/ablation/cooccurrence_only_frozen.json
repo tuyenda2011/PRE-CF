@@ -1,0 +1,10 @@
+{
+  "config": {
+    "gamma": 1.0,
+    "kappa": 30.0,
+    "user_weight": 0.5,
+    "popularity": 0.01
+  },
+  "val_ndcg20": 0.023354731500148773,
+  "rule": "argmax of NDCG@20 on all validation users; no backbone"
+}

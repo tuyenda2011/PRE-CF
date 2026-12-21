@@ -1,0 +1,28 @@
+{
+  "dataset": "amazon2023_video_games",
+  "density": 1.0,
+  "density_seed": 42,
+  "train_edges": 631723,
+  "train_edge_sha256": "4705cf0d9d762f85aa08d657b0d073102b2b0fd2baa6643a301b539a2ce22293",
+  "active_items": 28714,
+  "val_cohort": {
+    "total_targets": 210238,
+    "warm_targets": 209675,
+    "cold_item_targets": 563,
+    "cold_item_rate": 0.0026779174078901055,
+    "unique_cold_items": 227,
+    "users_without_train_history": 0,
+    "evaluable_users": 209675,
+    "user_coverage": 0.9973220825921099
+  },
+  "test_cohort": {
+    "total_targets": 210238,
+    "warm_targets": 209202,
+    "cold_item_targets": 1036,
+    "cold_item_rate": 0.004927748551641473,
+    "unique_cold_items": 249,
+    "users_without_train_history": 0,
+    "evaluable_users": 209202,
+    "user_coverage": 0.9950722514483585
+  }
+}

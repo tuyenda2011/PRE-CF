@@ -1,0 +1,28 @@
+{
+  "dataset": "amazon_electronics",
+  "density": 0.25,
+  "density_seed": 42,
+  "train_edges": 214548,
+  "train_edge_sha256": "d85df9cba132ab31a0ea1a518a6d927687eed5badebe050f74e2a7c401e7a964",
+  "active_items": 44803,
+  "val_cohort": {
+    "total_targets": 107274,
+    "warm_targets": 107215,
+    "cold_item_targets": 59,
+    "cold_item_rate": 0.0005499934746536905,
+    "unique_cold_items": 29,
+    "users_without_train_history": 0,
+    "evaluable_users": 107215,
+    "user_coverage": 0.8584410905160335
+  },
+  "test_cohort": {
+    "total_targets": 107274,
+    "warm_targets": 107087,
+    "cold_item_targets": 187,
+    "cold_item_rate": 0.0017431996569532227,
+    "unique_cold_items": 38,
+    "users_without_train_history": 0,
+    "evaluable_users": 107087,
+    "user_coverage": 0.8574162296328917
+  }
+}

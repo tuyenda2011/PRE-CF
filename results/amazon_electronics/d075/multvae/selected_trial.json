@@ -1,0 +1,45 @@
+{
+  "params": {
+    "latent_dim": 64,
+    "hidden_dim": 256,
+    "input_dropout": 0.5,
+    "anneal_cap": 0.5,
+    "learning_rate": 0.0005
+  },
+  "trial": 2,
+  "trials": [
+    {
+      "trial": 0,
+      "params": {
+        "latent_dim": 64,
+        "hidden_dim": 256,
+        "input_dropout": 0.5,
+        "anneal_cap": 0.2,
+        "learning_rate": 0.001
+      },
+      "val_NDCG@20": 0.018342717538888692
+    },
+    {
+      "trial": 1,
+      "params": {
+        "latent_dim": 64,
+        "hidden_dim": 256,
+        "input_dropout": 0.3,
+        "anneal_cap": 0.1,
+        "learning_rate": 0.001
+      },
+      "val_NDCG@20": 0.018067600988668095
+    },
+    {
+      "trial": 2,
+      "params": {
+        "latent_dim": 64,
+        "hidden_dim": 256,
+        "input_dropout": 0.5,
+        "anneal_cap": 0.5,
+        "learning_rate": 0.0005
+      },
+      "val_NDCG@20": 0.019023373480205052
+    }
+  ]
+}

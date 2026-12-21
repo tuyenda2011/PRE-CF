@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "model": "LightGCN",
+  "config": {
+    "embedding_dim": 64,
+    "num_layers": 2,
+    "learning_rate": 0.001,
+    "reg_weight": 0.0005
+  },
+  "protocol": [
+    "amazon_electronics",
+    1.0,
+    42,
+    124895,
+    44843,
+    "0f5e07c1e35970ec978a4f1cff0c5b37be96060464560e31268c2a75c9aa8960"
+  ],
+  "seed": 42,
+  "epochs": 300,
+  "batch_size": 8192,
+  "patience": 0,
+  "eval_every": 1,
+  "eval_batch_size": 2048,
+  "device": "cuda"
+}

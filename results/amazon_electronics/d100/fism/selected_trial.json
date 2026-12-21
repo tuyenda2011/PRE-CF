@@ -1,0 +1,45 @@
+{
+  "params": {
+    "alpha": 0.0,
+    "learning_rate": 0.01,
+    "reg_weight": 1e-07,
+    "loss_type": "bce",
+    "num_negatives": 4
+  },
+  "trial": 0,
+  "trials": [
+    {
+      "trial": 0,
+      "params": {
+        "alpha": 0.0,
+        "learning_rate": 0.01,
+        "reg_weight": 1e-07,
+        "loss_type": "bce",
+        "num_negatives": 4
+      },
+      "val_NDCG@20": 0.030095071690603083
+    },
+    {
+      "trial": 1,
+      "params": {
+        "alpha": 0.5,
+        "learning_rate": 0.01,
+        "reg_weight": 1e-07,
+        "loss_type": "bce",
+        "num_negatives": 4
+      },
+      "val_NDCG@20": 0.02732901064946813
+    },
+    {
+      "trial": 2,
+      "params": {
+        "alpha": 0.5,
+        "learning_rate": 0.05,
+        "reg_weight": 1e-07,
+        "loss_type": "bce",
+        "num_negatives": 4
+      },
+      "val_NDCG@20": 0.029510907821281296
+    }
+  ]
+}

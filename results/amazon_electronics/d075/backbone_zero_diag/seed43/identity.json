@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "model": "BackboneCF",
+  "config": {
+    "embedding_dim": 64,
+    "learning_rate": 0.0006,
+    "item_regularization": 0.1,
+    "item_bias_regularization": 0.0001,
+    "item_radius": 100.0,
+    "history_normalization": 0.5,
+    "singleton_history_weight": 1.0,
+    "ranking_temperature": 1.0,
+    "zero_diagonal": true,
+    "use_short_history_training": false,
+    "short_context_prob": 0.0,
+    "max_short_len": 5,
+    "short_length_dist": "inverse",
+    "mask_target_edges": false
+  },
+  "protocol": [
+    "amazon_electronics",
+    0.75,
+    42,
+    124895,
+    44843,
+    "bf372a22b55d54675dd178bcfc250ca6aab3918c5b1c691b17ab87a5d8c3a35d"
+  ],
+  "seed": 43,
+  "epochs": 300,
+  "batch_size": 8192,
+  "patience": 0,
+  "eval_every": 1,
+  "eval_batch_size": 2048,
+  "device": "cuda"
+}

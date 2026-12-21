@@ -1,0 +1,45 @@
+{
+  "params": {
+    "num_layers": 3,
+    "ssl_weight": 5.0,
+    "temperature": 0.22,
+    "learning_rate": 0.001,
+    "reg_weight": 0.0001
+  },
+  "trial": 0,
+  "trials": [
+    {
+      "trial": 0,
+      "params": {
+        "num_layers": 3,
+        "ssl_weight": 5.0,
+        "temperature": 0.22,
+        "learning_rate": 0.001,
+        "reg_weight": 0.0001
+      },
+      "val_NDCG@20": 0.008263553335315105
+    },
+    {
+      "trial": 1,
+      "params": {
+        "num_layers": 0,
+        "ssl_weight": 1.0,
+        "temperature": 0.28,
+        "learning_rate": 0.001,
+        "reg_weight": 0.0001
+      },
+      "val_NDCG@20": 0.006061758191234801
+    },
+    {
+      "trial": 2,
+      "params": {
+        "num_layers": 0,
+        "ssl_weight": 5.0,
+        "temperature": 0.24,
+        "learning_rate": 0.001,
+        "reg_weight": 0.0001
+      },
+      "val_NDCG@20": 0.001723378744737867
+    }
+  ]
+}

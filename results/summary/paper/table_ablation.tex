@@ -1,0 +1,21 @@
+\begin{table}[!htb]
+\centering
+\caption{Ablation: PRE-CF with one term of Eq.~\eqref{eq:precf} removed (test NDCG@20). Best per column in bold; $^*$: same as the full model, since validation chose $\delta=0$.}
+\label{tab:ablation}
+\setlength{\tabcolsep}{2.8pt}
+\renewcommand{\arraystretch}{0.9}
+\footnotesize
+\begin{tabular}{llccccc}
+\toprule
+Variant & Removed term & Elec-25 & Elec-50 & Elec-75 & Elec-100 & Games \\
+\midrule
+\textbf{PRE-CF (full)} & none & \textbf{0.0179} & \textbf{0.0221} & \textbf{0.0264} & 0.0304 & \textbf{0.0524} \\
+\midrule
+w/o popularity prior & $\delta \log(1+c_i)$ & 0.0175 & 0.0216 & 0.0264$^*$ & 0.0304$^*$ & 0.0524$^*$ \\
+w/o shrinkage & $\kappa$, $a$, $\delta$ terms & 0.0169 & 0.0214 & 0.0262 & \textbf{0.0305} & 0.0522 \\
+w/o pair evidence & $\gamma \log(1+N_{ui}/\kappa)$ & 0.0176 & 0.0213 & 0.0247 & 0.0280 & 0.0505 \\
+w/o backbone & $\mathrm{base}(u,i)$ & 0.0175 & 0.0196 & 0.0236 & 0.0279 & 0.0459 \\
+Backbone only & $\gamma$ and $\delta$ terms & 0.0172 & 0.0207 & 0.0242 & 0.0274 & 0.0498 \\
+\bottomrule
+\end{tabular}
+\end{table}

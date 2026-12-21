@@ -1,0 +1,317 @@
+[2026-12-14 06:30:38] ==========================================================================================
+[2026-12-14 06:30:38] START RUN | model=MultVAE | dataset=amazon_electronics | d=1.0 | seed=42
+[2026-12-14 06:30:38] Environment: {'python': '3.11.18', 'torch': '2.14.1+cu130', 'cuda_version': '13.0', 'device': 'cuda', 'platform': 'Windows-10-10.0.26200-SP0', 'gpu_name': 'NVIDIA GeForce RTX 5050', 'gpu_total_vram_mb': 8150.6, 'cpu_threads': 8, 'cuda_tf32': True, 'amp_dtype': 'torch.bfloat16'}
+[2026-12-14 06:30:38] Catalog: users=124,895, items=44,843, train_edges=858,192, active_items=44,803
+[2026-12-14 06:30:38] Parameters: total_trainable=23,054,251, extra_pefcf=0
+[2026-12-14 06:30:38] Model config: {'latent_dim': 64, 'hidden_dim': 256, 'input_dropout': 0.5, 'anneal_cap': 0.2, 'total_anneal_steps': 200000, 'learning_rate': 0.001, 'weight_decay': 0.0}
+[2026-12-14 06:30:38] Training args: {'optimizer': 'Adam', 'sampling': 'shuffled_users', 'seed': 42, 'epochs': 300, 'batch_size': 8192, 'patience': 0, 'eval_every': 1, 'eval_batch_size': 2048}
+[2026-12-14 06:30:38] ==========================================================================================
+[2026-12-14 06:30:44]   [MultVAE seed42] Ep 001/300 (3.1s, total 3s) | Loss 73.5143 (rank=73.5143, pen=0.0000, g=0.32) | Val NDCG@10 0.012501 | NDCG@20 0.015545 | Recall@20 0.035200 [BEST]
+[2026-12-14 06:30:47]   [MultVAE seed42] Ep 002/300 (2.9s, total 6s) | Loss 70.8949 (rank=70.8941, pen=0.0007, g=1.63) | Val NDCG@10 0.013981 | NDCG@20 0.017844 | Recall@20 0.042802 [BEST]
+[2026-12-14 06:30:50]   [MultVAE seed42] Ep 003/300 (2.9s, total 10s) | Loss 68.2596 (rank=68.2543, pen=0.0053, g=0.96) | Val NDCG@10 0.013722 | NDCG@20 0.017823 | Recall@20 0.042326 
+[2026-12-14 06:30:54]   [MultVAE seed42] Ep 004/300 (2.9s, total 13s) | Loss 67.8616 (rank=67.8548, pen=0.0067, g=0.47) | Val NDCG@10 0.013874 | NDCG@20 0.017856 | Recall@20 0.042242 [BEST]
+[2026-12-14 06:30:57]   [MultVAE seed42] Ep 005/300 (2.9s, total 16s) | Loss 67.7055 (rank=67.6971, pen=0.0085, g=0.40) | Val NDCG@10 0.013644 | NDCG@20 0.017942 | Recall@20 0.043445 [BEST]
+[2026-12-14 06:31:00]   [MultVAE seed42] Ep 006/300 (2.9s, total 19s) | Loss 67.5926 (rank=67.5819, pen=0.0107, g=0.39) | Val NDCG@10 0.013809 | NDCG@20 0.018156 | Recall@20 0.043576 [BEST]
+[2026-12-14 06:31:03]   [MultVAE seed42] Ep 007/300 (2.9s, total 22s) | Loss 67.5006 (rank=67.4870, pen=0.0136, g=0.39) | Val NDCG@10 0.013898 | NDCG@20 0.017852 | Recall@20 0.042326 
+[2026-12-14 06:31:07]   [MultVAE seed42] Ep 008/300 (2.9s, total 26s) | Loss 67.4086 (rank=67.3909, pen=0.0177, g=0.39) | Val NDCG@10 0.014009 | NDCG@20 0.018165 | Recall@20 0.043222 [BEST]
+[2026-12-14 06:31:10]   [MultVAE seed42] Ep 009/300 (2.9s, total 29s) | Loss 67.2836 (rank=67.2607, pen=0.0229, g=0.39) | Val NDCG@10 0.013785 | NDCG@20 0.017972 | Recall@20 0.042951 
+[2026-12-14 06:31:13]   [MultVAE seed42] Ep 010/300 (2.9s, total 32s) | Loss 67.0744 (rank=67.0456, pen=0.0288, g=0.43) | Val NDCG@10 0.014012 | NDCG@20 0.017711 | Recall@20 0.041906 
+[2026-12-14 06:31:16]   [MultVAE seed42] Ep 011/300 (2.9s, total 35s) | Loss 66.6859 (rank=66.6491, pen=0.0368, g=0.42) | Val NDCG@10 0.014404 | NDCG@20 0.018121 | Recall@20 0.042363 
+[2026-12-14 06:31:19]   [MultVAE seed42] Ep 012/300 (2.9s, total 38s) | Loss 66.2030 (rank=66.1565, pen=0.0466, g=0.39) | Val NDCG@10 0.014807 | NDCG@20 0.018623 | Recall@20 0.043278 [BEST]
+[2026-12-14 06:31:22]   [MultVAE seed42] Ep 013/300 (2.9s, total 41s) | Loss 65.7790 (rank=65.7233, pen=0.0557, g=0.40) | Val NDCG@10 0.015497 | NDCG@20 0.019488 | Recall@20 0.045553 [BEST]
+[2026-12-14 06:31:26]   [MultVAE seed42] Ep 014/300 (2.9s, total 45s) | Loss 65.3291 (rank=65.2653, pen=0.0638, g=0.41) | Val NDCG@10 0.016720 | NDCG@20 0.020931 | Recall@20 0.047764 [BEST]
+[2026-12-14 06:31:29]   [MultVAE seed42] Ep 015/300 (2.9s, total 48s) | Loss 64.7146 (rank=64.6395, pen=0.0751, g=0.42) | Val NDCG@10 0.017307 | NDCG@20 0.021687 | Recall@20 0.050375 [BEST]
+[2026-12-14 06:31:32]   [MultVAE seed42] Ep 016/300 (2.9s, total 51s) | Loss 63.9440 (rank=63.8520, pen=0.0919, g=0.41) | Val NDCG@10 0.017536 | NDCG@20 0.021838 | Recall@20 0.050441 [BEST]
+[2026-12-14 06:31:35]   [MultVAE seed42] Ep 017/300 (2.9s, total 54s) | Loss 63.1507 (rank=63.0397, pen=0.1110, g=0.42) | Val NDCG@10 0.017874 | NDCG@20 0.022253 | Recall@20 0.050814 [BEST]
+[2026-12-14 06:31:39]   [MultVAE seed42] Ep 018/300 (2.9s, total 58s) | Loss 62.3452 (rank=62.2164, pen=0.1288, g=0.43) | Val NDCG@10 0.018267 | NDCG@20 0.022573 | Recall@20 0.051047 [BEST]
+[2026-12-14 06:31:42]   [MultVAE seed42] Ep 019/300 (2.9s, total 61s) | Loss 61.5621 (rank=61.4143, pen=0.1478, g=0.43) | Val NDCG@10 0.018526 | NDCG@20 0.022754 | Recall@20 0.050646 [BEST]
+[2026-12-14 06:31:45]   [MultVAE seed42] Ep 020/300 (2.9s, total 64s) | Loss 60.7841 (rank=60.6152, pen=0.1689, g=0.43) | Val NDCG@10 0.018767 | NDCG@20 0.022920 | Recall@20 0.050683 [BEST]
+[2026-12-14 06:31:48]   [MultVAE seed42] Ep 021/300 (2.9s, total 67s) | Loss 60.0415 (rank=59.8511, pen=0.1904, g=0.44) | Val NDCG@10 0.019063 | NDCG@20 0.023314 | Recall@20 0.051476 [BEST]
+[2026-12-14 06:31:51]   [MultVAE seed42] Ep 022/300 (2.9s, total 70s) | Loss 59.3172 (rank=59.1071, pen=0.2101, g=0.45) | Val NDCG@10 0.018903 | NDCG@20 0.023239 | Recall@20 0.051523 
+[2026-12-14 06:31:55]   [MultVAE seed42] Ep 023/300 (2.9s, total 74s) | Loss 58.5898 (rank=58.3608, pen=0.2290, g=0.46) | Val NDCG@10 0.019068 | NDCG@20 0.023399 | Recall@20 0.051821 [BEST]
+[2026-12-14 06:31:58]   [MultVAE seed42] Ep 024/300 (2.9s, total 77s) | Loss 57.9292 (rank=57.6821, pen=0.2471, g=0.46) | Val NDCG@10 0.019019 | NDCG@20 0.023234 | Recall@20 0.051439 
+[2026-12-14 06:32:01]   [MultVAE seed42] Ep 025/300 (2.9s, total 80s) | Loss 57.2958 (rank=57.0318, pen=0.2641, g=0.45) | Val NDCG@10 0.018932 | NDCG@20 0.023212 | Recall@20 0.051513 
+[2026-12-14 06:32:04]   [MultVAE seed42] Ep 026/300 (2.9s, total 83s) | Loss 56.6889 (rank=56.4090, pen=0.2798, g=0.48) | Val NDCG@10 0.018856 | NDCG@20 0.023142 | Recall@20 0.051327 
+[2026-12-14 06:32:07]   [MultVAE seed42] Ep 027/300 (2.9s, total 86s) | Loss 56.0949 (rank=55.7999, pen=0.2950, g=0.48) | Val NDCG@10 0.018806 | NDCG@20 0.023033 | Recall@20 0.051075 
+[2026-12-14 06:32:10]   [MultVAE seed42] Ep 028/300 (2.8s, total 89s) | Loss 55.5422 (rank=55.2330, pen=0.3092, g=0.49) | Val NDCG@10 0.018730 | NDCG@20 0.022982 | Recall@20 0.050991 
+[2026-12-14 06:32:14]   [MultVAE seed42] Ep 029/300 (2.9s, total 93s) | Loss 54.9877 (rank=54.6639, pen=0.3238, g=0.48) | Val NDCG@10 0.018528 | NDCG@20 0.022720 | Recall@20 0.050441 
+[2026-12-14 06:32:17]   [MultVAE seed42] Ep 030/300 (2.9s, total 96s) | Loss 54.4373 (rank=54.1013, pen=0.3360, g=0.50) | Val NDCG@10 0.018425 | NDCG@20 0.022707 | Recall@20 0.050189 
+[2026-12-14 06:32:20]   [MultVAE seed42] Ep 031/300 (2.9s, total 99s) | Loss 53.9337 (rank=53.5853, pen=0.3484, g=0.50) | Val NDCG@10 0.018383 | NDCG@20 0.022494 | Recall@20 0.049592 
+[2026-12-14 06:32:23]   [MultVAE seed42] Ep 032/300 (2.9s, total 102s) | Loss 53.4578 (rank=53.0953, pen=0.3625, g=0.52) | Val NDCG@10 0.018130 | NDCG@20 0.022441 | Recall@20 0.049928 
+[2026-12-14 06:32:26]   [MultVAE seed42] Ep 033/300 (2.9s, total 105s) | Loss 52.9838 (rank=52.6083, pen=0.3755, g=0.53) | Val NDCG@10 0.018022 | NDCG@20 0.022182 | Recall@20 0.049210 
+[2026-12-14 06:32:29]   [MultVAE seed42] Ep 034/300 (2.9s, total 108s) | Loss 52.5056 (rank=52.1175, pen=0.3881, g=0.53) | Val NDCG@10 0.018014 | NDCG@20 0.022090 | Recall@20 0.048864 
+[2026-12-14 06:32:32]   [MultVAE seed42] Ep 035/300 (2.9s, total 111s) | Loss 52.0986 (rank=51.6992, pen=0.3995, g=0.54) | Val NDCG@10 0.018098 | NDCG@20 0.022196 | Recall@20 0.049154 
+[2026-12-14 06:32:35]   [MultVAE seed42] Ep 036/300 (2.9s, total 114s) | Loss 51.6502 (rank=51.2374, pen=0.4128, g=0.54) | Val NDCG@10 0.017927 | NDCG@20 0.021925 | Recall@20 0.048407 
+[2026-12-14 06:32:39]   [MultVAE seed42] Ep 037/300 (2.9s, total 118s) | Loss 51.2655 (rank=50.8412, pen=0.4243, g=0.54) | Val NDCG@10 0.017917 | NDCG@20 0.021939 | Recall@20 0.048510 
+[2026-12-14 06:32:42]   [MultVAE seed42] Ep 038/300 (2.9s, total 121s) | Loss 50.9110 (rank=50.4754, pen=0.4356, g=0.57) | Val NDCG@10 0.017889 | NDCG@20 0.021777 | Recall@20 0.047838 
+[2026-12-14 06:32:45]   [MultVAE seed42] Ep 039/300 (2.9s, total 124s) | Loss 50.4967 (rank=50.0488, pen=0.4479, g=0.59) | Val NDCG@10 0.017798 | NDCG@20 0.021621 | Recall@20 0.047615 
+[2026-12-14 06:32:48]   [MultVAE seed42] Ep 040/300 (2.9s, total 127s) | Loss 50.1560 (rank=49.6976, pen=0.4584, g=0.60) | Val NDCG@10 0.017797 | NDCG@20 0.021683 | Recall@20 0.047820 
+[2026-12-14 06:32:51]   [MultVAE seed42] Ep 041/300 (2.9s, total 130s) | Loss 49.8094 (rank=49.3390, pen=0.4704, g=0.59) | Val NDCG@10 0.017614 | NDCG@20 0.021438 | Recall@20 0.047400 
+[2026-12-14 06:32:54]   [MultVAE seed42] Ep 042/300 (2.9s, total 133s) | Loss 49.4581 (rank=48.9762, pen=0.4819, g=0.60) | Val NDCG@10 0.017823 | NDCG@20 0.021667 | Recall@20 0.047792 
+[2026-12-14 06:32:57]   [MultVAE seed42] Ep 043/300 (2.9s, total 136s) | Loss 49.1528 (rank=48.6605, pen=0.4923, g=0.59) | Val NDCG@10 0.017630 | NDCG@20 0.021507 | Recall@20 0.047316 
+[2026-12-14 06:33:00]   [MultVAE seed42] Ep 044/300 (2.9s, total 139s) | Loss 48.8165 (rank=48.3135, pen=0.5031, g=0.58) | Val NDCG@10 0.017628 | NDCG@20 0.021419 | Recall@20 0.047064 
+[2026-12-14 06:33:04]   [MultVAE seed42] Ep 045/300 (2.9s, total 143s) | Loss 48.5142 (rank=47.9983, pen=0.5160, g=0.59) | Val NDCG@10 0.017504 | NDCG@20 0.021275 | Recall@20 0.046812 
+[2026-12-14 06:33:07]   [MultVAE seed42] Ep 046/300 (2.9s, total 146s) | Loss 48.2099 (rank=47.6840, pen=0.5259, g=0.60) | Val NDCG@10 0.017682 | NDCG@20 0.021491 | Recall@20 0.046999 
+[2026-12-14 06:33:10]   [MultVAE seed42] Ep 047/300 (2.9s, total 149s) | Loss 47.9377 (rank=47.4014, pen=0.5363, g=0.61) | Val NDCG@10 0.017354 | NDCG@20 0.021184 | Recall@20 0.046617 
+[2026-12-14 06:33:13]   [MultVAE seed42] Ep 048/300 (2.9s, total 152s) | Loss 47.6377 (rank=47.0913, pen=0.5464, g=0.63) | Val NDCG@10 0.017480 | NDCG@20 0.021191 | Recall@20 0.046132 
+[2026-12-14 06:33:16]   [MultVAE seed42] Ep 049/300 (2.9s, total 155s) | Loss 47.3772 (rank=46.8209, pen=0.5563, g=0.65) | Val NDCG@10 0.017579 | NDCG@20 0.021220 | Recall@20 0.046048 
+[2026-12-14 06:33:19]   [MultVAE seed42] Ep 050/300 (2.9s, total 158s) | Loss 47.1181 (rank=46.5492, pen=0.5689, g=0.64) | Val NDCG@10 0.017455 | NDCG@20 0.021008 | Recall@20 0.045693 
+[2026-12-14 06:33:22]   [MultVAE seed42] Ep 051/300 (2.9s, total 161s) | Loss 46.8735 (rank=46.2961, pen=0.5775, g=0.62) | Val NDCG@10 0.017499 | NDCG@20 0.021122 | Recall@20 0.045768 
+[2026-12-14 06:33:26]   [MultVAE seed42] Ep 052/300 (2.9s, total 165s) | Loss 46.6209 (rank=46.0319, pen=0.5891, g=0.63) | Val NDCG@10 0.017282 | NDCG@20 0.020997 | Recall@20 0.045954 
+[2026-12-14 06:33:29]   [MultVAE seed42] Ep 053/300 (2.9s, total 168s) | Loss 46.3916 (rank=45.7904, pen=0.6012, g=0.65) | Val NDCG@10 0.017337 | NDCG@20 0.021071 | Recall@20 0.045936 
+[2026-12-14 06:33:32]   [MultVAE seed42] Ep 054/300 (2.9s, total 171s) | Loss 46.1684 (rank=45.5595, pen=0.6090, g=0.67) | Val NDCG@10 0.017339 | NDCG@20 0.020989 | Recall@20 0.045787 
+[2026-12-14 06:33:35]   [MultVAE seed42] Ep 055/300 (2.9s, total 174s) | Loss 45.9378 (rank=45.3192, pen=0.6186, g=0.67) | Val NDCG@10 0.017248 | NDCG@20 0.020976 | Recall@20 0.045759 
+[2026-12-14 06:33:38]   [MultVAE seed42] Ep 056/300 (2.9s, total 177s) | Loss 45.7386 (rank=45.1106, pen=0.6280, g=0.65) | Val NDCG@10 0.017200 | NDCG@20 0.020978 | Recall@20 0.045842 
+[2026-12-14 06:33:41]   [MultVAE seed42] Ep 057/300 (2.9s, total 180s) | Loss 45.5387 (rank=44.9012, pen=0.6375, g=0.66) | Val NDCG@10 0.017245 | NDCG@20 0.020965 | Recall@20 0.045693 
+[2026-12-14 06:33:44]   [MultVAE seed42] Ep 058/300 (2.9s, total 183s) | Loss 45.3957 (rank=44.7492, pen=0.6465, g=0.65) | Val NDCG@10 0.017200 | NDCG@20 0.020810 | Recall@20 0.045367 
+[2026-12-14 06:33:48]   [MultVAE seed42] Ep 059/300 (2.9s, total 187s) | Loss 45.1551 (rank=44.4977, pen=0.6574, g=0.67) | Val NDCG@10 0.017317 | NDCG@20 0.021131 | Recall@20 0.046141 
+[2026-12-14 06:33:51]   [MultVAE seed42] Ep 060/300 (2.9s, total 190s) | Loss 44.9469 (rank=44.2815, pen=0.6654, g=0.67) | Val NDCG@10 0.017478 | NDCG@20 0.021322 | Recall@20 0.046402 
+[2026-12-14 06:33:54]   [MultVAE seed42] Ep 061/300 (2.9s, total 193s) | Loss 44.7885 (rank=44.1144, pen=0.6741, g=0.68) | Val NDCG@10 0.017502 | NDCG@20 0.021319 | Recall@20 0.046337 
+[2026-12-14 06:33:57]   [MultVAE seed42] Ep 062/300 (2.9s, total 196s) | Loss 44.6163 (rank=43.9326, pen=0.6837, g=0.68) | Val NDCG@10 0.017307 | NDCG@20 0.021078 | Recall@20 0.046160 
+[2026-12-14 06:34:00]   [MultVAE seed42] Ep 063/300 (2.9s, total 199s) | Loss 44.4441 (rank=43.7485, pen=0.6956, g=0.68) | Val NDCG@10 0.017442 | NDCG@20 0.021147 | Recall@20 0.046094 
+[2026-12-14 06:34:03]   [MultVAE seed42] Ep 064/300 (2.9s, total 202s) | Loss 44.2856 (rank=43.5801, pen=0.7055, g=0.69) | Val NDCG@10 0.017407 | NDCG@20 0.021223 | Recall@20 0.046365 
+[2026-12-14 06:34:06]   [MultVAE seed42] Ep 065/300 (2.9s, total 205s) | Loss 44.1321 (rank=43.4183, pen=0.7138, g=0.71) | Val NDCG@10 0.017582 | NDCG@20 0.021321 | Recall@20 0.046337 
+[2026-12-14 06:34:10]   [MultVAE seed42] Ep 066/300 (2.9s, total 209s) | Loss 43.9774 (rank=43.2548, pen=0.7225, g=0.69) | Val NDCG@10 0.017518 | NDCG@20 0.021254 | Recall@20 0.046253 
+[2026-12-14 06:34:13]   [MultVAE seed42] Ep 067/300 (2.9s, total 212s) | Loss 43.8524 (rank=43.1232, pen=0.7292, g=0.68) | Val NDCG@10 0.017309 | NDCG@20 0.021015 | Recall@20 0.045842 
+[2026-12-14 06:34:16]   [MultVAE seed42] Ep 068/300 (2.9s, total 215s) | Loss 43.6896 (rank=42.9493, pen=0.7403, g=0.70) | Val NDCG@10 0.017265 | NDCG@20 0.021003 | Recall@20 0.045898 
+[2026-12-14 06:34:19]   [MultVAE seed42] Ep 069/300 (2.9s, total 218s) | Loss 43.5844 (rank=42.8360, pen=0.7484, g=0.70) | Val NDCG@10 0.017206 | NDCG@20 0.020944 | Recall@20 0.045992 
+[2026-12-14 06:34:22]   [MultVAE seed42] Ep 070/300 (2.9s, total 221s) | Loss 43.4236 (rank=42.6692, pen=0.7544, g=0.67) | Val NDCG@10 0.017225 | NDCG@20 0.021021 | Recall@20 0.046253 
+[2026-12-14 06:34:25]   [MultVAE seed42] Ep 071/300 (2.9s, total 224s) | Loss 43.2878 (rank=42.5216, pen=0.7661, g=0.68) | Val NDCG@10 0.017546 | NDCG@20 0.021286 | Recall@20 0.046458 
+[2026-12-14 06:34:28]   [MultVAE seed42] Ep 072/300 (2.9s, total 227s) | Loss 43.1603 (rank=42.3847, pen=0.7756, g=0.69) | Val NDCG@10 0.017518 | NDCG@20 0.021197 | Recall@20 0.046216 
+[2026-12-14 06:34:32]   [MultVAE seed42] Ep 073/300 (2.9s, total 231s) | Loss 43.0691 (rank=42.2874, pen=0.7816, g=0.69) | Val NDCG@10 0.017423 | NDCG@20 0.021103 | Recall@20 0.045833 
+[2026-12-14 06:34:35]   [MultVAE seed42] Ep 074/300 (2.9s, total 234s) | Loss 42.9430 (rank=42.1513, pen=0.7917, g=0.69) | Val NDCG@10 0.017459 | NDCG@20 0.021214 | Recall@20 0.046383 
+[2026-12-14 06:34:38]   [MultVAE seed42] Ep 075/300 (2.9s, total 237s) | Loss 42.8041 (rank=42.0040, pen=0.8001, g=0.69) | Val NDCG@10 0.017411 | NDCG@20 0.021148 | Recall@20 0.046337 
+[2026-12-14 06:34:41]   [MultVAE seed42] Ep 076/300 (2.9s, total 240s) | Loss 42.7481 (rank=41.9404, pen=0.8076, g=0.69) | Val NDCG@10 0.017448 | NDCG@20 0.021212 | Recall@20 0.046402 
+[2026-12-14 06:34:44]   [MultVAE seed42] Ep 077/300 (2.9s, total 243s) | Loss 42.6119 (rank=41.7930, pen=0.8189, g=0.68) | Val NDCG@10 0.017310 | NDCG@20 0.020993 | Recall@20 0.045936 
+[2026-12-14 06:34:47]   [MultVAE seed42] Ep 078/300 (2.9s, total 246s) | Loss 42.4783 (rank=41.6487, pen=0.8296, g=0.68) | Val NDCG@10 0.017336 | NDCG@20 0.021125 | Recall@20 0.046272 
+[2026-12-14 06:34:50]   [MultVAE seed42] Ep 079/300 (2.9s, total 250s) | Loss 42.3451 (rank=41.5070, pen=0.8381, g=0.69) | Val NDCG@10 0.017307 | NDCG@20 0.021107 | Recall@20 0.046122 
+[2026-12-14 06:34:54]   [MultVAE seed42] Ep 080/300 (2.9s, total 253s) | Loss 42.2822 (rank=41.4400, pen=0.8421, g=0.68) | Val NDCG@10 0.017467 | NDCG@20 0.021230 | Recall@20 0.046206 
+[2026-12-14 06:34:57]   [MultVAE seed42] Ep 081/300 (2.9s, total 256s) | Loss 42.1685 (rank=41.3161, pen=0.8523, g=0.67) | Val NDCG@10 0.017507 | NDCG@20 0.021223 | Recall@20 0.046365 
+[2026-12-14 06:35:00]   [MultVAE seed42] Ep 082/300 (2.9s, total 259s) | Loss 42.1117 (rank=41.2500, pen=0.8617, g=0.70) | Val NDCG@10 0.017438 | NDCG@20 0.021152 | Recall@20 0.046122 
+[2026-12-14 06:35:03]   [MultVAE seed42] Ep 083/300 (2.9s, total 262s) | Loss 42.0184 (rank=41.1488, pen=0.8696, g=0.70) | Val NDCG@10 0.017420 | NDCG@20 0.021146 | Recall@20 0.046178 
+[2026-12-14 06:35:06]   [MultVAE seed42] Ep 084/300 (2.9s, total 265s) | Loss 41.8864 (rank=41.0061, pen=0.8803, g=0.68) | Val NDCG@10 0.017429 | NDCG@20 0.021138 | Recall@20 0.046337 
+[2026-12-14 06:35:09]   [MultVAE seed42] Ep 085/300 (2.9s, total 268s) | Loss 41.8241 (rank=40.9364, pen=0.8877, g=0.71) | Val NDCG@10 0.017288 | NDCG@20 0.020977 | Recall@20 0.046001 
+[2026-12-14 06:35:13]   [MultVAE seed42] Ep 086/300 (2.9s, total 272s) | Loss 41.7344 (rank=40.8391, pen=0.8953, g=0.69) | Val NDCG@10 0.017389 | NDCG@20 0.021140 | Recall@20 0.046318 
+[2026-12-14 06:35:16]   [MultVAE seed42] Ep 087/300 (2.9s, total 275s) | Loss 41.5795 (rank=40.6736, pen=0.9059, g=0.70) | Val NDCG@10 0.017449 | NDCG@20 0.021230 | Recall@20 0.046542 
+[2026-12-14 06:35:19]   [MultVAE seed42] Ep 088/300 (2.9s, total 278s) | Loss 41.5283 (rank=40.6147, pen=0.9136, g=0.68) | Val NDCG@10 0.017426 | NDCG@20 0.021256 | Recall@20 0.046682 
+[2026-12-14 06:35:22]   [MultVAE seed42] Ep 089/300 (2.9s, total 281s) | Loss 41.4458 (rank=40.5239, pen=0.9219, g=0.69) | Val NDCG@10 0.017615 | NDCG@20 0.021406 | Recall@20 0.046682 
+[2026-12-14 06:35:25]   [MultVAE seed42] Ep 090/300 (2.9s, total 284s) | Loss 41.3799 (rank=40.4487, pen=0.9313, g=0.69) | Val NDCG@10 0.017661 | NDCG@20 0.021554 | Recall@20 0.047214 
+[2026-12-14 06:35:28]   [MultVAE seed42] Ep 091/300 (2.9s, total 287s) | Loss 41.3265 (rank=40.3864, pen=0.9401, g=0.70) | Val NDCG@10 0.017618 | NDCG@20 0.021545 | Recall@20 0.047111 
+[2026-12-14 06:35:31]   [MultVAE seed42] Ep 092/300 (2.9s, total 290s) | Loss 41.2062 (rank=40.2589, pen=0.9474, g=0.68) | Val NDCG@10 0.017613 | NDCG@20 0.021493 | Recall@20 0.046812 
+[2026-12-14 06:35:35]   [MultVAE seed42] Ep 093/300 (2.9s, total 294s) | Loss 41.1588 (rank=40.2012, pen=0.9576, g=0.72) | Val NDCG@10 0.017569 | NDCG@20 0.021416 | Recall@20 0.046934 
+[2026-12-14 06:35:38]   [MultVAE seed42] Ep 094/300 (2.9s, total 297s) | Loss 41.0635 (rank=40.0991, pen=0.9644, g=0.69) | Val NDCG@10 0.017444 | NDCG@20 0.021277 | Recall@20 0.046924 
+[2026-12-14 06:35:41]   [MultVAE seed42] Ep 095/300 (2.8s, total 300s) | Loss 41.0140 (rank=40.0417, pen=0.9723, g=0.71) | Val NDCG@10 0.017447 | NDCG@20 0.021352 | Recall@20 0.046952 
+[2026-12-14 06:35:44]   [MultVAE seed42] Ep 096/300 (2.9s, total 303s) | Loss 40.9113 (rank=39.9293, pen=0.9820, g=0.71) | Val NDCG@10 0.017485 | NDCG@20 0.021220 | Recall@20 0.046579 
+[2026-12-14 06:35:47]   [MultVAE seed42] Ep 097/300 (2.9s, total 306s) | Loss 40.8834 (rank=39.8960, pen=0.9874, g=0.70) | Val NDCG@10 0.017414 | NDCG@20 0.021337 | Recall@20 0.047083 
+[2026-12-14 06:35:50]   [MultVAE seed42] Ep 098/300 (2.9s, total 309s) | Loss 40.7672 (rank=39.7683, pen=0.9990, g=0.70) | Val NDCG@10 0.017480 | NDCG@20 0.021363 | Recall@20 0.047092 
+[2026-12-14 06:35:53]   [MultVAE seed42] Ep 099/300 (2.9s, total 312s) | Loss 40.7348 (rank=39.7300, pen=1.0047, g=0.73) | Val NDCG@10 0.017489 | NDCG@20 0.021281 | Recall@20 0.046887 
+[2026-12-14 06:35:56]   [MultVAE seed42] Ep 100/300 (2.9s, total 315s) | Loss 40.5861 (rank=39.5710, pen=1.0151, g=0.71) | Val NDCG@10 0.017588 | NDCG@20 0.021411 | Recall@20 0.046990 
+[2026-12-14 06:36:00]   [MultVAE seed42] Ep 101/300 (2.9s, total 319s) | Loss 40.5616 (rank=39.5356, pen=1.0260, g=0.71) | Val NDCG@10 0.017566 | NDCG@20 0.021363 | Recall@20 0.046934 
+[2026-12-14 06:36:03]   [MultVAE seed42] Ep 102/300 (2.9s, total 322s) | Loss 40.5120 (rank=39.4787, pen=1.0333, g=0.69) | Val NDCG@10 0.017447 | NDCG@20 0.021254 | Recall@20 0.046794 
+[2026-12-14 06:36:06]   [MultVAE seed42] Ep 103/300 (2.9s, total 325s) | Loss 40.4372 (rank=39.3937, pen=1.0435, g=0.71) | Val NDCG@10 0.017549 | NDCG@20 0.021429 | Recall@20 0.047204 
+[2026-12-14 06:36:09]   [MultVAE seed42] Ep 104/300 (2.9s, total 328s) | Loss 40.3644 (rank=39.3114, pen=1.0530, g=0.71) | Val NDCG@10 0.017528 | NDCG@20 0.021417 | Recall@20 0.047419 
+[2026-12-14 06:36:12]   [MultVAE seed42] Ep 105/300 (2.9s, total 331s) | Loss 40.3095 (rank=39.2492, pen=1.0603, g=0.73) | Val NDCG@10 0.017607 | NDCG@20 0.021407 | Recall@20 0.046812 
+[2026-12-14 06:36:15]   [MultVAE seed42] Ep 106/300 (2.9s, total 334s) | Loss 40.2914 (rank=39.2246, pen=1.0668, g=0.71) | Val NDCG@10 0.017575 | NDCG@20 0.021348 | Recall@20 0.046812 
+[2026-12-14 06:36:18]   [MultVAE seed42] Ep 107/300 (2.9s, total 337s) | Loss 40.2292 (rank=39.1522, pen=1.0770, g=0.70) | Val NDCG@10 0.017504 | NDCG@20 0.021379 | Recall@20 0.047176 
+[2026-12-14 06:36:22]   [MultVAE seed42] Ep 108/300 (2.9s, total 341s) | Loss 40.1398 (rank=39.0563, pen=1.0836, g=0.72) | Val NDCG@10 0.017627 | NDCG@20 0.021539 | Recall@20 0.047428 
+[2026-12-14 06:36:25]   [MultVAE seed42] Ep 109/300 (2.9s, total 344s) | Loss 40.0971 (rank=39.0040, pen=1.0931, g=0.71) | Val NDCG@10 0.017682 | NDCG@20 0.021540 | Recall@20 0.047167 
+[2026-12-14 06:36:28]   [MultVAE seed42] Ep 110/300 (2.9s, total 347s) | Loss 40.0676 (rank=38.9686, pen=1.0990, g=0.69) | Val NDCG@10 0.017628 | NDCG@20 0.021456 | Recall@20 0.047102 
+[2026-12-14 06:36:31]   [MultVAE seed42] Ep 111/300 (2.9s, total 350s) | Loss 39.9968 (rank=38.8898, pen=1.1070, g=0.69) | Val NDCG@10 0.017829 | NDCG@20 0.021678 | Recall@20 0.047419 
+[2026-12-14 06:36:34]   [MultVAE seed42] Ep 112/300 (2.9s, total 353s) | Loss 39.9195 (rank=38.8041, pen=1.1154, g=0.70) | Val NDCG@10 0.017757 | NDCG@20 0.021693 | Recall@20 0.047727 
+[2026-12-14 06:36:37]   [MultVAE seed42] Ep 113/300 (2.9s, total 356s) | Loss 39.8606 (rank=38.7346, pen=1.1260, g=0.72) | Val NDCG@10 0.017602 | NDCG@20 0.021382 | Recall@20 0.046794 
+[2026-12-14 06:36:40]   [MultVAE seed42] Ep 114/300 (2.9s, total 359s) | Loss 39.8125 (rank=38.6779, pen=1.1346, g=0.73) | Val NDCG@10 0.017801 | NDCG@20 0.021569 | Recall@20 0.047130 
+[2026-12-14 06:36:44]   [MultVAE seed42] Ep 115/300 (2.9s, total 363s) | Loss 39.7769 (rank=38.6344, pen=1.1424, g=0.72) | Val NDCG@10 0.017873 | NDCG@20 0.021645 | Recall@20 0.047260 
+[2026-12-14 06:36:47]   [MultVAE seed42] Ep 116/300 (2.9s, total 366s) | Loss 39.7638 (rank=38.6140, pen=1.1498, g=0.74) | Val NDCG@10 0.017911 | NDCG@20 0.021719 | Recall@20 0.047521 
+[2026-12-14 06:36:50]   [MultVAE seed42] Ep 117/300 (2.9s, total 369s) | Loss 39.6960 (rank=38.5375, pen=1.1586, g=0.72) | Val NDCG@10 0.017810 | NDCG@20 0.021630 | Recall@20 0.047512 
+[2026-12-14 06:36:53]   [MultVAE seed42] Ep 118/300 (2.9s, total 372s) | Loss 39.6661 (rank=38.5010, pen=1.1651, g=0.71) | Val NDCG@10 0.017824 | NDCG@20 0.021652 | Recall@20 0.047540 
+[2026-12-14 06:36:56]   [MultVAE seed42] Ep 119/300 (2.9s, total 375s) | Loss 39.6349 (rank=38.4578, pen=1.1771, g=0.73) | Val NDCG@10 0.017651 | NDCG@20 0.021636 | Recall@20 0.047633 
+[2026-12-14 06:36:59]   [MultVAE seed42] Ep 120/300 (2.9s, total 378s) | Loss 39.5756 (rank=38.3937, pen=1.1819, g=0.72) | Val NDCG@10 0.017697 | NDCG@20 0.021586 | Recall@20 0.047381 
+[2026-12-14 06:37:02]   [MultVAE seed42] Ep 121/300 (2.9s, total 381s) | Loss 39.5060 (rank=38.3184, pen=1.1876, g=0.72) | Val NDCG@10 0.017776 | NDCG@20 0.021687 | Recall@20 0.047531 
+[2026-12-14 06:37:06]   [MultVAE seed42] Ep 122/300 (2.9s, total 385s) | Loss 39.4544 (rank=38.2557, pen=1.1987, g=0.73) | Val NDCG@10 0.017690 | NDCG@20 0.021610 | Recall@20 0.047559 
+[2026-12-14 06:37:09]   [MultVAE seed42] Ep 123/300 (2.9s, total 388s) | Loss 39.4189 (rank=38.2129, pen=1.2060, g=0.72) | Val NDCG@10 0.017841 | NDCG@20 0.021734 | Recall@20 0.047764 
+[2026-12-14 06:37:12]   [MultVAE seed42] Ep 124/300 (2.9s, total 391s) | Loss 39.3632 (rank=38.1472, pen=1.2160, g=0.73) | Val NDCG@10 0.017813 | NDCG@20 0.021672 | Recall@20 0.047540 
+[2026-12-14 06:37:15]   [MultVAE seed42] Ep 125/300 (2.9s, total 394s) | Loss 39.3718 (rank=38.1465, pen=1.2253, g=0.73) | Val NDCG@10 0.017821 | NDCG@20 0.021737 | Recall@20 0.047820 
+[2026-12-14 06:37:18]   [MultVAE seed42] Ep 126/300 (2.9s, total 397s) | Loss 39.3342 (rank=38.1043, pen=1.2298, g=0.73) | Val NDCG@10 0.017845 | NDCG@20 0.021744 | Recall@20 0.047708 
+[2026-12-14 06:37:21]   [MultVAE seed42] Ep 127/300 (2.9s, total 400s) | Loss 39.2772 (rank=38.0370, pen=1.2402, g=0.72) | Val NDCG@10 0.017865 | NDCG@20 0.021692 | Recall@20 0.047372 
+[2026-12-14 06:37:24]   [MultVAE seed42] Ep 128/300 (2.9s, total 403s) | Loss 39.2401 (rank=37.9924, pen=1.2478, g=0.72) | Val NDCG@10 0.018064 | NDCG@20 0.021960 | Recall@20 0.047866 
+[2026-12-14 06:37:27]   [MultVAE seed42] Ep 129/300 (2.9s, total 407s) | Loss 39.1749 (rank=37.9194, pen=1.2555, g=0.73) | Val NDCG@10 0.017920 | NDCG@20 0.021776 | Recall@20 0.047615 
+[2026-12-14 06:37:31]   [MultVAE seed42] Ep 130/300 (2.9s, total 410s) | Loss 39.1408 (rank=37.8763, pen=1.2644, g=0.73) | Val NDCG@10 0.018165 | NDCG@20 0.022028 | Recall@20 0.047978 
+[2026-12-14 06:37:34]   [MultVAE seed42] Ep 131/300 (2.9s, total 413s) | Loss 39.1048 (rank=37.8347, pen=1.2700, g=0.72) | Val NDCG@10 0.017878 | NDCG@20 0.021643 | Recall@20 0.047279 
+[2026-12-14 06:37:37]   [MultVAE seed42] Ep 132/300 (2.9s, total 416s) | Loss 39.0793 (rank=37.8009, pen=1.2784, g=0.73) | Val NDCG@10 0.017805 | NDCG@20 0.021638 | Recall@20 0.047372 
+[2026-12-14 06:37:40]   [MultVAE seed42] Ep 133/300 (2.9s, total 419s) | Loss 39.0289 (rank=37.7400, pen=1.2889, g=0.73) | Val NDCG@10 0.018033 | NDCG@20 0.021799 | Recall@20 0.047493 
+[2026-12-14 06:37:43]   [MultVAE seed42] Ep 134/300 (2.9s, total 422s) | Loss 39.0755 (rank=37.7811, pen=1.2944, g=0.74) | Val NDCG@10 0.017980 | NDCG@20 0.021889 | Recall@20 0.047801 
+[2026-12-14 06:37:46]   [MultVAE seed42] Ep 135/300 (2.9s, total 425s) | Loss 39.0131 (rank=37.7135, pen=1.2996, g=0.73) | Val NDCG@10 0.017990 | NDCG@20 0.021926 | Recall@20 0.048202 
+[2026-12-14 06:37:49]   [MultVAE seed42] Ep 136/300 (2.9s, total 428s) | Loss 38.9441 (rank=37.6319, pen=1.3122, g=0.73) | Val NDCG@10 0.018037 | NDCG@20 0.021987 | Recall@20 0.048249 
+[2026-12-14 06:37:53]   [MultVAE seed42] Ep 137/300 (2.9s, total 432s) | Loss 38.9272 (rank=37.6081, pen=1.3192, g=0.73) | Val NDCG@10 0.017944 | NDCG@20 0.021786 | Recall@20 0.047643 
+[2026-12-14 06:37:56]   [MultVAE seed42] Ep 138/300 (2.9s, total 435s) | Loss 38.9002 (rank=37.5741, pen=1.3261, g=0.73) | Val NDCG@10 0.018044 | NDCG@20 0.021868 | Recall@20 0.047587 
+[2026-12-14 06:37:59]   [MultVAE seed42] Ep 139/300 (2.9s, total 438s) | Loss 38.8622 (rank=37.5294, pen=1.3328, g=0.72) | Val NDCG@10 0.018060 | NDCG@20 0.021866 | Recall@20 0.047661 
+[2026-12-14 06:38:02]   [MultVAE seed42] Ep 140/300 (2.9s, total 441s) | Loss 38.8446 (rank=37.5019, pen=1.3428, g=0.74) | Val NDCG@10 0.017970 | NDCG@20 0.021844 | Recall@20 0.047885 
+[2026-12-14 06:38:05]   [MultVAE seed42] Ep 141/300 (2.9s, total 444s) | Loss 38.8575 (rank=37.5080, pen=1.3495, g=0.75) | Val NDCG@10 0.018066 | NDCG@20 0.021948 | Recall@20 0.048184 
+[2026-12-14 06:38:08]   [MultVAE seed42] Ep 142/300 (2.9s, total 447s) | Loss 38.7662 (rank=37.4085, pen=1.3577, g=0.74) | Val NDCG@10 0.018201 | NDCG@20 0.022001 | Recall@20 0.047866 
+[2026-12-14 06:38:11]   [MultVAE seed42] Ep 143/300 (2.9s, total 450s) | Loss 38.7078 (rank=37.3427, pen=1.3650, g=0.73) | Val NDCG@10 0.018112 | NDCG@20 0.021982 | Recall@20 0.047988 
+[2026-12-14 06:38:15]   [MultVAE seed42] Ep 144/300 (2.9s, total 454s) | Loss 38.7184 (rank=37.3419, pen=1.3765, g=0.74) | Val NDCG@10 0.018111 | NDCG@20 0.021984 | Recall@20 0.048286 
+[2026-12-14 06:38:18]   [MultVAE seed42] Ep 145/300 (2.9s, total 457s) | Loss 38.7024 (rank=37.3240, pen=1.3784, g=0.75) | Val NDCG@10 0.018189 | NDCG@20 0.022071 | Recall@20 0.048435 
+[2026-12-14 06:38:21]   [MultVAE seed42] Ep 146/300 (2.9s, total 460s) | Loss 38.6795 (rank=37.2910, pen=1.3884, g=0.73) | Val NDCG@10 0.018168 | NDCG@20 0.022075 | Recall@20 0.048295 
+[2026-12-14 06:38:24]   [MultVAE seed42] Ep 147/300 (2.9s, total 463s) | Loss 38.6179 (rank=37.2213, pen=1.3966, g=0.73) | Val NDCG@10 0.018372 | NDCG@20 0.022218 | Recall@20 0.048501 
+[2026-12-14 06:38:27]   [MultVAE seed42] Ep 148/300 (2.9s, total 466s) | Loss 38.5863 (rank=37.1825, pen=1.4039, g=0.74) | Val NDCG@10 0.018244 | NDCG@20 0.022069 | Recall@20 0.048156 
+[2026-12-14 06:38:30]   [MultVAE seed42] Ep 149/300 (2.9s, total 469s) | Loss 38.5735 (rank=37.1637, pen=1.4099, g=0.73) | Val NDCG@10 0.018329 | NDCG@20 0.022109 | Recall@20 0.048109 
+[2026-12-14 06:38:33]   [MultVAE seed42] Ep 150/300 (2.9s, total 472s) | Loss 38.5369 (rank=37.1193, pen=1.4176, g=0.73) | Val NDCG@10 0.018123 | NDCG@20 0.021914 | Recall@20 0.047810 
+[2026-12-14 06:38:37]   [MultVAE seed42] Ep 151/300 (2.9s, total 476s) | Loss 38.5460 (rank=37.1197, pen=1.4264, g=0.74) | Val NDCG@10 0.018195 | NDCG@20 0.022032 | Recall@20 0.048006 
+[2026-12-14 06:38:40]   [MultVAE seed42] Ep 152/300 (2.9s, total 479s) | Loss 38.5168 (rank=37.0798, pen=1.4370, g=0.76) | Val NDCG@10 0.018187 | NDCG@20 0.022026 | Recall@20 0.048081 
+[2026-12-14 06:38:43]   [MultVAE seed42] Ep 153/300 (2.9s, total 482s) | Loss 38.4620 (rank=37.0173, pen=1.4447, g=0.74) | Val NDCG@10 0.018243 | NDCG@20 0.022015 | Recall@20 0.047857 
+[2026-12-14 06:38:46]   [MultVAE seed42] Ep 154/300 (2.9s, total 485s) | Loss 38.4487 (rank=36.9999, pen=1.4488, g=0.72) | Val NDCG@10 0.018317 | NDCG@20 0.022097 | Recall@20 0.048044 
+[2026-12-14 06:38:49]   [MultVAE seed42] Ep 155/300 (2.9s, total 488s) | Loss 38.4075 (rank=36.9445, pen=1.4630, g=0.73) | Val NDCG@10 0.018323 | NDCG@20 0.022081 | Recall@20 0.047969 
+[2026-12-14 06:38:52]   [MultVAE seed42] Ep 156/300 (2.9s, total 491s) | Loss 38.3864 (rank=36.9193, pen=1.4671, g=0.74) | Val NDCG@10 0.018262 | NDCG@20 0.021985 | Recall@20 0.047988 
+[2026-12-14 06:38:55]   [MultVAE seed42] Ep 157/300 (2.9s, total 494s) | Loss 38.3828 (rank=36.9120, pen=1.4708, g=0.76) | Val NDCG@10 0.018329 | NDCG@20 0.021926 | Recall@20 0.047568 
+[2026-12-14 06:38:59]   [MultVAE seed42] Ep 158/300 (2.9s, total 498s) | Loss 38.3528 (rank=36.8694, pen=1.4835, g=0.75) | Val NDCG@10 0.018303 | NDCG@20 0.021934 | Recall@20 0.047801 
+[2026-12-14 06:39:02]   [MultVAE seed42] Ep 159/300 (2.9s, total 501s) | Loss 38.3112 (rank=36.8202, pen=1.4910, g=0.74) | Val NDCG@10 0.018339 | NDCG@20 0.022006 | Recall@20 0.047941 
+[2026-12-14 06:39:05]   [MultVAE seed42] Ep 160/300 (2.9s, total 504s) | Loss 38.2764 (rank=36.7752, pen=1.5011, g=0.76) | Val NDCG@10 0.018342 | NDCG@20 0.021954 | Recall@20 0.047699 
+[2026-12-14 06:39:08]   [MultVAE seed42] Ep 161/300 (2.9s, total 507s) | Loss 38.2665 (rank=36.7606, pen=1.5059, g=0.74) | Val NDCG@10 0.018307 | NDCG@20 0.022060 | Recall@20 0.048034 
+[2026-12-14 06:39:11]   [MultVAE seed42] Ep 162/300 (2.9s, total 510s) | Loss 38.2646 (rank=36.7516, pen=1.5131, g=0.75) | Val NDCG@10 0.018172 | NDCG@20 0.021930 | Recall@20 0.047866 
+[2026-12-14 06:39:14]   [MultVAE seed42] Ep 163/300 (2.9s, total 513s) | Loss 38.2476 (rank=36.7294, pen=1.5182, g=0.75) | Val NDCG@10 0.018341 | NDCG@20 0.022135 | Recall@20 0.048295 
+[2026-12-14 06:39:17]   [MultVAE seed42] Ep 164/300 (2.9s, total 516s) | Loss 38.2184 (rank=36.6922, pen=1.5262, g=0.75) | Val NDCG@10 0.018309 | NDCG@20 0.022107 | Recall@20 0.048267 
+[2026-12-14 06:39:21]   [MultVAE seed42] Ep 165/300 (2.9s, total 520s) | Loss 38.1715 (rank=36.6334, pen=1.5381, g=0.74) | Val NDCG@10 0.018466 | NDCG@20 0.022308 | Recall@20 0.048557 
+[2026-12-14 06:39:24]   [MultVAE seed42] Ep 166/300 (2.9s, total 523s) | Loss 38.1578 (rank=36.6164, pen=1.5414, g=0.74) | Val NDCG@10 0.018369 | NDCG@20 0.022253 | Recall@20 0.048519 
+[2026-12-14 06:39:27]   [MultVAE seed42] Ep 167/300 (2.9s, total 526s) | Loss 38.1542 (rank=36.6051, pen=1.5491, g=0.74) | Val NDCG@10 0.018351 | NDCG@20 0.022126 | Recall@20 0.048184 
+[2026-12-14 06:39:30]   [MultVAE seed42] Ep 168/300 (2.9s, total 529s) | Loss 38.1544 (rank=36.5955, pen=1.5589, g=0.75) | Val NDCG@10 0.018321 | NDCG@20 0.022110 | Recall@20 0.048137 
+[2026-12-14 06:39:33]   [MultVAE seed42] Ep 169/300 (2.9s, total 532s) | Loss 38.1245 (rank=36.5543, pen=1.5702, g=0.75) | Val NDCG@10 0.018258 | NDCG@20 0.022109 | Recall@20 0.048333 
+[2026-12-14 06:39:36]   [MultVAE seed42] Ep 170/300 (2.9s, total 535s) | Loss 38.1198 (rank=36.5508, pen=1.5690, g=0.74) | Val NDCG@10 0.018357 | NDCG@20 0.022128 | Recall@20 0.048184 
+[2026-12-14 06:39:39]   [MultVAE seed42] Ep 171/300 (2.9s, total 538s) | Loss 38.1141 (rank=36.5349, pen=1.5792, g=0.75) | Val NDCG@10 0.018111 | NDCG@20 0.021928 | Recall@20 0.047932 
+[2026-12-14 06:39:42]   [MultVAE seed42] Ep 172/300 (2.9s, total 542s) | Loss 38.0795 (rank=36.4884, pen=1.5911, g=0.74) | Val NDCG@10 0.018342 | NDCG@20 0.022145 | Recall@20 0.048100 
+[2026-12-14 06:39:46]   [MultVAE seed42] Ep 173/300 (2.9s, total 545s) | Loss 38.0590 (rank=36.4665, pen=1.5925, g=0.76) | Val NDCG@10 0.018414 | NDCG@20 0.022154 | Recall@20 0.048034 
+[2026-12-14 06:39:49]   [MultVAE seed42] Ep 174/300 (2.9s, total 548s) | Loss 38.0296 (rank=36.4246, pen=1.6050, g=0.76) | Val NDCG@10 0.018523 | NDCG@20 0.022184 | Recall@20 0.047922 
+[2026-12-14 06:39:52]   [MultVAE seed42] Ep 175/300 (2.9s, total 551s) | Loss 37.9557 (rank=36.3432, pen=1.6125, g=0.75) | Val NDCG@10 0.018128 | NDCG@20 0.021947 | Recall@20 0.047932 
+[2026-12-14 06:39:55]   [MultVAE seed42] Ep 176/300 (2.9s, total 554s) | Loss 37.9796 (rank=36.3635, pen=1.6162, g=0.76) | Val NDCG@10 0.018505 | NDCG@20 0.022322 | Recall@20 0.048435 
+[2026-12-14 06:39:58]   [MultVAE seed42] Ep 177/300 (2.9s, total 557s) | Loss 37.9475 (rank=36.3229, pen=1.6246, g=0.76) | Val NDCG@10 0.018267 | NDCG@20 0.022184 | Recall@20 0.048333 
+[2026-12-14 06:40:01]   [MultVAE seed42] Ep 178/300 (2.9s, total 560s) | Loss 37.9265 (rank=36.2933, pen=1.6332, g=0.76) | Val NDCG@10 0.018277 | NDCG@20 0.022191 | Recall@20 0.048678 
+[2026-12-14 06:40:04]   [MultVAE seed42] Ep 179/300 (2.9s, total 563s) | Loss 37.9739 (rank=36.3344, pen=1.6395, g=0.75) | Val NDCG@10 0.018167 | NDCG@20 0.022012 | Recall@20 0.048165 
+[2026-12-14 06:40:08]   [MultVAE seed42] Ep 180/300 (2.9s, total 567s) | Loss 37.9469 (rank=36.2912, pen=1.6557, g=0.76) | Val NDCG@10 0.018230 | NDCG@20 0.022032 | Recall@20 0.048146 
+[2026-12-14 06:40:11]   [MultVAE seed42] Ep 181/300 (2.9s, total 570s) | Loss 37.9232 (rank=36.2687, pen=1.6545, g=0.74) | Val NDCG@10 0.018174 | NDCG@20 0.022033 | Recall@20 0.048062 
+[2026-12-14 06:40:14]   [MultVAE seed42] Ep 182/300 (2.9s, total 573s) | Loss 37.8997 (rank=36.2393, pen=1.6603, g=0.75) | Val NDCG@10 0.018151 | NDCG@20 0.021932 | Recall@20 0.047755 
+[2026-12-14 06:40:17]   [MultVAE seed42] Ep 183/300 (2.9s, total 576s) | Loss 37.8786 (rank=36.2051, pen=1.6735, g=0.74) | Val NDCG@10 0.018240 | NDCG@20 0.022063 | Recall@20 0.048072 
+[2026-12-14 06:40:20]   [MultVAE seed42] Ep 184/300 (2.9s, total 579s) | Loss 37.9055 (rank=36.2246, pen=1.6809, g=0.74) | Val NDCG@10 0.018253 | NDCG@20 0.022128 | Recall@20 0.048090 
+[2026-12-14 06:40:23]   [MultVAE seed42] Ep 185/300 (2.9s, total 582s) | Loss 37.8507 (rank=36.1653, pen=1.6854, g=0.75) | Val NDCG@10 0.018022 | NDCG@20 0.021868 | Recall@20 0.047755 
+[2026-12-14 06:40:26]   [MultVAE seed42] Ep 186/300 (2.9s, total 585s) | Loss 37.8530 (rank=36.1577, pen=1.6952, g=0.75) | Val NDCG@10 0.018337 | NDCG@20 0.022190 | Recall@20 0.048286 
+[2026-12-14 06:40:29]   [MultVAE seed42] Ep 187/300 (2.9s, total 588s) | Loss 37.7930 (rank=36.0888, pen=1.7042, g=0.76) | Val NDCG@10 0.018174 | NDCG@20 0.022004 | Recall@20 0.048016 
+[2026-12-14 06:40:33]   [MultVAE seed42] Ep 188/300 (2.9s, total 592s) | Loss 37.7959 (rank=36.0908, pen=1.7051, g=0.76) | Val NDCG@10 0.018323 | NDCG@20 0.022228 | Recall@20 0.048435 
+[2026-12-14 06:40:36]   [MultVAE seed42] Ep 189/300 (2.9s, total 595s) | Loss 37.8018 (rank=36.0873, pen=1.7144, g=0.74) | Val NDCG@10 0.018104 | NDCG@20 0.021917 | Recall@20 0.047820 
+[2026-12-14 06:40:39]   [MultVAE seed42] Ep 190/300 (2.9s, total 598s) | Loss 37.7359 (rank=36.0092, pen=1.7267, g=0.75) | Val NDCG@10 0.018191 | NDCG@20 0.022066 | Recall@20 0.048128 
+[2026-12-14 06:40:42]   [MultVAE seed42] Ep 191/300 (2.9s, total 601s) | Loss 37.7380 (rank=36.0089, pen=1.7290, g=0.76) | Val NDCG@10 0.018275 | NDCG@20 0.022098 | Recall@20 0.047950 
+[2026-12-14 06:40:45]   [MultVAE seed42] Ep 192/300 (2.9s, total 604s) | Loss 37.6900 (rank=35.9513, pen=1.7387, g=0.75) | Val NDCG@10 0.018417 | NDCG@20 0.022302 | Recall@20 0.048575 
+[2026-12-14 06:40:48]   [MultVAE seed42] Ep 193/300 (2.9s, total 607s) | Loss 37.7853 (rank=36.0370, pen=1.7483, g=0.75) | Val NDCG@10 0.018109 | NDCG@20 0.021967 | Recall@20 0.047848 
+[2026-12-14 06:40:51]   [MultVAE seed42] Ep 194/300 (2.9s, total 610s) | Loss 37.7491 (rank=35.9950, pen=1.7542, g=0.76) | Val NDCG@10 0.018297 | NDCG@20 0.022136 | Recall@20 0.047988 
+[2026-12-14 06:40:55]   [MultVAE seed42] Ep 195/300 (2.9s, total 614s) | Loss 37.7136 (rank=35.9556, pen=1.7580, g=0.75) | Val NDCG@10 0.018218 | NDCG@20 0.022159 | Recall@20 0.048426 
+[2026-12-14 06:40:58]   [MultVAE seed42] Ep 196/300 (2.9s, total 617s) | Loss 37.6979 (rank=35.9310, pen=1.7669, g=0.76) | Val NDCG@10 0.018249 | NDCG@20 0.022108 | Recall@20 0.048174 
+[2026-12-14 06:41:01]   [MultVAE seed42] Ep 197/300 (2.9s, total 620s) | Loss 37.6513 (rank=35.8725, pen=1.7788, g=0.77) | Val NDCG@10 0.018297 | NDCG@20 0.022159 | Recall@20 0.048156 
+[2026-12-14 06:41:04]   [MultVAE seed42] Ep 198/300 (2.9s, total 623s) | Loss 37.7118 (rank=35.9301, pen=1.7816, g=0.79) | Val NDCG@10 0.018184 | NDCG@20 0.022065 | Recall@20 0.048342 
+[2026-12-14 06:41:07]   [MultVAE seed42] Ep 199/300 (2.9s, total 626s) | Loss 37.6174 (rank=35.8228, pen=1.7946, g=0.78) | Val NDCG@10 0.017954 | NDCG@20 0.021809 | Recall@20 0.047736 
+[2026-12-14 06:41:10]   [MultVAE seed42] Ep 200/300 (2.9s, total 629s) | Loss 37.6973 (rank=35.8998, pen=1.7975, g=0.77) | Val NDCG@10 0.018065 | NDCG@20 0.022008 | Recall@20 0.047969 
+[2026-12-14 06:41:13]   [MultVAE seed42] Ep 201/300 (2.9s, total 632s) | Loss 37.6402 (rank=35.8323, pen=1.8078, g=0.76) | Val NDCG@10 0.018350 | NDCG@20 0.022189 | Recall@20 0.048240 
+[2026-12-14 06:41:17]   [MultVAE seed42] Ep 202/300 (2.9s, total 636s) | Loss 37.6063 (rank=35.7989, pen=1.8074, g=0.78) | Val NDCG@10 0.018233 | NDCG@20 0.022081 | Recall@20 0.048305 
+[2026-12-14 06:41:20]   [MultVAE seed42] Ep 203/300 (2.9s, total 639s) | Loss 37.6393 (rank=35.8174, pen=1.8219, g=0.77) | Val NDCG@10 0.018170 | NDCG@20 0.022045 | Recall@20 0.048286 
+[2026-12-14 06:41:23]   [MultVAE seed42] Ep 204/300 (2.9s, total 642s) | Loss 37.6278 (rank=35.7994, pen=1.8284, g=0.79) | Val NDCG@10 0.018131 | NDCG@20 0.022034 | Recall@20 0.048323 
+[2026-12-14 06:41:26]   [MultVAE seed42] Ep 205/300 (2.9s, total 645s) | Loss 37.5956 (rank=35.7586, pen=1.8371, g=0.80) | Val NDCG@10 0.018096 | NDCG@20 0.021963 | Recall@20 0.048118 
+[2026-12-14 06:41:29]   [MultVAE seed42] Ep 206/300 (2.9s, total 648s) | Loss 37.5878 (rank=35.7441, pen=1.8437, g=0.77) | Val NDCG@10 0.018312 | NDCG@20 0.022090 | Recall@20 0.048044 
+[2026-12-14 06:41:32]   [MultVAE seed42] Ep 207/300 (2.9s, total 651s) | Loss 37.5654 (rank=35.7122, pen=1.8531, g=0.77) | Val NDCG@10 0.018389 | NDCG@20 0.022176 | Recall@20 0.048184 
+[2026-12-14 06:41:35]   [MultVAE seed42] Ep 208/300 (2.9s, total 654s) | Loss 37.5182 (rank=35.6598, pen=1.8584, g=0.78) | Val NDCG@10 0.018256 | NDCG@20 0.022080 | Recall@20 0.048156 
+[2026-12-14 06:41:38]   [MultVAE seed42] Ep 209/300 (2.9s, total 657s) | Loss 37.5369 (rank=35.6731, pen=1.8639, g=0.77) | Val NDCG@10 0.018267 | NDCG@20 0.022065 | Recall@20 0.048109 
+[2026-12-14 06:41:42]   [MultVAE seed42] Ep 210/300 (2.9s, total 661s) | Loss 37.5341 (rank=35.6614, pen=1.8727, g=0.78) | Val NDCG@10 0.018279 | NDCG@20 0.022059 | Recall@20 0.048072 
+[2026-12-14 06:41:45]   [MultVAE seed42] Ep 211/300 (2.9s, total 664s) | Loss 37.5062 (rank=35.6267, pen=1.8795, g=0.76) | Val NDCG@10 0.018331 | NDCG@20 0.022161 | Recall@20 0.048295 
+[2026-12-14 06:41:48]   [MultVAE seed42] Ep 212/300 (2.9s, total 667s) | Loss 37.4886 (rank=35.5998, pen=1.8888, g=0.76) | Val NDCG@10 0.018264 | NDCG@20 0.022103 | Recall@20 0.048184 
+[2026-12-14 06:41:51]   [MultVAE seed42] Ep 213/300 (2.9s, total 670s) | Loss 37.5265 (rank=35.6327, pen=1.8938, g=0.77) | Val NDCG@10 0.018213 | NDCG@20 0.021957 | Recall@20 0.047801 
+[2026-12-14 06:41:54]   [MultVAE seed42] Ep 214/300 (2.9s, total 673s) | Loss 37.5195 (rank=35.6162, pen=1.9033, g=0.78) | Val NDCG@10 0.018219 | NDCG@20 0.022175 | Recall@20 0.048482 
+[2026-12-14 06:41:57]   [MultVAE seed42] Ep 215/300 (2.9s, total 676s) | Loss 37.4451 (rank=35.5350, pen=1.9100, g=0.79) | Val NDCG@10 0.018207 | NDCG@20 0.022040 | Recall@20 0.048137 
+[2026-12-14 06:42:00]   [MultVAE seed42] Ep 216/300 (2.9s, total 679s) | Loss 37.4431 (rank=35.5246, pen=1.9185, g=0.78) | Val NDCG@10 0.018336 | NDCG@20 0.022082 | Recall@20 0.048006 
+[2026-12-14 06:42:04]   [MultVAE seed42] Ep 217/300 (2.9s, total 683s) | Loss 37.4276 (rank=35.5025, pen=1.9251, g=0.77) | Val NDCG@10 0.018254 | NDCG@20 0.022014 | Recall@20 0.047969 
+[2026-12-14 06:42:07]   [MultVAE seed42] Ep 218/300 (2.9s, total 686s) | Loss 37.4762 (rank=35.5432, pen=1.9330, g=0.77) | Val NDCG@10 0.018168 | NDCG@20 0.021914 | Recall@20 0.047717 
+[2026-12-14 06:42:10]   [MultVAE seed42] Ep 219/300 (2.9s, total 689s) | Loss 37.4360 (rank=35.4947, pen=1.9413, g=0.76) | Val NDCG@10 0.018218 | NDCG@20 0.022127 | Recall@20 0.048249 
+[2026-12-14 06:42:13]   [MultVAE seed42] Ep 220/300 (2.9s, total 692s) | Loss 37.4254 (rank=35.4809, pen=1.9445, g=0.79) | Val NDCG@10 0.018221 | NDCG@20 0.022071 | Recall@20 0.048202 
+[2026-12-14 06:42:16]   [MultVAE seed42] Ep 221/300 (2.9s, total 695s) | Loss 37.4143 (rank=35.4615, pen=1.9528, g=0.78) | Val NDCG@10 0.018073 | NDCG@20 0.021888 | Recall@20 0.047792 
+[2026-12-14 06:42:19]   [MultVAE seed42] Ep 222/300 (2.9s, total 698s) | Loss 37.4213 (rank=35.4630, pen=1.9583, g=0.77) | Val NDCG@10 0.018211 | NDCG@20 0.021965 | Recall@20 0.047540 
+[2026-12-14 06:42:22]   [MultVAE seed42] Ep 223/300 (2.9s, total 701s) | Loss 37.3438 (rank=35.3739, pen=1.9699, g=0.77) | Val NDCG@10 0.018159 | NDCG@20 0.022013 | Recall@20 0.048034 
+[2026-12-14 06:42:26]   [MultVAE seed42] Ep 224/300 (2.9s, total 705s) | Loss 37.4313 (rank=35.4622, pen=1.9691, g=0.79) | Val NDCG@10 0.018386 | NDCG@20 0.022235 | Recall@20 0.048370 
+[2026-12-14 06:42:29]   [MultVAE seed42] Ep 225/300 (2.9s, total 708s) | Loss 37.3963 (rank=35.4186, pen=1.9776, g=0.77) | Val NDCG@10 0.018332 | NDCG@20 0.022214 | Recall@20 0.048267 
+[2026-12-14 06:42:32]   [MultVAE seed42] Ep 226/300 (2.9s, total 711s) | Loss 37.3678 (rank=35.3779, pen=1.9899, g=0.80) | Val NDCG@10 0.018274 | NDCG@20 0.022138 | Recall@20 0.048202 
+[2026-12-14 06:42:35]   [MultVAE seed42] Ep 227/300 (2.9s, total 714s) | Loss 37.3548 (rank=35.3595, pen=1.9954, g=0.78) | Val NDCG@10 0.017997 | NDCG@20 0.021825 | Recall@20 0.047717 
+[2026-12-14 06:42:38]   [MultVAE seed42] Ep 228/300 (2.9s, total 717s) | Loss 37.3231 (rank=35.3189, pen=2.0042, g=0.76) | Val NDCG@10 0.018174 | NDCG@20 0.022001 | Recall@20 0.047941 
+[2026-12-14 06:42:41]   [MultVAE seed42] Ep 229/300 (2.9s, total 720s) | Loss 37.3345 (rank=35.3248, pen=2.0097, g=0.79) | Val NDCG@10 0.018281 | NDCG@20 0.022090 | Recall@20 0.048249 
+[2026-12-14 06:42:44]   [MultVAE seed42] Ep 230/300 (2.9s, total 723s) | Loss 37.2923 (rank=35.2706, pen=2.0217, g=0.77) | Val NDCG@10 0.018166 | NDCG@20 0.021966 | Recall@20 0.047904 
+[2026-12-14 06:42:48]   [MultVAE seed42] Ep 231/300 (2.9s, total 727s) | Loss 37.3341 (rank=35.3082, pen=2.0259, g=0.75) | Val NDCG@10 0.018064 | NDCG@20 0.021852 | Recall@20 0.047755 
+[2026-12-14 06:42:51]   [MultVAE seed42] Ep 232/300 (2.9s, total 730s) | Loss 37.2960 (rank=35.2662, pen=2.0298, g=0.78) | Val NDCG@10 0.018229 | NDCG@20 0.022042 | Recall@20 0.048090 
+[2026-12-14 06:42:54]   [MultVAE seed42] Ep 233/300 (2.9s, total 733s) | Loss 37.3185 (rank=35.2797, pen=2.0388, g=0.79) | Val NDCG@10 0.018093 | NDCG@20 0.021911 | Recall@20 0.047876 
+[2026-12-14 06:42:57]   [MultVAE seed42] Ep 234/300 (2.9s, total 736s) | Loss 37.3190 (rank=35.2699, pen=2.0491, g=0.79) | Val NDCG@10 0.018079 | NDCG@20 0.021924 | Recall@20 0.047941 
+[2026-12-14 06:43:00]   [MultVAE seed42] Ep 235/300 (2.9s, total 739s) | Loss 37.3342 (rank=35.2804, pen=2.0538, g=0.77) | Val NDCG@10 0.017917 | NDCG@20 0.021901 | Recall@20 0.048128 
+[2026-12-14 06:43:03]   [MultVAE seed42] Ep 236/300 (2.9s, total 742s) | Loss 37.3174 (rank=35.2565, pen=2.0609, g=0.78) | Val NDCG@10 0.018058 | NDCG@20 0.021904 | Recall@20 0.047736 
+[2026-12-14 06:43:06]   [MultVAE seed42] Ep 237/300 (2.9s, total 745s) | Loss 37.2827 (rank=35.2143, pen=2.0684, g=0.77) | Val NDCG@10 0.018193 | NDCG@20 0.021991 | Recall@20 0.047652 
+[2026-12-14 06:43:09]   [MultVAE seed42] Ep 238/300 (2.9s, total 748s) | Loss 37.2617 (rank=35.1862, pen=2.0755, g=0.79) | Val NDCG@10 0.018213 | NDCG@20 0.022024 | Recall@20 0.047773 
+[2026-12-14 06:43:13]   [MultVAE seed42] Ep 239/300 (2.9s, total 752s) | Loss 37.2894 (rank=35.2078, pen=2.0816, g=0.77) | Val NDCG@10 0.018171 | NDCG@20 0.022018 | Recall@20 0.047782 
+[2026-12-14 06:43:16]   [MultVAE seed42] Ep 240/300 (2.9s, total 755s) | Loss 37.2606 (rank=35.1752, pen=2.0854, g=0.77) | Val NDCG@10 0.018140 | NDCG@20 0.021890 | Recall@20 0.047540 
+[2026-12-14 06:43:19]   [MultVAE seed42] Ep 241/300 (2.9s, total 758s) | Loss 37.2742 (rank=35.1786, pen=2.0955, g=0.79) | Val NDCG@10 0.018316 | NDCG@20 0.022001 | Recall@20 0.047671 
+[2026-12-14 06:43:22]   [MultVAE seed42] Ep 242/300 (2.9s, total 761s) | Loss 37.2732 (rank=35.1691, pen=2.1041, g=0.78) | Val NDCG@10 0.018260 | NDCG@20 0.021968 | Recall@20 0.047559 
+[2026-12-14 06:43:25]   [MultVAE seed42] Ep 243/300 (2.9s, total 764s) | Loss 37.2543 (rank=35.1471, pen=2.1072, g=0.81) | Val NDCG@10 0.018318 | NDCG@20 0.022016 | Recall@20 0.047661 
+[2026-12-14 06:43:28]   [MultVAE seed42] Ep 244/300 (2.9s, total 767s) | Loss 37.2284 (rank=35.1104, pen=2.1180, g=0.80) | Val NDCG@10 0.018375 | NDCG@20 0.022069 | Recall@20 0.047717 
+[2026-12-14 06:43:31]   [MultVAE seed42] Ep 245/300 (2.9s, total 770s) | Loss 37.1985 (rank=35.0751, pen=2.1234, g=0.80) | Val NDCG@10 0.018329 | NDCG@20 0.022159 | Recall@20 0.048100 
+[2026-12-14 06:43:35]   [MultVAE seed42] Ep 246/300 (2.9s, total 774s) | Loss 37.2092 (rank=35.0857, pen=2.1235, g=0.78) | Val NDCG@10 0.018402 | NDCG@20 0.022116 | Recall@20 0.047838 
+[2026-12-14 06:43:38]   [MultVAE seed42] Ep 247/300 (2.9s, total 777s) | Loss 37.2243 (rank=35.0839, pen=2.1404, g=0.79) | Val NDCG@10 0.018248 | NDCG@20 0.021951 | Recall@20 0.047465 
+[2026-12-14 06:43:41]   [MultVAE seed42] Ep 248/300 (2.9s, total 780s) | Loss 37.2482 (rank=35.1088, pen=2.1394, g=0.79) | Val NDCG@10 0.018356 | NDCG@20 0.022208 | Recall@20 0.048230 
+[2026-12-14 06:43:44]   [MultVAE seed42] Ep 249/300 (2.9s, total 783s) | Loss 37.2250 (rank=35.0727, pen=2.1523, g=0.83) | Val NDCG@10 0.018305 | NDCG@20 0.022138 | Recall@20 0.047960 
+[2026-12-14 06:43:47]   [MultVAE seed42] Ep 250/300 (2.9s, total 786s) | Loss 37.2388 (rank=35.0844, pen=2.1544, g=0.80) | Val NDCG@10 0.018114 | NDCG@20 0.021963 | Recall@20 0.047876 
+[2026-12-14 06:43:50]   [MultVAE seed42] Ep 251/300 (2.9s, total 789s) | Loss 37.2128 (rank=35.0479, pen=2.1649, g=0.78) | Val NDCG@10 0.018361 | NDCG@20 0.022097 | Recall@20 0.047792 
+[2026-12-14 06:43:53]   [MultVAE seed42] Ep 252/300 (2.9s, total 792s) | Loss 37.2371 (rank=35.0680, pen=2.1692, g=0.78) | Val NDCG@10 0.018183 | NDCG@20 0.021865 | Recall@20 0.047400 
+[2026-12-14 06:43:56]   [MultVAE seed42] Ep 253/300 (2.9s, total 795s) | Loss 37.2391 (rank=35.0626, pen=2.1766, g=0.78) | Val NDCG@10 0.018248 | NDCG@20 0.021975 | Recall@20 0.047484 
+[2026-12-14 06:44:00]   [MultVAE seed42] Ep 254/300 (2.9s, total 799s) | Loss 37.2362 (rank=35.0516, pen=2.1847, g=0.78) | Val NDCG@10 0.018287 | NDCG@20 0.022087 | Recall@20 0.047997 
+[2026-12-14 06:44:03]   [MultVAE seed42] Ep 255/300 (2.9s, total 802s) | Loss 37.1696 (rank=34.9770, pen=2.1926, g=0.78) | Val NDCG@10 0.018323 | NDCG@20 0.022123 | Recall@20 0.047838 
+[2026-12-14 06:44:06]   [MultVAE seed42] Ep 256/300 (2.9s, total 805s) | Loss 37.1718 (rank=34.9755, pen=2.1964, g=0.78) | Val NDCG@10 0.018324 | NDCG@20 0.022140 | Recall@20 0.048090 
+[2026-12-14 06:44:09]   [MultVAE seed42] Ep 257/300 (2.9s, total 808s) | Loss 37.1706 (rank=34.9579, pen=2.2127, g=0.79) | Val NDCG@10 0.018305 | NDCG@20 0.022167 | Recall@20 0.048137 
+[2026-12-14 06:44:12]   [MultVAE seed42] Ep 258/300 (2.9s, total 811s) | Loss 37.1489 (rank=34.9347, pen=2.2142, g=0.79) | Val NDCG@10 0.018211 | NDCG@20 0.022073 | Recall@20 0.047960 
+[2026-12-14 06:44:15]   [MultVAE seed42] Ep 259/300 (2.9s, total 814s) | Loss 37.1855 (rank=34.9641, pen=2.2213, g=0.78) | Val NDCG@10 0.018273 | NDCG@20 0.022056 | Recall@20 0.047792 
+[2026-12-14 06:44:18]   [MultVAE seed42] Ep 260/300 (2.9s, total 817s) | Loss 37.1323 (rank=34.9009, pen=2.2314, g=0.77) | Val NDCG@10 0.018287 | NDCG@20 0.022211 | Recall@20 0.048295 
+[2026-12-14 06:44:22]   [MultVAE seed42] Ep 261/300 (2.9s, total 821s) | Loss 37.1304 (rank=34.8953, pen=2.2350, g=0.79) | Val NDCG@10 0.018186 | NDCG@20 0.022078 | Recall@20 0.048249 
+[2026-12-14 06:44:25]   [MultVAE seed42] Ep 262/300 (2.9s, total 824s) | Loss 37.1631 (rank=34.9224, pen=2.2407, g=0.84) | Val NDCG@10 0.018260 | NDCG@20 0.022170 | Recall@20 0.048286 
+[2026-12-14 06:44:28]   [MultVAE seed42] Ep 263/300 (2.9s, total 827s) | Loss 37.2132 (rank=34.9622, pen=2.2510, g=0.81) | Val NDCG@10 0.018189 | NDCG@20 0.021989 | Recall@20 0.047801 
+[2026-12-14 06:44:31]   [MultVAE seed42] Ep 264/300 (2.9s, total 830s) | Loss 37.1221 (rank=34.8603, pen=2.2617, g=0.80) | Val NDCG@10 0.018077 | NDCG@20 0.021891 | Recall@20 0.047773 
+[2026-12-14 06:44:34]   [MultVAE seed42] Ep 265/300 (2.9s, total 833s) | Loss 37.1282 (rank=34.8647, pen=2.2635, g=0.80) | Val NDCG@10 0.018292 | NDCG@20 0.022161 | Recall@20 0.048230 
+[2026-12-14 06:44:37]   [MultVAE seed42] Ep 266/300 (2.9s, total 836s) | Loss 37.1543 (rank=34.8767, pen=2.2776, g=0.81) | Val NDCG@10 0.018300 | NDCG@20 0.022236 | Recall@20 0.048379 
+[2026-12-14 06:44:40]   [MultVAE seed42] Ep 267/300 (2.9s, total 839s) | Loss 37.1399 (rank=34.8604, pen=2.2795, g=0.82) | Val NDCG@10 0.018093 | NDCG@20 0.022059 | Recall@20 0.048361 
+[2026-12-14 06:44:44]   [MultVAE seed42] Ep 268/300 (2.9s, total 843s) | Loss 37.1037 (rank=34.8199, pen=2.2838, g=0.78) | Val NDCG@10 0.018379 | NDCG@20 0.022244 | Recall@20 0.048351 
+[2026-12-14 06:44:47]   [MultVAE seed42] Ep 269/300 (2.9s, total 846s) | Loss 37.1087 (rank=34.8249, pen=2.2837, g=0.80) | Val NDCG@10 0.018243 | NDCG@20 0.022240 | Recall@20 0.048641 
+[2026-12-14 06:44:50]   [MultVAE seed42] Ep 270/300 (2.9s, total 849s) | Loss 37.0883 (rank=34.7869, pen=2.3015, g=0.79) | Val NDCG@10 0.018276 | NDCG@20 0.022222 | Recall@20 0.048417 
+[2026-12-14 06:44:53]   [MultVAE seed42] Ep 271/300 (2.9s, total 852s) | Loss 37.1386 (rank=34.8381, pen=2.3004, g=0.80) | Val NDCG@10 0.018242 | NDCG@20 0.022094 | Recall@20 0.047997 
+[2026-12-14 06:44:56]   [MultVAE seed42] Ep 272/300 (2.9s, total 855s) | Loss 37.0793 (rank=34.7665, pen=2.3128, g=0.79) | Val NDCG@10 0.018188 | NDCG@20 0.022017 | Recall@20 0.048034 
+[2026-12-14 06:44:59]   [MultVAE seed42] Ep 273/300 (2.9s, total 858s) | Loss 37.0961 (rank=34.7865, pen=2.3096, g=0.77) | Val NDCG@10 0.018141 | NDCG@20 0.021961 | Recall@20 0.047950 
+[2026-12-14 06:45:02]   [MultVAE seed42] Ep 274/300 (2.9s, total 861s) | Loss 37.1210 (rank=34.7941, pen=2.3269, g=0.78) | Val NDCG@10 0.018258 | NDCG@20 0.022118 | Recall@20 0.048174 
+[2026-12-14 06:45:06]   [MultVAE seed42] Ep 275/300 (2.9s, total 865s) | Loss 37.0844 (rank=34.7508, pen=2.3336, g=0.80) | Val NDCG@10 0.018389 | NDCG@20 0.022393 | Recall@20 0.048734 
+[2026-12-14 06:45:09]   [MultVAE seed42] Ep 276/300 (2.9s, total 868s) | Loss 37.1173 (rank=34.7754, pen=2.3419, g=0.80) | Val NDCG@10 0.018255 | NDCG@20 0.022115 | Recall@20 0.048165 
+[2026-12-14 06:45:12]   [MultVAE seed42] Ep 277/300 (2.9s, total 871s) | Loss 37.0975 (rank=34.7540, pen=2.3435, g=0.80) | Val NDCG@10 0.018259 | NDCG@20 0.022158 | Recall@20 0.048305 
+[2026-12-14 06:45:15]   [MultVAE seed42] Ep 278/300 (2.9s, total 874s) | Loss 37.1103 (rank=34.7614, pen=2.3489, g=0.81) | Val NDCG@10 0.018299 | NDCG@20 0.022177 | Recall@20 0.048193 
+[2026-12-14 06:45:18]   [MultVAE seed42] Ep 279/300 (2.9s, total 877s) | Loss 37.0793 (rank=34.7197, pen=2.3597, g=0.82) | Val NDCG@10 0.018376 | NDCG@20 0.022211 | Recall@20 0.048184 
+[2026-12-14 06:45:21]   [MultVAE seed42] Ep 280/300 (2.9s, total 880s) | Loss 37.1248 (rank=34.7561, pen=2.3687, g=0.82) | Val NDCG@10 0.018278 | NDCG@20 0.022172 | Recall@20 0.048277 
+[2026-12-14 06:45:24]   [MultVAE seed42] Ep 281/300 (2.9s, total 883s) | Loss 37.1204 (rank=34.7492, pen=2.3712, g=0.82) | Val NDCG@10 0.018268 | NDCG@20 0.022189 | Recall@20 0.048435 
+[2026-12-14 06:45:28]   [MultVAE seed42] Ep 282/300 (2.9s, total 886s) | Loss 37.1221 (rank=34.7404, pen=2.3817, g=0.83) | Val NDCG@10 0.018224 | NDCG@20 0.022101 | Recall@20 0.048118 
+[2026-12-14 06:45:31]   [MultVAE seed42] Ep 283/300 (2.9s, total 890s) | Loss 37.0813 (rank=34.6955, pen=2.3857, g=0.81) | Val NDCG@10 0.018263 | NDCG@20 0.022126 | Recall@20 0.048081 
+[2026-12-14 06:45:34]   [MultVAE seed42] Ep 284/300 (2.9s, total 893s) | Loss 37.1032 (rank=34.7054, pen=2.3978, g=0.81) | Val NDCG@10 0.018073 | NDCG@20 0.022105 | Recall@20 0.048407 
+[2026-12-14 06:45:37]   [MultVAE seed42] Ep 285/300 (2.9s, total 896s) | Loss 37.0921 (rank=34.6957, pen=2.3964, g=0.80) | Val NDCG@10 0.018216 | NDCG@20 0.022200 | Recall@20 0.048669 
+[2026-12-14 06:45:40]   [MultVAE seed42] Ep 286/300 (2.9s, total 899s) | Loss 37.0711 (rank=34.6635, pen=2.4076, g=0.82) | Val NDCG@10 0.018176 | NDCG@20 0.022084 | Recall@20 0.048529 
+[2026-12-14 06:45:43]   [MultVAE seed42] Ep 287/300 (2.9s, total 902s) | Loss 37.0768 (rank=34.6692, pen=2.4076, g=0.82) | Val NDCG@10 0.018233 | NDCG@20 0.022124 | Recall@20 0.048286 
+[2026-12-14 06:45:46]   [MultVAE seed42] Ep 288/300 (2.9s, total 905s) | Loss 37.1141 (rank=34.6880, pen=2.4261, g=0.81) | Val NDCG@10 0.018388 | NDCG@20 0.022368 | Recall@20 0.048762 
+[2026-12-14 06:45:49]   [MultVAE seed42] Ep 289/300 (2.9s, total 908s) | Loss 37.0761 (rank=34.6614, pen=2.4147, g=0.79) | Val NDCG@10 0.018224 | NDCG@20 0.022037 | Recall@20 0.048062 
+[2026-12-14 06:45:53]   [MultVAE seed42] Ep 290/300 (2.9s, total 912s) | Loss 37.0786 (rank=34.6438, pen=2.4348, g=0.79) | Val NDCG@10 0.018548 | NDCG@20 0.022418 | Recall@20 0.048678 
+[2026-12-14 06:45:56]   [MultVAE seed42] Ep 291/300 (2.9s, total 915s) | Loss 37.0256 (rank=34.5965, pen=2.4291, g=0.83) | Val NDCG@10 0.018354 | NDCG@20 0.022208 | Recall@20 0.048389 
+[2026-12-14 06:45:59]   [MultVAE seed42] Ep 292/300 (2.9s, total 918s) | Loss 37.0767 (rank=34.6321, pen=2.4446, g=0.82) | Val NDCG@10 0.018434 | NDCG@20 0.022305 | Recall@20 0.048202 
+[2026-12-14 06:46:02]   [MultVAE seed42] Ep 293/300 (2.9s, total 921s) | Loss 37.0656 (rank=34.6112, pen=2.4544, g=0.81) | Val NDCG@10 0.018427 | NDCG@20 0.022237 | Recall@20 0.048221 
+[2026-12-14 06:46:05]   [MultVAE seed42] Ep 294/300 (2.9s, total 924s) | Loss 36.9710 (rank=34.5141, pen=2.4569, g=0.82) | Val NDCG@10 0.018380 | NDCG@20 0.022076 | Recall@20 0.047801 
+[2026-12-14 06:46:08]   [MultVAE seed42] Ep 295/300 (2.9s, total 927s) | Loss 37.0908 (rank=34.6233, pen=2.4676, g=0.80) | Val NDCG@10 0.018198 | NDCG@20 0.022053 | Recall@20 0.047894 
+[2026-12-14 06:46:11]   [MultVAE seed42] Ep 296/300 (2.9s, total 930s) | Loss 37.0093 (rank=34.5388, pen=2.4705, g=0.79) | Val NDCG@10 0.018293 | NDCG@20 0.022086 | Recall@20 0.047792 
+[2026-12-14 06:46:15]   [MultVAE seed42] Ep 297/300 (2.9s, total 934s) | Loss 37.0426 (rank=34.5689, pen=2.4737, g=0.79) | Val NDCG@10 0.018198 | NDCG@20 0.022014 | Recall@20 0.047689 
+[2026-12-14 06:46:18]   [MultVAE seed42] Ep 298/300 (2.9s, total 937s) | Loss 37.0661 (rank=34.5816, pen=2.4844, g=0.81) | Val NDCG@10 0.018235 | NDCG@20 0.022048 | Recall@20 0.047671 
+[2026-12-14 06:46:21]   [MultVAE seed42] Ep 299/300 (2.9s, total 940s) | Loss 37.0421 (rank=34.5510, pen=2.4912, g=0.80) | Val NDCG@10 0.018206 | NDCG@20 0.021943 | Recall@20 0.047437 
+[2026-12-14 06:46:24]   [MultVAE seed42] Ep 300/300 (2.9s, total 943s) | Loss 37.0577 (rank=34.5610, pen=2.4967, g=0.83) | Val NDCG@10 0.018398 | NDCG@20 0.022189 | Recall@20 0.047941 
+[2026-12-14 06:46:26] FINISHED | best_epoch=23 | train_seconds=943.2s | peak_vram=4633.0MB
+[2026-12-14 06:46:26] --- Final VAL Stratified Metrics ---
+[2026-12-14 06:46:26]   [3<=n_u<=5] n= 68030 | NDCG@10=0.02088 | NDCG@20=0.02525 | Recall@10=0.03690 | Recall@20=0.05426 | Cov@20=0.0864 | PopOverlap@20=0.1552
+[2026-12-14 06:46:26]   [n_u>5    ] n= 39185 | NDCG@10=0.01593 | NDCG@20=0.02018 | Recall@10=0.03062 | Recall@20=0.04759 | Cov@20=0.0847 | PopOverlap@20=0.1387
+[2026-12-14 06:46:26]   [all      ] n=107215 | NDCG@10=0.01907 | NDCG@20=0.02340 | Recall@10=0.03460 | Recall@20=0.05182 | Cov@20=0.0948 | PopOverlap@20=0.1491
+[2026-12-14 06:46:26] --- Final TEST Stratified Metrics ---
+[2026-12-14 06:46:26]   [3<=n_u<=5] n= 67981 | NDCG@10=0.01564 | NDCG@20=0.01917 | Recall@10=0.02842 | Recall@20=0.04248 | Cov@20=0.0865 | PopOverlap@20=0.1548
+[2026-12-14 06:46:26]   [n_u>5    ] n= 39106 | NDCG@10=0.01341 | NDCG@20=0.01679 | Recall@10=0.02544 | Recall@20=0.03879 | Cov@20=0.0847 | PopOverlap@20=0.1385
+[2026-12-14 06:46:26]   [all      ] n=107087 | NDCG@10=0.01483 | NDCG@20=0.01830 | Recall@10=0.02733 | Recall@20=0.04113 | Cov@20=0.0949 | PopOverlap@20=0.1489

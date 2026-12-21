@@ -1,0 +1,38 @@
+\begin{table}[t]
+\centering
+\caption{Full-catalog test results (three-seed means). Best in bold, strongest baseline underlined; Gain is over the strongest baseline.}
+\label{tab:main}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.88}
+\footnotesize
+\begin{tabular}{llcccccr}
+\toprule
+Data & Metric & FISM & Mult-VAE & LightGCN & LightCCF & PRE-CF & Gain \\
+\midrule
+\multirow{4}{*}{Elec-25} & NDCG@10 & \underline{0.0140} & 0.0135 & 0.0056 & 0.0054 & \textbf{0.0142} & +1.3\% \\
+ & NDCG@20 & \underline{0.0178} & 0.0176 & 0.0068 & 0.0068 & \textbf{0.0179} & +0.6\% \\
+ & Recall@10 & \underline{0.0266} & 0.0252 & 0.0104 & 0.0100 & \textbf{0.0276} & +3.5\% \\
+ & Recall@20 & \underline{0.0418} & 0.0415 & 0.0155 & 0.0157 & \textbf{0.0425} & +1.7\% \\
+\midrule
+\multirow{4}{*}{Elec-50} & NDCG@10 & \underline{0.0155} & 0.0136 & 0.0129 & 0.0121 & \textbf{0.0178} & +14.9\% \\
+ & NDCG@20 & \underline{0.0195} & 0.0179 & 0.0161 & 0.0143 & \textbf{0.0221} & +13.0\% \\
+ & Recall@10 & \underline{0.0294} & 0.0254 & 0.0242 & 0.0212 & \textbf{0.0328} & +11.5\% \\
+ & Recall@20 & \underline{0.0455} & 0.0425 & 0.0371 & 0.0301 & \textbf{0.0498} & +9.4\% \\
+\midrule
+\multirow{4}{*}{Elec-75} & NDCG@10 & \underline{0.0179} & 0.0136 & 0.0154 & 0.0170 & \textbf{0.0217} & +21.5\% \\
+ & NDCG@20 & \underline{0.0223} & 0.0171 & 0.0192 & 0.0203 & \textbf{0.0264} & +18.5\% \\
+ & Recall@10 & \underline{0.0335} & 0.0258 & 0.0288 & 0.0304 & \textbf{0.0395} & +18.1\% \\
+ & Recall@20 & \underline{0.0511} & 0.0396 & 0.0438 & 0.0437 & \textbf{0.0582} & +14.0\% \\
+\midrule
+\multirow{4}{*}{Elec-100} & NDCG@10 & 0.0200 & 0.0150 & 0.0169 & \underline{0.0204} & \textbf{0.0252} & +23.2\% \\
+ & NDCG@20 & \underline{0.0246} & 0.0187 & 0.0208 & 0.0244 & \textbf{0.0304} & +23.3\% \\
+ & Recall@10 & \underline{0.0370} & 0.0276 & 0.0312 & 0.0367 & \textbf{0.0452} & +22.0\% \\
+ & Recall@20 & \underline{0.0554} & 0.0422 & 0.0465 & 0.0527 & \textbf{0.0659} & +19.0\% \\
+\midrule
+\multirow{4}{*}{Games} & NDCG@10 & 0.0347 & 0.0359 & 0.0291 & \underline{0.0406} & \textbf{0.0442} & +9.0\% \\
+ & NDCG@20 & 0.0423 & 0.0431 & 0.0347 & \underline{0.0473} & \textbf{0.0524} & +10.7\% \\
+ & Recall@10 & 0.0633 & 0.0645 & 0.0522 & \underline{0.0705} & \textbf{0.0784} & +11.2\% \\
+ & Recall@20 & 0.0938 & 0.0933 & 0.0744 & \underline{0.0974} & \textbf{0.1111} & +14.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}

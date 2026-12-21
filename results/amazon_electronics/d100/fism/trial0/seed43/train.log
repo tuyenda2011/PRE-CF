@@ -1,0 +1,317 @@
+[2026-12-14 06:04:18] ==========================================================================================
+[2026-12-14 06:04:18] START RUN | model=FISM | dataset=amazon_electronics | d=1.0 | seed=43
+[2026-12-14 06:04:18] Environment: {'python': '3.11.18', 'torch': '2.14.1+cu130', 'cuda_version': '13.0', 'device': 'cuda', 'platform': 'Windows-10-10.0.26200-SP0', 'gpu_name': 'NVIDIA GeForce RTX 5050', 'gpu_total_vram_mb': 8150.6, 'cpu_threads': 8, 'cuda_tf32': True, 'amp_dtype': 'torch.bfloat16'}
+[2026-12-14 06:04:18] Catalog: users=124,895, items=44,843, train_edges=858,192, active_items=44,803
+[2026-12-14 06:04:18] Parameters: total_trainable=5,784,747, extra_pefcf=0
+[2026-12-14 06:04:18] Model config: {'embedding_dim': 64, 'alpha': 0.0, 'learning_rate': 0.01, 'reg_weight': 1e-07, 'num_negatives': 4, 'loss_type': 'bce'}
+[2026-12-14 06:04:18] Training args: {'optimizer': 'Adagrad', 'sampling': 'shuffled_edges', 'seed': 43, 'epochs': 300, 'batch_size': 8192, 'patience': 0, 'eval_every': 1, 'eval_batch_size': 2048}
+[2026-12-14 06:04:18] ==========================================================================================
+[2026-12-14 06:04:23]   [FISM seed43] Ep 001/300 (2.7s, total 3s) | Loss 0.6818 (rank=0.6818, pen=0.0000, g=0.00) | Val NDCG@10 0.013090 | NDCG@20 0.017243 | Recall@20 0.041011 [BEST]
+[2026-12-14 06:04:26]   [FISM seed43] Ep 002/300 (2.6s, total 5s) | Loss 0.6420 (rank=0.6419, pen=0.0001, g=0.01) | Val NDCG@10 0.013408 | NDCG@20 0.017707 | Recall@20 0.042475 [BEST]
+[2026-12-14 06:04:28]   [FISM seed43] Ep 003/300 (2.5s, total 8s) | Loss 0.5466 (rank=0.5464, pen=0.0002, g=0.01) | Val NDCG@10 0.013915 | NDCG@20 0.017576 | Recall@20 0.042149 
+[2026-12-14 06:04:31]   [FISM seed43] Ep 004/300 (2.6s, total 11s) | Loss 0.4957 (rank=0.4953, pen=0.0004, g=0.02) | Val NDCG@10 0.013342 | NDCG@20 0.017944 | Recall@20 0.043278 [BEST]
+[2026-12-14 06:04:34]   [FISM seed43] Ep 005/300 (2.6s, total 13s) | Loss 0.4743 (rank=0.4738, pen=0.0005, g=0.02) | Val NDCG@10 0.013781 | NDCG@20 0.017842 | Recall@20 0.042653 
+[2026-12-14 06:04:36]   [FISM seed43] Ep 006/300 (2.5s, total 16s) | Loss 0.4615 (rank=0.4609, pen=0.0006, g=0.02) | Val NDCG@10 0.013609 | NDCG@20 0.017717 | Recall@20 0.042363 
+[2026-12-14 06:04:39]   [FISM seed43] Ep 007/300 (2.5s, total 18s) | Loss 0.4521 (rank=0.4514, pen=0.0007, g=0.02) | Val NDCG@10 0.013864 | NDCG@20 0.017858 | Recall@20 0.042298 
+[2026-12-14 06:04:41]   [FISM seed43] Ep 008/300 (2.6s, total 21s) | Loss 0.4450 (rank=0.4442, pen=0.0008, g=0.02) | Val NDCG@10 0.013870 | NDCG@20 0.018080 | Recall@20 0.042886 [BEST]
+[2026-12-14 06:04:44]   [FISM seed43] Ep 009/300 (2.6s, total 24s) | Loss 0.4393 (rank=0.4385, pen=0.0008, g=0.02) | Val NDCG@10 0.013897 | NDCG@20 0.018102 | Recall@20 0.043389 [BEST]
+[2026-12-14 06:04:47]   [FISM seed43] Ep 010/300 (2.6s, total 26s) | Loss 0.4345 (rank=0.4336, pen=0.0009, g=0.02) | Val NDCG@10 0.013742 | NDCG@20 0.017928 | Recall@20 0.043044 
+[2026-12-14 06:04:49]   [FISM seed43] Ep 011/300 (2.6s, total 29s) | Loss 0.4303 (rank=0.4294, pen=0.0010, g=0.02) | Val NDCG@10 0.013956 | NDCG@20 0.018085 | Recall@20 0.043781 
+[2026-12-14 06:04:52]   [FISM seed43] Ep 012/300 (2.5s, total 31s) | Loss 0.4262 (rank=0.4252, pen=0.0010, g=0.02) | Val NDCG@10 0.014386 | NDCG@20 0.018468 | Recall@20 0.043800 [BEST]
+[2026-12-14 06:04:55]   [FISM seed43] Ep 013/300 (2.6s, total 34s) | Loss 0.4227 (rank=0.4216, pen=0.0011, g=0.02) | Val NDCG@10 0.014033 | NDCG@20 0.018235 | Recall@20 0.044220 
+[2026-12-14 06:04:57]   [FISM seed43] Ep 014/300 (2.6s, total 37s) | Loss 0.4189 (rank=0.4178, pen=0.0011, g=0.02) | Val NDCG@10 0.014387 | NDCG@20 0.018576 | Recall@20 0.044210 [BEST]
+[2026-12-14 06:05:00]   [FISM seed43] Ep 015/300 (2.6s, total 40s) | Loss 0.4155 (rank=0.4143, pen=0.0012, g=0.02) | Val NDCG@10 0.014425 | NDCG@20 0.018587 | Recall@20 0.044154 [BEST]
+[2026-12-14 06:05:03]   [FISM seed43] Ep 016/300 (2.6s, total 42s) | Loss 0.4120 (rank=0.4107, pen=0.0012, g=0.02) | Val NDCG@10 0.014535 | NDCG@20 0.018567 | Recall@20 0.044136 
+[2026-12-14 06:05:05]   [FISM seed43] Ep 017/300 (2.6s, total 45s) | Loss 0.4085 (rank=0.4073, pen=0.0013, g=0.02) | Val NDCG@10 0.014651 | NDCG@20 0.018602 | Recall@20 0.044145 [BEST]
+[2026-12-14 06:05:08]   [FISM seed43] Ep 018/300 (2.6s, total 47s) | Loss 0.4052 (rank=0.4039, pen=0.0013, g=0.02) | Val NDCG@10 0.014597 | NDCG@20 0.018780 | Recall@20 0.044826 [BEST]
+[2026-12-14 06:05:10]   [FISM seed43] Ep 019/300 (2.5s, total 50s) | Loss 0.4018 (rank=0.4003, pen=0.0014, g=0.02) | Val NDCG@10 0.014741 | NDCG@20 0.019061 | Recall@20 0.045507 [BEST]
+[2026-12-14 06:05:13]   [FISM seed43] Ep 020/300 (2.6s, total 53s) | Loss 0.3988 (rank=0.3974, pen=0.0015, g=0.02) | Val NDCG@10 0.014943 | NDCG@20 0.019265 | Recall@20 0.045796 [BEST]
+[2026-12-14 06:05:16]   [FISM seed43] Ep 021/300 (2.6s, total 55s) | Loss 0.3958 (rank=0.3942, pen=0.0015, g=0.02) | Val NDCG@10 0.015203 | NDCG@20 0.019482 | Recall@20 0.046346 [BEST]
+[2026-12-14 06:05:18]   [FISM seed43] Ep 022/300 (2.5s, total 58s) | Loss 0.3930 (rank=0.3914, pen=0.0016, g=0.02) | Val NDCG@10 0.015246 | NDCG@20 0.019495 | Recall@20 0.046281 [BEST]
+[2026-12-14 06:05:21]   [FISM seed43] Ep 023/300 (2.6s, total 61s) | Loss 0.3903 (rank=0.3886, pen=0.0016, g=0.02) | Val NDCG@10 0.015480 | NDCG@20 0.019736 | Recall@20 0.046617 [BEST]
+[2026-12-14 06:05:24]   [FISM seed43] Ep 024/300 (2.6s, total 63s) | Loss 0.3878 (rank=0.3861, pen=0.0017, g=0.02) | Val NDCG@10 0.015868 | NDCG@20 0.020143 | Recall@20 0.047484 [BEST]
+[2026-12-14 06:05:26]   [FISM seed43] Ep 025/300 (2.6s, total 66s) | Loss 0.3849 (rank=0.3832, pen=0.0018, g=0.02) | Val NDCG@10 0.015819 | NDCG@20 0.020138 | Recall@20 0.047279 
+[2026-12-14 06:05:29]   [FISM seed43] Ep 026/300 (2.5s, total 68s) | Loss 0.3828 (rank=0.3810, pen=0.0018, g=0.02) | Val NDCG@10 0.016015 | NDCG@20 0.020529 | Recall@20 0.048426 [BEST]
+[2026-12-14 06:05:31]   [FISM seed43] Ep 027/300 (2.6s, total 71s) | Loss 0.3802 (rank=0.3784, pen=0.0019, g=0.02) | Val NDCG@10 0.016181 | NDCG@20 0.020590 | Recall@20 0.048323 [BEST]
+[2026-12-14 06:05:34]   [FISM seed43] Ep 028/300 (2.6s, total 74s) | Loss 0.3781 (rank=0.3761, pen=0.0019, g=0.02) | Val NDCG@10 0.016262 | NDCG@20 0.020703 | Recall@20 0.048669 [BEST]
+[2026-12-14 06:05:37]   [FISM seed43] Ep 029/300 (2.6s, total 76s) | Loss 0.3759 (rank=0.3739, pen=0.0020, g=0.02) | Val NDCG@10 0.016411 | NDCG@20 0.020824 | Recall@20 0.048641 [BEST]
+[2026-12-14 06:05:39]   [FISM seed43] Ep 030/300 (2.5s, total 79s) | Loss 0.3736 (rank=0.3716, pen=0.0020, g=0.02) | Val NDCG@10 0.016595 | NDCG@20 0.021031 | Recall@20 0.048995 [BEST]
+[2026-12-14 06:05:42]   [FISM seed43] Ep 031/300 (2.6s, total 82s) | Loss 0.3716 (rank=0.3695, pen=0.0021, g=0.02) | Val NDCG@10 0.016599 | NDCG@20 0.021139 | Recall@20 0.049601 [BEST]
+[2026-12-14 06:05:45]   [FISM seed43] Ep 032/300 (2.6s, total 84s) | Loss 0.3697 (rank=0.3675, pen=0.0022, g=0.02) | Val NDCG@10 0.016762 | NDCG@20 0.021357 | Recall@20 0.049816 [BEST]
+[2026-12-14 06:05:47]   [FISM seed43] Ep 033/300 (2.6s, total 87s) | Loss 0.3677 (rank=0.3655, pen=0.0022, g=0.02) | Val NDCG@10 0.016859 | NDCG@20 0.021455 | Recall@20 0.050161 [BEST]
+[2026-12-14 06:05:50]   [FISM seed43] Ep 034/300 (2.5s, total 90s) | Loss 0.3657 (rank=0.3634, pen=0.0023, g=0.02) | Val NDCG@10 0.016907 | NDCG@20 0.021469 | Recall@20 0.050170 [BEST]
+[2026-12-14 06:05:53]   [FISM seed43] Ep 035/300 (2.6s, total 92s) | Loss 0.3641 (rank=0.3617, pen=0.0023, g=0.02) | Val NDCG@10 0.017017 | NDCG@20 0.021549 | Recall@20 0.050478 [BEST]
+[2026-12-14 06:05:55]   [FISM seed43] Ep 036/300 (2.6s, total 95s) | Loss 0.3622 (rank=0.3598, pen=0.0024, g=0.02) | Val NDCG@10 0.017252 | NDCG@20 0.021777 | Recall@20 0.050618 [BEST]
+[2026-12-14 06:05:58]   [FISM seed43] Ep 037/300 (2.5s, total 97s) | Loss 0.3604 (rank=0.3580, pen=0.0024, g=0.02) | Val NDCG@10 0.017402 | NDCG@20 0.021954 | Recall@20 0.050935 [BEST]
+[2026-12-14 06:06:00]   [FISM seed43] Ep 038/300 (2.6s, total 100s) | Loss 0.3589 (rank=0.3564, pen=0.0025, g=0.02) | Val NDCG@10 0.017430 | NDCG@20 0.021978 | Recall@20 0.050823 [BEST]
+[2026-12-14 06:06:03]   [FISM seed43] Ep 039/300 (2.6s, total 103s) | Loss 0.3572 (rank=0.3546, pen=0.0026, g=0.02) | Val NDCG@10 0.017520 | NDCG@20 0.022049 | Recall@20 0.050963 [BEST]
+[2026-12-14 06:06:06]   [FISM seed43] Ep 040/300 (2.6s, total 105s) | Loss 0.3556 (rank=0.3530, pen=0.0026, g=0.02) | Val NDCG@10 0.017472 | NDCG@20 0.022067 | Recall@20 0.050991 [BEST]
+[2026-12-14 06:06:08]   [FISM seed43] Ep 041/300 (2.6s, total 108s) | Loss 0.3538 (rank=0.3511, pen=0.0027, g=0.02) | Val NDCG@10 0.017488 | NDCG@20 0.022099 | Recall@20 0.051103 [BEST]
+[2026-12-14 06:06:11]   [FISM seed43] Ep 042/300 (2.6s, total 111s) | Loss 0.3522 (rank=0.3495, pen=0.0027, g=0.02) | Val NDCG@10 0.017567 | NDCG@20 0.022219 | Recall@20 0.051569 [BEST]
+[2026-12-14 06:06:14]   [FISM seed43] Ep 043/300 (2.6s, total 113s) | Loss 0.3508 (rank=0.3480, pen=0.0028, g=0.02) | Val NDCG@10 0.017843 | NDCG@20 0.022536 | Recall@20 0.052138 [BEST]
+[2026-12-14 06:06:16]   [FISM seed43] Ep 044/300 (2.6s, total 116s) | Loss 0.3493 (rank=0.3464, pen=0.0028, g=0.02) | Val NDCG@10 0.017889 | NDCG@20 0.022574 | Recall@20 0.052045 [BEST]
+[2026-12-14 06:06:19]   [FISM seed43] Ep 045/300 (2.6s, total 119s) | Loss 0.3479 (rank=0.3450, pen=0.0029, g=0.02) | Val NDCG@10 0.018072 | NDCG@20 0.022751 | Recall@20 0.052409 [BEST]
+[2026-12-14 06:06:22]   [FISM seed43] Ep 046/300 (2.6s, total 121s) | Loss 0.3465 (rank=0.3436, pen=0.0030, g=0.02) | Val NDCG@10 0.018183 | NDCG@20 0.022877 | Recall@20 0.052707 [BEST]
+[2026-12-14 06:06:24]   [FISM seed43] Ep 047/300 (2.5s, total 124s) | Loss 0.3451 (rank=0.3421, pen=0.0030, g=0.02) | Val NDCG@10 0.018431 | NDCG@20 0.023089 | Recall@20 0.053015 [BEST]
+[2026-12-14 06:06:27]   [FISM seed43] Ep 048/300 (2.6s, total 127s) | Loss 0.3439 (rank=0.3408, pen=0.0031, g=0.02) | Val NDCG@10 0.018459 | NDCG@20 0.023123 | Recall@20 0.053015 [BEST]
+[2026-12-14 06:06:30]   [FISM seed43] Ep 049/300 (2.6s, total 129s) | Loss 0.3424 (rank=0.3393, pen=0.0031, g=0.02) | Val NDCG@10 0.018566 | NDCG@20 0.023234 | Recall@20 0.053295 [BEST]
+[2026-12-14 06:06:32]   [FISM seed43] Ep 050/300 (2.6s, total 132s) | Loss 0.3413 (rank=0.3381, pen=0.0032, g=0.02) | Val NDCG@10 0.018453 | NDCG@20 0.023181 | Recall@20 0.053276 
+[2026-12-14 06:06:35]   [FISM seed43] Ep 051/300 (2.6s, total 134s) | Loss 0.3398 (rank=0.3366, pen=0.0032, g=0.02) | Val NDCG@10 0.018559 | NDCG@20 0.023246 | Recall@20 0.053379 [BEST]
+[2026-12-14 06:06:38]   [FISM seed43] Ep 052/300 (2.6s, total 137s) | Loss 0.3385 (rank=0.3352, pen=0.0033, g=0.02) | Val NDCG@10 0.018547 | NDCG@20 0.023350 | Recall@20 0.053752 [BEST]
+[2026-12-14 06:06:40]   [FISM seed43] Ep 053/300 (2.6s, total 140s) | Loss 0.3372 (rank=0.3338, pen=0.0033, g=0.02) | Val NDCG@10 0.018555 | NDCG@20 0.023375 | Recall@20 0.054097 [BEST]
+[2026-12-14 06:06:43]   [FISM seed43] Ep 054/300 (2.6s, total 142s) | Loss 0.3361 (rank=0.3327, pen=0.0034, g=0.02) | Val NDCG@10 0.018577 | NDCG@20 0.023377 | Recall@20 0.054125 [BEST]
+[2026-12-14 06:06:46]   [FISM seed43] Ep 055/300 (2.6s, total 145s) | Loss 0.3348 (rank=0.3314, pen=0.0035, g=0.02) | Val NDCG@10 0.018642 | NDCG@20 0.023392 | Recall@20 0.054078 [BEST]
+[2026-12-14 06:06:48]   [FISM seed43] Ep 056/300 (2.6s, total 148s) | Loss 0.3335 (rank=0.3300, pen=0.0035, g=0.02) | Val NDCG@10 0.018712 | NDCG@20 0.023505 | Recall@20 0.054414 [BEST]
+[2026-12-14 06:06:51]   [FISM seed43] Ep 057/300 (2.6s, total 150s) | Loss 0.3327 (rank=0.3291, pen=0.0036, g=0.02) | Val NDCG@10 0.018899 | NDCG@20 0.023657 | Recall@20 0.054526 [BEST]
+[2026-12-14 06:06:53]   [FISM seed43] Ep 058/300 (2.5s, total 153s) | Loss 0.3314 (rank=0.3278, pen=0.0036, g=0.02) | Val NDCG@10 0.019000 | NDCG@20 0.023764 | Recall@20 0.054731 [BEST]
+[2026-12-14 06:06:56]   [FISM seed43] Ep 059/300 (2.5s, total 156s) | Loss 0.3305 (rank=0.3268, pen=0.0037, g=0.02) | Val NDCG@10 0.018939 | NDCG@20 0.023827 | Recall@20 0.055142 [BEST]
+[2026-12-14 06:06:59]   [FISM seed43] Ep 060/300 (2.6s, total 158s) | Loss 0.3289 (rank=0.3252, pen=0.0037, g=0.02) | Val NDCG@10 0.019007 | NDCG@20 0.023897 | Recall@20 0.055272 [BEST]
+[2026-12-14 06:07:01]   [FISM seed43] Ep 061/300 (2.6s, total 161s) | Loss 0.3280 (rank=0.3242, pen=0.0038, g=0.02) | Val NDCG@10 0.019099 | NDCG@20 0.023987 | Recall@20 0.055431 [BEST]
+[2026-12-14 06:07:04]   [FISM seed43] Ep 062/300 (2.6s, total 164s) | Loss 0.3269 (rank=0.3230, pen=0.0038, g=0.02) | Val NDCG@10 0.019177 | NDCG@20 0.024052 | Recall@20 0.055496 [BEST]
+[2026-12-14 06:07:07]   [FISM seed43] Ep 063/300 (2.6s, total 166s) | Loss 0.3257 (rank=0.3218, pen=0.0039, g=0.02) | Val NDCG@10 0.019195 | NDCG@20 0.024103 | Recall@20 0.055692 [BEST]
+[2026-12-14 06:07:09]   [FISM seed43] Ep 064/300 (2.6s, total 169s) | Loss 0.3247 (rank=0.3208, pen=0.0039, g=0.02) | Val NDCG@10 0.019411 | NDCG@20 0.024214 | Recall@20 0.055645 [BEST]
+[2026-12-14 06:07:12]   [FISM seed43] Ep 065/300 (2.6s, total 172s) | Loss 0.3235 (rank=0.3195, pen=0.0040, g=0.02) | Val NDCG@10 0.019578 | NDCG@20 0.024436 | Recall@20 0.056028 [BEST]
+[2026-12-14 06:07:15]   [FISM seed43] Ep 066/300 (2.5s, total 174s) | Loss 0.3226 (rank=0.3186, pen=0.0041, g=0.02) | Val NDCG@10 0.019622 | NDCG@20 0.024461 | Recall@20 0.056140 [BEST]
+[2026-12-14 06:07:17]   [FISM seed43] Ep 067/300 (2.6s, total 177s) | Loss 0.3217 (rank=0.3176, pen=0.0041, g=0.02) | Val NDCG@10 0.019730 | NDCG@20 0.024638 | Recall@20 0.056569 [BEST]
+[2026-12-14 06:07:20]   [FISM seed43] Ep 068/300 (2.6s, total 180s) | Loss 0.3204 (rank=0.3162, pen=0.0042, g=0.02) | Val NDCG@10 0.019809 | NDCG@20 0.024703 | Recall@20 0.056569 [BEST]
+[2026-12-14 06:07:23]   [FISM seed43] Ep 069/300 (2.6s, total 182s) | Loss 0.3198 (rank=0.3156, pen=0.0042, g=0.02) | Val NDCG@10 0.019735 | NDCG@20 0.024781 | Recall@20 0.057091 [BEST]
+[2026-12-14 06:07:25]   [FISM seed43] Ep 070/300 (2.6s, total 185s) | Loss 0.3186 (rank=0.3144, pen=0.0043, g=0.02) | Val NDCG@10 0.019918 | NDCG@20 0.024841 | Recall@20 0.056960 [BEST]
+[2026-12-14 06:07:28]   [FISM seed43] Ep 071/300 (2.6s, total 187s) | Loss 0.3177 (rank=0.3133, pen=0.0043, g=0.02) | Val NDCG@10 0.019915 | NDCG@20 0.024845 | Recall@20 0.056970 [BEST]
+[2026-12-14 06:07:30]   [FISM seed43] Ep 072/300 (2.6s, total 190s) | Loss 0.3166 (rank=0.3122, pen=0.0044, g=0.02) | Val NDCG@10 0.019958 | NDCG@20 0.024918 | Recall@20 0.057193 [BEST]
+[2026-12-14 06:07:33]   [FISM seed43] Ep 073/300 (2.6s, total 193s) | Loss 0.3155 (rank=0.3111, pen=0.0044, g=0.02) | Val NDCG@10 0.020065 | NDCG@20 0.025042 | Recall@20 0.057464 [BEST]
+[2026-12-14 06:07:36]   [FISM seed43] Ep 074/300 (2.5s, total 195s) | Loss 0.3148 (rank=0.3103, pen=0.0045, g=0.02) | Val NDCG@10 0.020071 | NDCG@20 0.025041 | Recall@20 0.057408 
+[2026-12-14 06:07:38]   [FISM seed43] Ep 075/300 (2.6s, total 198s) | Loss 0.3139 (rank=0.3094, pen=0.0045, g=0.02) | Val NDCG@10 0.020060 | NDCG@20 0.025025 | Recall@20 0.057427 
+[2026-12-14 06:07:41]   [FISM seed43] Ep 076/300 (2.6s, total 201s) | Loss 0.3128 (rank=0.3083, pen=0.0046, g=0.02) | Val NDCG@10 0.020109 | NDCG@20 0.025050 | Recall@20 0.057408 [BEST]
+[2026-12-14 06:07:44]   [FISM seed43] Ep 077/300 (2.5s, total 203s) | Loss 0.3119 (rank=0.3073, pen=0.0046, g=0.02) | Val NDCG@10 0.020188 | NDCG@20 0.025170 | Recall@20 0.057772 [BEST]
+[2026-12-14 06:07:46]   [FISM seed43] Ep 078/300 (2.5s, total 206s) | Loss 0.3109 (rank=0.3062, pen=0.0047, g=0.02) | Val NDCG@10 0.020325 | NDCG@20 0.025302 | Recall@20 0.058014 [BEST]
+[2026-12-14 06:07:49]   [FISM seed43] Ep 079/300 (2.6s, total 208s) | Loss 0.3099 (rank=0.3051, pen=0.0047, g=0.02) | Val NDCG@10 0.020329 | NDCG@20 0.025319 | Recall@20 0.058052 [BEST]
+[2026-12-14 06:07:51]   [FISM seed43] Ep 080/300 (2.6s, total 211s) | Loss 0.3091 (rank=0.3043, pen=0.0048, g=0.02) | Val NDCG@10 0.020382 | NDCG@20 0.025363 | Recall@20 0.057996 [BEST]
+[2026-12-14 06:07:54]   [FISM seed43] Ep 081/300 (2.5s, total 214s) | Loss 0.3083 (rank=0.3034, pen=0.0048, g=0.02) | Val NDCG@10 0.020458 | NDCG@20 0.025359 | Recall@20 0.057940 
+[2026-12-14 06:07:57]   [FISM seed43] Ep 082/300 (2.5s, total 216s) | Loss 0.3074 (rank=0.3025, pen=0.0049, g=0.02) | Val NDCG@10 0.020407 | NDCG@20 0.025383 | Recall@20 0.058098 [BEST]
+[2026-12-14 06:07:59]   [FISM seed43] Ep 083/300 (2.6s, total 219s) | Loss 0.3063 (rank=0.3014, pen=0.0049, g=0.02) | Val NDCG@10 0.020549 | NDCG@20 0.025456 | Recall@20 0.058369 [BEST]
+[2026-12-14 06:08:02]   [FISM seed43] Ep 084/300 (2.6s, total 221s) | Loss 0.3056 (rank=0.3006, pen=0.0050, g=0.02) | Val NDCG@10 0.020521 | NDCG@20 0.025472 | Recall@20 0.058397 [BEST]
+[2026-12-14 06:08:04]   [FISM seed43] Ep 085/300 (2.5s, total 224s) | Loss 0.3050 (rank=0.2999, pen=0.0051, g=0.02) | Val NDCG@10 0.020530 | NDCG@20 0.025552 | Recall@20 0.058695 [BEST]
+[2026-12-14 06:08:07]   [FISM seed43] Ep 086/300 (2.6s, total 227s) | Loss 0.3039 (rank=0.2988, pen=0.0051, g=0.02) | Val NDCG@10 0.020671 | NDCG@20 0.025645 | Recall@20 0.058770 [BEST]
+[2026-12-14 06:08:10]   [FISM seed43] Ep 087/300 (2.6s, total 229s) | Loss 0.3031 (rank=0.2980, pen=0.0052, g=0.02) | Val NDCG@10 0.020788 | NDCG@20 0.025742 | Recall@20 0.058751 [BEST]
+[2026-12-14 06:08:12]   [FISM seed43] Ep 088/300 (2.6s, total 232s) | Loss 0.3024 (rank=0.2972, pen=0.0052, g=0.02) | Val NDCG@10 0.020855 | NDCG@20 0.025813 | Recall@20 0.058984 [BEST]
+[2026-12-14 06:08:15]   [FISM seed43] Ep 089/300 (2.6s, total 235s) | Loss 0.3014 (rank=0.2961, pen=0.0053, g=0.02) | Val NDCG@10 0.020886 | NDCG@20 0.025823 | Recall@20 0.058928 [BEST]
+[2026-12-14 06:08:18]   [FISM seed43] Ep 090/300 (2.5s, total 237s) | Loss 0.3007 (rank=0.2954, pen=0.0053, g=0.02) | Val NDCG@10 0.020984 | NDCG@20 0.025892 | Recall@20 0.058984 [BEST]
+[2026-12-14 06:08:20]   [FISM seed43] Ep 091/300 (2.6s, total 240s) | Loss 0.3000 (rank=0.2946, pen=0.0054, g=0.02) | Val NDCG@10 0.021033 | NDCG@20 0.025995 | Recall@20 0.059096 [BEST]
+[2026-12-14 06:08:23]   [FISM seed43] Ep 092/300 (2.5s, total 242s) | Loss 0.2991 (rank=0.2937, pen=0.0054, g=0.02) | Val NDCG@10 0.021118 | NDCG@20 0.026087 | Recall@20 0.059292 [BEST]
+[2026-12-14 06:08:25]   [FISM seed43] Ep 093/300 (2.5s, total 245s) | Loss 0.2984 (rank=0.2929, pen=0.0055, g=0.02) | Val NDCG@10 0.021141 | NDCG@20 0.026173 | Recall@20 0.059581 [BEST]
+[2026-12-14 06:08:28]   [FISM seed43] Ep 094/300 (2.5s, total 248s) | Loss 0.2974 (rank=0.2919, pen=0.0055, g=0.02) | Val NDCG@10 0.021189 | NDCG@20 0.026289 | Recall@20 0.059926 [BEST]
+[2026-12-14 06:08:31]   [FISM seed43] Ep 095/300 (2.6s, total 250s) | Loss 0.2968 (rank=0.2912, pen=0.0056, g=0.02) | Val NDCG@10 0.021190 | NDCG@20 0.026208 | Recall@20 0.059721 
+[2026-12-14 06:08:33]   [FISM seed43] Ep 096/300 (2.5s, total 253s) | Loss 0.2959 (rank=0.2903, pen=0.0056, g=0.02) | Val NDCG@10 0.021243 | NDCG@20 0.026319 | Recall@20 0.059936 [BEST]
+[2026-12-14 06:08:36]   [FISM seed43] Ep 097/300 (2.5s, total 255s) | Loss 0.2950 (rank=0.2894, pen=0.0057, g=0.02) | Val NDCG@10 0.021339 | NDCG@20 0.026382 | Recall@20 0.059973 [BEST]
+[2026-12-14 06:08:38]   [FISM seed43] Ep 098/300 (2.5s, total 258s) | Loss 0.2944 (rank=0.2887, pen=0.0057, g=0.02) | Val NDCG@10 0.021281 | NDCG@20 0.026432 | Recall@20 0.060290 [BEST]
+[2026-12-14 06:08:41]   [FISM seed43] Ep 099/300 (2.5s, total 261s) | Loss 0.2937 (rank=0.2879, pen=0.0058, g=0.02) | Val NDCG@10 0.021407 | NDCG@20 0.026462 | Recall@20 0.060122 [BEST]
+[2026-12-14 06:08:44]   [FISM seed43] Ep 100/300 (2.6s, total 263s) | Loss 0.2926 (rank=0.2867, pen=0.0058, g=0.02) | Val NDCG@10 0.021402 | NDCG@20 0.026458 | Recall@20 0.060234 
+[2026-12-14 06:08:46]   [FISM seed43] Ep 101/300 (2.6s, total 266s) | Loss 0.2920 (rank=0.2861, pen=0.0059, g=0.02) | Val NDCG@10 0.021464 | NDCG@20 0.026538 | Recall@20 0.060439 [BEST]
+[2026-12-14 06:08:49]   [FISM seed43] Ep 102/300 (2.5s, total 268s) | Loss 0.2914 (rank=0.2854, pen=0.0059, g=0.02) | Val NDCG@10 0.021504 | NDCG@20 0.026554 | Recall@20 0.060337 [BEST]
+[2026-12-14 06:08:51]   [FISM seed43] Ep 103/300 (2.6s, total 271s) | Loss 0.2906 (rank=0.2846, pen=0.0060, g=0.02) | Val NDCG@10 0.021578 | NDCG@20 0.026641 | Recall@20 0.060393 [BEST]
+[2026-12-14 06:08:54]   [FISM seed43] Ep 104/300 (2.6s, total 274s) | Loss 0.2900 (rank=0.2840, pen=0.0060, g=0.02) | Val NDCG@10 0.021689 | NDCG@20 0.026750 | Recall@20 0.060514 [BEST]
+[2026-12-14 06:08:57]   [FISM seed43] Ep 105/300 (2.6s, total 276s) | Loss 0.2890 (rank=0.2830, pen=0.0061, g=0.02) | Val NDCG@10 0.021691 | NDCG@20 0.026749 | Recall@20 0.060644 
+[2026-12-14 06:08:59]   [FISM seed43] Ep 106/300 (2.6s, total 279s) | Loss 0.2884 (rank=0.2823, pen=0.0061, g=0.02) | Val NDCG@10 0.021792 | NDCG@20 0.026887 | Recall@20 0.060747 [BEST]
+[2026-12-14 06:09:02]   [FISM seed43] Ep 107/300 (2.6s, total 282s) | Loss 0.2879 (rank=0.2817, pen=0.0062, g=0.02) | Val NDCG@10 0.021764 | NDCG@20 0.026901 | Recall@20 0.060952 [BEST]
+[2026-12-14 06:09:05]   [FISM seed43] Ep 108/300 (2.6s, total 284s) | Loss 0.2872 (rank=0.2810, pen=0.0062, g=0.02) | Val NDCG@10 0.021839 | NDCG@20 0.026988 | Recall@20 0.061074 [BEST]
+[2026-12-14 06:09:07]   [FISM seed43] Ep 109/300 (2.5s, total 287s) | Loss 0.2864 (rank=0.2801, pen=0.0063, g=0.02) | Val NDCG@10 0.021866 | NDCG@20 0.026960 | Recall@20 0.060934 
+[2026-12-14 06:09:10]   [FISM seed43] Ep 110/300 (2.5s, total 289s) | Loss 0.2857 (rank=0.2794, pen=0.0063, g=0.02) | Val NDCG@10 0.021875 | NDCG@20 0.027023 | Recall@20 0.061176 [BEST]
+[2026-12-14 06:09:12]   [FISM seed43] Ep 111/300 (2.6s, total 292s) | Loss 0.2849 (rank=0.2785, pen=0.0064, g=0.02) | Val NDCG@10 0.021894 | NDCG@20 0.027090 | Recall@20 0.061437 [BEST]
+[2026-12-14 06:09:15]   [FISM seed43] Ep 112/300 (2.6s, total 295s) | Loss 0.2842 (rank=0.2778, pen=0.0064, g=0.02) | Val NDCG@10 0.021898 | NDCG@20 0.027039 | Recall@20 0.061167 
+[2026-12-14 06:09:18]   [FISM seed43] Ep 113/300 (2.5s, total 297s) | Loss 0.2835 (rank=0.2770, pen=0.0065, g=0.02) | Val NDCG@10 0.021942 | NDCG@20 0.027095 | Recall@20 0.061204 [BEST]
+[2026-12-14 06:09:20]   [FISM seed43] Ep 114/300 (2.5s, total 300s) | Loss 0.2830 (rank=0.2765, pen=0.0065, g=0.02) | Val NDCG@10 0.022039 | NDCG@20 0.027203 | Recall@20 0.061540 [BEST]
+[2026-12-14 06:09:23]   [FISM seed43] Ep 115/300 (2.5s, total 302s) | Loss 0.2823 (rank=0.2758, pen=0.0066, g=0.02) | Val NDCG@10 0.022055 | NDCG@20 0.027232 | Recall@20 0.061503 [BEST]
+[2026-12-14 06:09:26]   [FISM seed43] Ep 116/300 (2.6s, total 305s) | Loss 0.2816 (rank=0.2750, pen=0.0066, g=0.02) | Val NDCG@10 0.022119 | NDCG@20 0.027306 | Recall@20 0.061596 [BEST]
+[2026-12-14 06:09:28]   [FISM seed43] Ep 117/300 (2.5s, total 308s) | Loss 0.2809 (rank=0.2743, pen=0.0067, g=0.02) | Val NDCG@10 0.022132 | NDCG@20 0.027360 | Recall@20 0.061745 [BEST]
+[2026-12-14 06:09:31]   [FISM seed43] Ep 118/300 (2.6s, total 310s) | Loss 0.2801 (rank=0.2734, pen=0.0067, g=0.02) | Val NDCG@10 0.022221 | NDCG@20 0.027382 | Recall@20 0.061773 [BEST]
+[2026-12-14 06:09:33]   [FISM seed43] Ep 119/300 (2.5s, total 313s) | Loss 0.2794 (rank=0.2727, pen=0.0068, g=0.02) | Val NDCG@10 0.022241 | NDCG@20 0.027400 | Recall@20 0.061717 [BEST]
+[2026-12-14 06:09:36]   [FISM seed43] Ep 120/300 (2.6s, total 316s) | Loss 0.2791 (rank=0.2722, pen=0.0068, g=0.02) | Val NDCG@10 0.022263 | NDCG@20 0.027414 | Recall@20 0.061885 [BEST]
+[2026-12-14 06:09:39]   [FISM seed43] Ep 121/300 (2.6s, total 318s) | Loss 0.2783 (rank=0.2714, pen=0.0069, g=0.02) | Val NDCG@10 0.022361 | NDCG@20 0.027441 | Recall@20 0.061773 [BEST]
+[2026-12-14 06:09:41]   [FISM seed43] Ep 122/300 (2.5s, total 321s) | Loss 0.2775 (rank=0.2706, pen=0.0069, g=0.02) | Val NDCG@10 0.022356 | NDCG@20 0.027498 | Recall@20 0.061969 [BEST]
+[2026-12-14 06:09:44]   [FISM seed43] Ep 123/300 (2.6s, total 324s) | Loss 0.2770 (rank=0.2701, pen=0.0070, g=0.02) | Val NDCG@10 0.022344 | NDCG@20 0.027499 | Recall@20 0.062025 [BEST]
+[2026-12-14 06:09:47]   [FISM seed43] Ep 124/300 (2.6s, total 326s) | Loss 0.2764 (rank=0.2694, pen=0.0070, g=0.02) | Val NDCG@10 0.022402 | NDCG@20 0.027545 | Recall@20 0.062081 [BEST]
+[2026-12-14 06:09:49]   [FISM seed43] Ep 125/300 (2.5s, total 329s) | Loss 0.2758 (rank=0.2687, pen=0.0071, g=0.02) | Val NDCG@10 0.022333 | NDCG@20 0.027508 | Recall@20 0.062100 
+[2026-12-14 06:09:52]   [FISM seed43] Ep 126/300 (2.6s, total 331s) | Loss 0.2752 (rank=0.2681, pen=0.0071, g=0.02) | Val NDCG@10 0.022414 | NDCG@20 0.027574 | Recall@20 0.062183 [BEST]
+[2026-12-14 06:09:54]   [FISM seed43] Ep 127/300 (2.6s, total 334s) | Loss 0.2747 (rank=0.2675, pen=0.0072, g=0.02) | Val NDCG@10 0.022375 | NDCG@20 0.027603 | Recall@20 0.062417 [BEST]
+[2026-12-14 06:09:57]   [FISM seed43] Ep 128/300 (2.6s, total 337s) | Loss 0.2738 (rank=0.2666, pen=0.0072, g=0.02) | Val NDCG@10 0.022394 | NDCG@20 0.027578 | Recall@20 0.062342 
+[2026-12-14 06:10:00]   [FISM seed43] Ep 129/300 (2.5s, total 339s) | Loss 0.2731 (rank=0.2659, pen=0.0072, g=0.02) | Val NDCG@10 0.022362 | NDCG@20 0.027563 | Recall@20 0.062389 
+[2026-12-14 06:10:02]   [FISM seed43] Ep 130/300 (2.6s, total 342s) | Loss 0.2727 (rank=0.2654, pen=0.0073, g=0.02) | Val NDCG@10 0.022390 | NDCG@20 0.027552 | Recall@20 0.062314 
+[2026-12-14 06:10:05]   [FISM seed43] Ep 131/300 (2.6s, total 344s) | Loss 0.2722 (rank=0.2648, pen=0.0073, g=0.02) | Val NDCG@10 0.022438 | NDCG@20 0.027688 | Recall@20 0.062491 [BEST]
+[2026-12-14 06:10:08]   [FISM seed43] Ep 132/300 (2.6s, total 347s) | Loss 0.2715 (rank=0.2641, pen=0.0074, g=0.02) | Val NDCG@10 0.022410 | NDCG@20 0.027649 | Recall@20 0.062407 
+[2026-12-14 06:10:10]   [FISM seed43] Ep 133/300 (2.6s, total 350s) | Loss 0.2707 (rank=0.2633, pen=0.0074, g=0.02) | Val NDCG@10 0.022462 | NDCG@20 0.027703 | Recall@20 0.062538 [BEST]
+[2026-12-14 06:10:13]   [FISM seed43] Ep 134/300 (2.5s, total 352s) | Loss 0.2702 (rank=0.2627, pen=0.0075, g=0.02) | Val NDCG@10 0.022499 | NDCG@20 0.027767 | Recall@20 0.062622 [BEST]
+[2026-12-14 06:10:15]   [FISM seed43] Ep 135/300 (2.6s, total 355s) | Loss 0.2695 (rank=0.2620, pen=0.0075, g=0.02) | Val NDCG@10 0.022558 | NDCG@20 0.027779 | Recall@20 0.062631 [BEST]
+[2026-12-14 06:10:18]   [FISM seed43] Ep 136/300 (2.6s, total 358s) | Loss 0.2691 (rank=0.2616, pen=0.0076, g=0.02) | Val NDCG@10 0.022542 | NDCG@20 0.027736 | Recall@20 0.062398 
+[2026-12-14 06:10:21]   [FISM seed43] Ep 137/300 (2.6s, total 360s) | Loss 0.2686 (rank=0.2610, pen=0.0076, g=0.02) | Val NDCG@10 0.022514 | NDCG@20 0.027799 | Recall@20 0.062790 [BEST]
+[2026-12-14 06:10:23]   [FISM seed43] Ep 138/300 (2.5s, total 363s) | Loss 0.2681 (rank=0.2604, pen=0.0077, g=0.02) | Val NDCG@10 0.022537 | NDCG@20 0.027831 | Recall@20 0.062715 [BEST]
+[2026-12-14 06:10:26]   [FISM seed43] Ep 139/300 (2.6s, total 365s) | Loss 0.2674 (rank=0.2597, pen=0.0077, g=0.02) | Val NDCG@10 0.022510 | NDCG@20 0.027778 | Recall@20 0.062622 
+[2026-12-14 06:10:29]   [FISM seed43] Ep 140/300 (2.6s, total 368s) | Loss 0.2669 (rank=0.2591, pen=0.0078, g=0.02) | Val NDCG@10 0.022579 | NDCG@20 0.027838 | Recall@20 0.062818 [BEST]
+[2026-12-14 06:10:31]   [FISM seed43] Ep 141/300 (2.6s, total 371s) | Loss 0.2663 (rank=0.2585, pen=0.0078, g=0.02) | Val NDCG@10 0.022557 | NDCG@20 0.027865 | Recall@20 0.062846 [BEST]
+[2026-12-14 06:10:34]   [FISM seed43] Ep 142/300 (2.6s, total 373s) | Loss 0.2656 (rank=0.2577, pen=0.0079, g=0.02) | Val NDCG@10 0.022711 | NDCG@20 0.027983 | Recall@20 0.063042 [BEST]
+[2026-12-14 06:10:36]   [FISM seed43] Ep 143/300 (2.6s, total 376s) | Loss 0.2651 (rank=0.2572, pen=0.0079, g=0.02) | Val NDCG@10 0.022713 | NDCG@20 0.027947 | Recall@20 0.062948 
+[2026-12-14 06:10:39]   [FISM seed43] Ep 144/300 (2.6s, total 379s) | Loss 0.2647 (rank=0.2568, pen=0.0080, g=0.02) | Val NDCG@10 0.022739 | NDCG@20 0.028013 | Recall@20 0.063172 [BEST]
+[2026-12-14 06:10:42]   [FISM seed43] Ep 145/300 (2.5s, total 381s) | Loss 0.2642 (rank=0.2562, pen=0.0080, g=0.02) | Val NDCG@10 0.022815 | NDCG@20 0.028068 | Recall@20 0.063256 [BEST]
+[2026-12-14 06:10:44]   [FISM seed43] Ep 146/300 (2.5s, total 384s) | Loss 0.2633 (rank=0.2553, pen=0.0081, g=0.02) | Val NDCG@10 0.022784 | NDCG@20 0.028060 | Recall@20 0.063237 
+[2026-12-14 06:10:47]   [FISM seed43] Ep 147/300 (2.6s, total 386s) | Loss 0.2632 (rank=0.2551, pen=0.0081, g=0.02) | Val NDCG@10 0.022853 | NDCG@20 0.028046 | Recall@20 0.063079 
+[2026-12-14 06:10:49]   [FISM seed43] Ep 148/300 (2.5s, total 389s) | Loss 0.2623 (rank=0.2541, pen=0.0081, g=0.02) | Val NDCG@10 0.022829 | NDCG@20 0.028125 | Recall@20 0.063247 [BEST]
+[2026-12-14 06:10:52]   [FISM seed43] Ep 149/300 (2.6s, total 392s) | Loss 0.2620 (rank=0.2538, pen=0.0082, g=0.02) | Val NDCG@10 0.022875 | NDCG@20 0.028122 | Recall@20 0.063200 
+[2026-12-14 06:10:55]   [FISM seed43] Ep 150/300 (2.5s, total 394s) | Loss 0.2613 (rank=0.2531, pen=0.0082, g=0.02) | Val NDCG@10 0.022946 | NDCG@20 0.028190 | Recall@20 0.063293 [BEST]
+[2026-12-14 06:10:57]   [FISM seed43] Ep 151/300 (2.6s, total 397s) | Loss 0.2609 (rank=0.2526, pen=0.0083, g=0.02) | Val NDCG@10 0.022944 | NDCG@20 0.028173 | Recall@20 0.063181 
+[2026-12-14 06:11:00]   [FISM seed43] Ep 152/300 (2.6s, total 399s) | Loss 0.2603 (rank=0.2519, pen=0.0083, g=0.02) | Val NDCG@10 0.022935 | NDCG@20 0.028206 | Recall@20 0.063275 [BEST]
+[2026-12-14 06:11:02]   [FISM seed43] Ep 153/300 (2.5s, total 402s) | Loss 0.2598 (rank=0.2514, pen=0.0084, g=0.02) | Val NDCG@10 0.022929 | NDCG@20 0.028190 | Recall@20 0.063219 
+[2026-12-14 06:11:05]   [FISM seed43] Ep 154/300 (2.6s, total 405s) | Loss 0.2592 (rank=0.2508, pen=0.0084, g=0.02) | Val NDCG@10 0.023008 | NDCG@20 0.028295 | Recall@20 0.063415 [BEST]
+[2026-12-14 06:11:08]   [FISM seed43] Ep 155/300 (2.6s, total 407s) | Loss 0.2588 (rank=0.2503, pen=0.0085, g=0.02) | Val NDCG@10 0.023000 | NDCG@20 0.028344 | Recall@20 0.063527 [BEST]
+[2026-12-14 06:11:10]   [FISM seed43] Ep 156/300 (2.6s, total 410s) | Loss 0.2582 (rank=0.2496, pen=0.0085, g=0.02) | Val NDCG@10 0.022953 | NDCG@20 0.028307 | Recall@20 0.063620 
+[2026-12-14 06:11:13]   [FISM seed43] Ep 157/300 (2.6s, total 413s) | Loss 0.2577 (rank=0.2491, pen=0.0086, g=0.02) | Val NDCG@10 0.022977 | NDCG@20 0.028271 | Recall@20 0.063461 
+[2026-12-14 06:11:16]   [FISM seed43] Ep 158/300 (2.6s, total 415s) | Loss 0.2573 (rank=0.2487, pen=0.0086, g=0.02) | Val NDCG@10 0.022950 | NDCG@20 0.028314 | Recall@20 0.063527 
+[2026-12-14 06:11:18]   [FISM seed43] Ep 159/300 (2.5s, total 418s) | Loss 0.2565 (rank=0.2479, pen=0.0087, g=0.02) | Val NDCG@10 0.023056 | NDCG@20 0.028338 | Recall@20 0.063499 
+[2026-12-14 06:11:21]   [FISM seed43] Ep 160/300 (2.6s, total 420s) | Loss 0.2562 (rank=0.2475, pen=0.0087, g=0.02) | Val NDCG@10 0.022960 | NDCG@20 0.028308 | Recall@20 0.063545 
+[2026-12-14 06:11:23]   [FISM seed43] Ep 161/300 (2.6s, total 423s) | Loss 0.2557 (rank=0.2469, pen=0.0087, g=0.02) | Val NDCG@10 0.023036 | NDCG@20 0.028346 | Recall@20 0.063666 [BEST]
+[2026-12-14 06:11:26]   [FISM seed43] Ep 162/300 (2.5s, total 426s) | Loss 0.2551 (rank=0.2463, pen=0.0088, g=0.02) | Val NDCG@10 0.023062 | NDCG@20 0.028352 | Recall@20 0.063592 [BEST]
+[2026-12-14 06:11:29]   [FISM seed43] Ep 163/300 (2.6s, total 428s) | Loss 0.2547 (rank=0.2459, pen=0.0088, g=0.02) | Val NDCG@10 0.023173 | NDCG@20 0.028410 | Recall@20 0.063629 [BEST]
+[2026-12-14 06:11:31]   [FISM seed43] Ep 164/300 (2.5s, total 431s) | Loss 0.2541 (rank=0.2452, pen=0.0089, g=0.02) | Val NDCG@10 0.023135 | NDCG@20 0.028471 | Recall@20 0.063937 [BEST]
+[2026-12-14 06:11:34]   [FISM seed43] Ep 165/300 (2.5s, total 433s) | Loss 0.2536 (rank=0.2446, pen=0.0089, g=0.02) | Val NDCG@10 0.023097 | NDCG@20 0.028356 | Recall@20 0.063676 
+[2026-12-14 06:11:36]   [FISM seed43] Ep 166/300 (2.6s, total 436s) | Loss 0.2530 (rank=0.2441, pen=0.0090, g=0.02) | Val NDCG@10 0.023137 | NDCG@20 0.028425 | Recall@20 0.063788 
+[2026-12-14 06:11:39]   [FISM seed43] Ep 167/300 (2.6s, total 439s) | Loss 0.2528 (rank=0.2438, pen=0.0090, g=0.02) | Val NDCG@10 0.023187 | NDCG@20 0.028458 | Recall@20 0.063825 
+[2026-12-14 06:11:42]   [FISM seed43] Ep 168/300 (2.6s, total 441s) | Loss 0.2523 (rank=0.2432, pen=0.0091, g=0.02) | Val NDCG@10 0.023191 | NDCG@20 0.028497 | Recall@20 0.063881 [BEST]
+[2026-12-14 06:11:44]   [FISM seed43] Ep 169/300 (2.5s, total 444s) | Loss 0.2519 (rank=0.2428, pen=0.0091, g=0.02) | Val NDCG@10 0.023155 | NDCG@20 0.028469 | Recall@20 0.063928 
+[2026-12-14 06:11:47]   [FISM seed43] Ep 170/300 (2.6s, total 446s) | Loss 0.2513 (rank=0.2422, pen=0.0092, g=0.02) | Val NDCG@10 0.023145 | NDCG@20 0.028492 | Recall@20 0.064030 
+[2026-12-14 06:11:50]   [FISM seed43] Ep 171/300 (2.6s, total 449s) | Loss 0.2507 (rank=0.2415, pen=0.0092, g=0.02) | Val NDCG@10 0.023166 | NDCG@20 0.028521 | Recall@20 0.064002 [BEST]
+[2026-12-14 06:11:52]   [FISM seed43] Ep 172/300 (2.6s, total 452s) | Loss 0.2502 (rank=0.2410, pen=0.0092, g=0.02) | Val NDCG@10 0.023240 | NDCG@20 0.028519 | Recall@20 0.063974 
+[2026-12-14 06:11:55]   [FISM seed43] Ep 173/300 (2.5s, total 454s) | Loss 0.2498 (rank=0.2406, pen=0.0093, g=0.02) | Val NDCG@10 0.023270 | NDCG@20 0.028522 | Recall@20 0.063909 [BEST]
+[2026-12-14 06:11:57]   [FISM seed43] Ep 174/300 (2.6s, total 457s) | Loss 0.2493 (rank=0.2400, pen=0.0093, g=0.02) | Val NDCG@10 0.023338 | NDCG@20 0.028596 | Recall@20 0.063928 [BEST]
+[2026-12-14 06:12:00]   [FISM seed43] Ep 175/300 (2.6s, total 460s) | Loss 0.2488 (rank=0.2395, pen=0.0094, g=0.02) | Val NDCG@10 0.023339 | NDCG@20 0.028636 | Recall@20 0.064068 [BEST]
+[2026-12-14 06:12:03]   [FISM seed43] Ep 176/300 (2.6s, total 462s) | Loss 0.2484 (rank=0.2389, pen=0.0094, g=0.02) | Val NDCG@10 0.023352 | NDCG@20 0.028676 | Recall@20 0.064189 [BEST]
+[2026-12-14 06:12:05]   [FISM seed43] Ep 177/300 (2.5s, total 465s) | Loss 0.2480 (rank=0.2385, pen=0.0095, g=0.02) | Val NDCG@10 0.023363 | NDCG@20 0.028672 | Recall@20 0.064030 
+[2026-12-14 06:12:08]   [FISM seed43] Ep 178/300 (2.6s, total 467s) | Loss 0.2476 (rank=0.2381, pen=0.0095, g=0.02) | Val NDCG@10 0.023397 | NDCG@20 0.028715 | Recall@20 0.064170 [BEST]
+[2026-12-14 06:12:11]   [FISM seed43] Ep 179/300 (2.6s, total 470s) | Loss 0.2471 (rank=0.2375, pen=0.0096, g=0.02) | Val NDCG@10 0.023383 | NDCG@20 0.028668 | Recall@20 0.064170 
+[2026-12-14 06:12:13]   [FISM seed43] Ep 180/300 (2.6s, total 473s) | Loss 0.2468 (rank=0.2372, pen=0.0096, g=0.02) | Val NDCG@10 0.023411 | NDCG@20 0.028719 | Recall@20 0.064114 [BEST]
+[2026-12-14 06:12:16]   [FISM seed43] Ep 181/300 (2.6s, total 475s) | Loss 0.2461 (rank=0.2365, pen=0.0096, g=0.02) | Val NDCG@10 0.023447 | NDCG@20 0.028758 | Recall@20 0.064068 [BEST]
+[2026-12-14 06:12:19]   [FISM seed43] Ep 182/300 (2.6s, total 478s) | Loss 0.2459 (rank=0.2362, pen=0.0097, g=0.02) | Val NDCG@10 0.023428 | NDCG@20 0.028812 | Recall@20 0.064366 [BEST]
+[2026-12-14 06:12:21]   [FISM seed43] Ep 183/300 (2.6s, total 481s) | Loss 0.2452 (rank=0.2355, pen=0.0097, g=0.02) | Val NDCG@10 0.023561 | NDCG@20 0.028883 | Recall@20 0.064543 [BEST]
+[2026-12-14 06:12:24]   [FISM seed43] Ep 184/300 (2.6s, total 483s) | Loss 0.2447 (rank=0.2349, pen=0.0098, g=0.02) | Val NDCG@10 0.023431 | NDCG@20 0.028786 | Recall@20 0.064422 
+[2026-12-14 06:12:26]   [FISM seed43] Ep 185/300 (2.5s, total 486s) | Loss 0.2448 (rank=0.2350, pen=0.0098, g=0.02) | Val NDCG@10 0.023488 | NDCG@20 0.028804 | Recall@20 0.064329 
+[2026-12-14 06:12:29]   [FISM seed43] Ep 186/300 (2.6s, total 488s) | Loss 0.2440 (rank=0.2341, pen=0.0099, g=0.02) | Val NDCG@10 0.023505 | NDCG@20 0.028890 | Recall@20 0.064525 [BEST]
+[2026-12-14 06:12:32]   [FISM seed43] Ep 187/300 (2.6s, total 491s) | Loss 0.2436 (rank=0.2337, pen=0.0099, g=0.02) | Val NDCG@10 0.023591 | NDCG@20 0.028924 | Recall@20 0.064506 [BEST]
+[2026-12-14 06:12:34]   [FISM seed43] Ep 188/300 (2.6s, total 494s) | Loss 0.2431 (rank=0.2332, pen=0.0099, g=0.02) | Val NDCG@10 0.023553 | NDCG@20 0.028882 | Recall@20 0.064469 
+[2026-12-14 06:12:37]   [FISM seed43] Ep 189/300 (2.5s, total 496s) | Loss 0.2426 (rank=0.2327, pen=0.0100, g=0.02) | Val NDCG@10 0.023607 | NDCG@20 0.028963 | Recall@20 0.064618 [BEST]
+[2026-12-14 06:12:39]   [FISM seed43] Ep 190/300 (2.5s, total 499s) | Loss 0.2424 (rank=0.2323, pen=0.0100, g=0.02) | Val NDCG@10 0.023605 | NDCG@20 0.028959 | Recall@20 0.064525 
+[2026-12-14 06:12:42]   [FISM seed43] Ep 191/300 (2.6s, total 502s) | Loss 0.2418 (rank=0.2318, pen=0.0101, g=0.02) | Val NDCG@10 0.023558 | NDCG@20 0.028947 | Recall@20 0.064655 
+[2026-12-14 06:12:45]   [FISM seed43] Ep 192/300 (2.5s, total 504s) | Loss 0.2412 (rank=0.2311, pen=0.0101, g=0.02) | Val NDCG@10 0.023620 | NDCG@20 0.029040 | Recall@20 0.064907 [BEST]
+[2026-12-14 06:12:47]   [FISM seed43] Ep 193/300 (2.5s, total 507s) | Loss 0.2410 (rank=0.2308, pen=0.0102, g=0.02) | Val NDCG@10 0.023640 | NDCG@20 0.029055 | Recall@20 0.064916 [BEST]
+[2026-12-14 06:12:50]   [FISM seed43] Ep 194/300 (2.5s, total 509s) | Loss 0.2407 (rank=0.2305, pen=0.0102, g=0.02) | Val NDCG@10 0.023667 | NDCG@20 0.029022 | Recall@20 0.064767 
+[2026-12-14 06:12:52]   [FISM seed43] Ep 195/300 (2.6s, total 512s) | Loss 0.2401 (rank=0.2298, pen=0.0102, g=0.02) | Val NDCG@10 0.023623 | NDCG@20 0.029027 | Recall@20 0.064888 
+[2026-12-14 06:12:55]   [FISM seed43] Ep 196/300 (2.5s, total 514s) | Loss 0.2399 (rank=0.2296, pen=0.0103, g=0.02) | Val NDCG@10 0.023691 | NDCG@20 0.029050 | Recall@20 0.064916 
+[2026-12-14 06:12:57]   [FISM seed43] Ep 197/300 (2.5s, total 517s) | Loss 0.2394 (rank=0.2291, pen=0.0103, g=0.02) | Val NDCG@10 0.023716 | NDCG@20 0.029050 | Recall@20 0.064870 
+[2026-12-14 06:13:00]   [FISM seed43] Ep 198/300 (2.5s, total 520s) | Loss 0.2390 (rank=0.2286, pen=0.0104, g=0.02) | Val NDCG@10 0.023711 | NDCG@20 0.029079 | Recall@20 0.064814 [BEST]
+[2026-12-14 06:13:03]   [FISM seed43] Ep 199/300 (2.6s, total 522s) | Loss 0.2386 (rank=0.2281, pen=0.0104, g=0.02) | Val NDCG@10 0.023822 | NDCG@20 0.029194 | Recall@20 0.065066 [BEST]
+[2026-12-14 06:13:05]   [FISM seed43] Ep 200/300 (2.6s, total 525s) | Loss 0.2382 (rank=0.2277, pen=0.0105, g=0.02) | Val NDCG@10 0.023874 | NDCG@20 0.029219 | Recall@20 0.065019 [BEST]
+[2026-12-14 06:13:08]   [FISM seed43] Ep 201/300 (2.6s, total 527s) | Loss 0.2378 (rank=0.2273, pen=0.0105, g=0.02) | Val NDCG@10 0.023820 | NDCG@20 0.029168 | Recall@20 0.064991 
+[2026-12-14 06:13:11]   [FISM seed43] Ep 202/300 (2.5s, total 530s) | Loss 0.2375 (rank=0.2270, pen=0.0105, g=0.02) | Val NDCG@10 0.023855 | NDCG@20 0.029184 | Recall@20 0.064954 
+[2026-12-14 06:13:13]   [FISM seed43] Ep 203/300 (2.5s, total 533s) | Loss 0.2373 (rank=0.2267, pen=0.0106, g=0.02) | Val NDCG@10 0.023886 | NDCG@20 0.029225 | Recall@20 0.065056 [BEST]
+[2026-12-14 06:13:16]   [FISM seed43] Ep 204/300 (2.6s, total 535s) | Loss 0.2366 (rank=0.2260, pen=0.0106, g=0.02) | Val NDCG@10 0.023958 | NDCG@20 0.029278 | Recall@20 0.065131 [BEST]
+[2026-12-14 06:13:18]   [FISM seed43] Ep 205/300 (2.5s, total 538s) | Loss 0.2363 (rank=0.2256, pen=0.0107, g=0.02) | Val NDCG@10 0.023938 | NDCG@20 0.029297 | Recall@20 0.065205 [BEST]
+[2026-12-14 06:13:21]   [FISM seed43] Ep 206/300 (2.5s, total 540s) | Loss 0.2360 (rank=0.2253, pen=0.0107, g=0.02) | Val NDCG@10 0.023974 | NDCG@20 0.029315 | Recall@20 0.065252 [BEST]
+[2026-12-14 06:13:24]   [FISM seed43] Ep 207/300 (2.6s, total 543s) | Loss 0.2356 (rank=0.2248, pen=0.0108, g=0.02) | Val NDCG@10 0.024033 | NDCG@20 0.029393 | Recall@20 0.065373 [BEST]
+[2026-12-14 06:13:26]   [FISM seed43] Ep 208/300 (2.5s, total 546s) | Loss 0.2352 (rank=0.2244, pen=0.0108, g=0.02) | Val NDCG@10 0.023975 | NDCG@20 0.029382 | Recall@20 0.065373 
+[2026-12-14 06:13:29]   [FISM seed43] Ep 209/300 (2.5s, total 548s) | Loss 0.2346 (rank=0.2238, pen=0.0108, g=0.02) | Val NDCG@10 0.023971 | NDCG@20 0.029329 | Recall@20 0.065289 
+[2026-12-14 06:13:31]   [FISM seed43] Ep 210/300 (2.5s, total 551s) | Loss 0.2344 (rank=0.2236, pen=0.0109, g=0.02) | Val NDCG@10 0.023965 | NDCG@20 0.029362 | Recall@20 0.065420 
+[2026-12-14 06:13:34]   [FISM seed43] Ep 211/300 (2.6s, total 553s) | Loss 0.2340 (rank=0.2230, pen=0.0109, g=0.02) | Val NDCG@10 0.024005 | NDCG@20 0.029384 | Recall@20 0.065261 
+[2026-12-14 06:13:37]   [FISM seed43] Ep 212/300 (2.6s, total 556s) | Loss 0.2334 (rank=0.2224, pen=0.0110, g=0.02) | Val NDCG@10 0.024034 | NDCG@20 0.029415 | Recall@20 0.065373 [BEST]
+[2026-12-14 06:13:39]   [FISM seed43] Ep 213/300 (2.5s, total 559s) | Loss 0.2330 (rank=0.2220, pen=0.0110, g=0.02) | Val NDCG@10 0.024047 | NDCG@20 0.029384 | Recall@20 0.065271 
+[2026-12-14 06:13:42]   [FISM seed43] Ep 214/300 (2.6s, total 561s) | Loss 0.2330 (rank=0.2219, pen=0.0110, g=0.02) | Val NDCG@10 0.024070 | NDCG@20 0.029474 | Recall@20 0.065383 [BEST]
+[2026-12-14 06:13:44]   [FISM seed43] Ep 215/300 (2.6s, total 564s) | Loss 0.2325 (rank=0.2214, pen=0.0111, g=0.02) | Val NDCG@10 0.024027 | NDCG@20 0.029416 | Recall@20 0.065280 
+[2026-12-14 06:13:47]   [FISM seed43] Ep 216/300 (2.6s, total 567s) | Loss 0.2322 (rank=0.2210, pen=0.0111, g=0.02) | Val NDCG@10 0.024009 | NDCG@20 0.029433 | Recall@20 0.065504 
+[2026-12-14 06:13:50]   [FISM seed43] Ep 217/300 (2.5s, total 569s) | Loss 0.2316 (rank=0.2204, pen=0.0112, g=0.02) | Val NDCG@10 0.024112 | NDCG@20 0.029491 | Recall@20 0.065513 [BEST]
+[2026-12-14 06:13:52]   [FISM seed43] Ep 218/300 (2.5s, total 572s) | Loss 0.2314 (rank=0.2202, pen=0.0112, g=0.02) | Val NDCG@10 0.024108 | NDCG@20 0.029520 | Recall@20 0.065672 [BEST]
+[2026-12-14 06:13:55]   [FISM seed43] Ep 219/300 (2.6s, total 574s) | Loss 0.2309 (rank=0.2196, pen=0.0113, g=0.02) | Val NDCG@10 0.024137 | NDCG@20 0.029518 | Recall@20 0.065588 
+[2026-12-14 06:13:57]   [FISM seed43] Ep 220/300 (2.6s, total 577s) | Loss 0.2308 (rank=0.2195, pen=0.0113, g=0.02) | Val NDCG@10 0.024129 | NDCG@20 0.029544 | Recall@20 0.065690 [BEST]
+[2026-12-14 06:14:00]   [FISM seed43] Ep 221/300 (2.6s, total 580s) | Loss 0.2302 (rank=0.2189, pen=0.0113, g=0.02) | Val NDCG@10 0.024176 | NDCG@20 0.029550 | Recall@20 0.065569 [BEST]
+[2026-12-14 06:14:03]   [FISM seed43] Ep 222/300 (2.6s, total 582s) | Loss 0.2300 (rank=0.2187, pen=0.0114, g=0.02) | Val NDCG@10 0.024147 | NDCG@20 0.029545 | Recall@20 0.065634 
+[2026-12-14 06:14:05]   [FISM seed43] Ep 223/300 (2.6s, total 585s) | Loss 0.2294 (rank=0.2180, pen=0.0114, g=0.02) | Val NDCG@10 0.024180 | NDCG@20 0.029597 | Recall@20 0.065756 [BEST]
+[2026-12-14 06:14:08]   [FISM seed43] Ep 224/300 (2.5s, total 587s) | Loss 0.2292 (rank=0.2178, pen=0.0115, g=0.02) | Val NDCG@10 0.024190 | NDCG@20 0.029622 | Recall@20 0.065933 [BEST]
+[2026-12-14 06:14:11]   [FISM seed43] Ep 225/300 (2.5s, total 590s) | Loss 0.2288 (rank=0.2173, pen=0.0115, g=0.02) | Val NDCG@10 0.024182 | NDCG@20 0.029607 | Recall@20 0.065821 
+[2026-12-14 06:14:13]   [FISM seed43] Ep 226/300 (2.5s, total 593s) | Loss 0.2284 (rank=0.2169, pen=0.0115, g=0.02) | Val NDCG@10 0.024184 | NDCG@20 0.029618 | Recall@20 0.065989 
+[2026-12-14 06:14:16]   [FISM seed43] Ep 227/300 (2.6s, total 595s) | Loss 0.2282 (rank=0.2166, pen=0.0116, g=0.02) | Val NDCG@10 0.024170 | NDCG@20 0.029575 | Recall@20 0.065728 
+[2026-12-14 06:14:18]   [FISM seed43] Ep 228/300 (2.6s, total 598s) | Loss 0.2279 (rank=0.2163, pen=0.0116, g=0.02) | Val NDCG@10 0.024164 | NDCG@20 0.029576 | Recall@20 0.065709 
+[2026-12-14 06:14:21]   [FISM seed43] Ep 229/300 (2.5s, total 601s) | Loss 0.2274 (rank=0.2158, pen=0.0117, g=0.02) | Val NDCG@10 0.024221 | NDCG@20 0.029604 | Recall@20 0.065756 
+[2026-12-14 06:14:24]   [FISM seed43] Ep 230/300 (2.5s, total 603s) | Loss 0.2271 (rank=0.2154, pen=0.0117, g=0.02) | Val NDCG@10 0.024183 | NDCG@20 0.029634 | Recall@20 0.065933 [BEST]
+[2026-12-14 06:14:26]   [FISM seed43] Ep 231/300 (2.6s, total 606s) | Loss 0.2269 (rank=0.2151, pen=0.0117, g=0.02) | Val NDCG@10 0.024112 | NDCG@20 0.029616 | Recall@20 0.065989 
+[2026-12-14 06:14:29]   [FISM seed43] Ep 232/300 (2.6s, total 608s) | Loss 0.2265 (rank=0.2147, pen=0.0118, g=0.02) | Val NDCG@10 0.024227 | NDCG@20 0.029624 | Recall@20 0.065849 
+[2026-12-14 06:14:31]   [FISM seed43] Ep 233/300 (2.5s, total 611s) | Loss 0.2261 (rank=0.2143, pen=0.0118, g=0.02) | Val NDCG@10 0.024259 | NDCG@20 0.029687 | Recall@20 0.065980 [BEST]
+[2026-12-14 06:14:34]   [FISM seed43] Ep 234/300 (2.5s, total 614s) | Loss 0.2258 (rank=0.2139, pen=0.0119, g=0.02) | Val NDCG@10 0.024265 | NDCG@20 0.029663 | Recall@20 0.065924 
+[2026-12-14 06:14:37]   [FISM seed43] Ep 235/300 (2.5s, total 616s) | Loss 0.2254 (rank=0.2135, pen=0.0119, g=0.02) | Val NDCG@10 0.024211 | NDCG@20 0.029602 | Recall@20 0.065662 
+[2026-12-14 06:14:39]   [FISM seed43] Ep 236/300 (2.6s, total 619s) | Loss 0.2252 (rank=0.2132, pen=0.0119, g=0.02) | Val NDCG@10 0.024248 | NDCG@20 0.029661 | Recall@20 0.065830 
+[2026-12-14 06:14:42]   [FISM seed43] Ep 237/300 (2.5s, total 621s) | Loss 0.2246 (rank=0.2126, pen=0.0120, g=0.02) | Val NDCG@10 0.024286 | NDCG@20 0.029672 | Recall@20 0.065830 
+[2026-12-14 06:14:44]   [FISM seed43] Ep 238/300 (2.5s, total 624s) | Loss 0.2245 (rank=0.2125, pen=0.0120, g=0.02) | Val NDCG@10 0.024295 | NDCG@20 0.029712 | Recall@20 0.065858 [BEST]
+[2026-12-14 06:14:47]   [FISM seed43] Ep 239/300 (2.6s, total 627s) | Loss 0.2241 (rank=0.2121, pen=0.0121, g=0.02) | Val NDCG@10 0.024226 | NDCG@20 0.029704 | Recall@20 0.065914 
+[2026-12-14 06:14:50]   [FISM seed43] Ep 240/300 (2.6s, total 629s) | Loss 0.2237 (rank=0.2116, pen=0.0121, g=0.02) | Val NDCG@10 0.024286 | NDCG@20 0.029731 | Recall@20 0.066036 [BEST]
+[2026-12-14 06:14:52]   [FISM seed43] Ep 241/300 (2.5s, total 632s) | Loss 0.2235 (rank=0.2114, pen=0.0121, g=0.02) | Val NDCG@10 0.024303 | NDCG@20 0.029731 | Recall@20 0.066045 [BEST]
+[2026-12-14 06:14:55]   [FISM seed43] Ep 242/300 (2.5s, total 634s) | Loss 0.2232 (rank=0.2110, pen=0.0122, g=0.02) | Val NDCG@10 0.024282 | NDCG@20 0.029708 | Recall@20 0.065905 
+[2026-12-14 06:14:57]   [FISM seed43] Ep 243/300 (2.5s, total 637s) | Loss 0.2229 (rank=0.2107, pen=0.0122, g=0.02) | Val NDCG@10 0.024285 | NDCG@20 0.029737 | Recall@20 0.066175 [BEST]
+[2026-12-14 06:15:00]   [FISM seed43] Ep 244/300 (2.6s, total 640s) | Loss 0.2223 (rank=0.2100, pen=0.0123, g=0.02) | Val NDCG@10 0.024285 | NDCG@20 0.029746 | Recall@20 0.066213 [BEST]
+[2026-12-14 06:15:03]   [FISM seed43] Ep 245/300 (2.5s, total 642s) | Loss 0.2222 (rank=0.2099, pen=0.0123, g=0.02) | Val NDCG@10 0.024367 | NDCG@20 0.029766 | Recall@20 0.066129 [BEST]
+[2026-12-14 06:15:05]   [FISM seed43] Ep 246/300 (2.6s, total 645s) | Loss 0.2219 (rank=0.2096, pen=0.0123, g=0.02) | Val NDCG@10 0.024375 | NDCG@20 0.029801 | Recall@20 0.066147 [BEST]
+[2026-12-14 06:15:08]   [FISM seed43] Ep 247/300 (2.6s, total 647s) | Loss 0.2214 (rank=0.2091, pen=0.0124, g=0.02) | Val NDCG@10 0.024359 | NDCG@20 0.029782 | Recall@20 0.066082 
+[2026-12-14 06:15:11]   [FISM seed43] Ep 248/300 (2.6s, total 650s) | Loss 0.2211 (rank=0.2087, pen=0.0124, g=0.02) | Val NDCG@10 0.024427 | NDCG@20 0.029777 | Recall@20 0.065980 
+[2026-12-14 06:15:13]   [FISM seed43] Ep 249/300 (2.6s, total 653s) | Loss 0.2208 (rank=0.2084, pen=0.0125, g=0.02) | Val NDCG@10 0.024463 | NDCG@20 0.029851 | Recall@20 0.066157 [BEST]
+[2026-12-14 06:15:16]   [FISM seed43] Ep 250/300 (2.6s, total 655s) | Loss 0.2208 (rank=0.2083, pen=0.0125, g=0.02) | Val NDCG@10 0.024474 | NDCG@20 0.029828 | Recall@20 0.065924 
+[2026-12-14 06:15:18]   [FISM seed43] Ep 251/300 (2.6s, total 658s) | Loss 0.2200 (rank=0.2075, pen=0.0125, g=0.02) | Val NDCG@10 0.024521 | NDCG@20 0.029886 | Recall@20 0.066213 [BEST]
+[2026-12-14 06:15:21]   [FISM seed43] Ep 252/300 (2.6s, total 661s) | Loss 0.2199 (rank=0.2073, pen=0.0126, g=0.02) | Val NDCG@10 0.024436 | NDCG@20 0.029861 | Recall@20 0.066269 
+[2026-12-14 06:15:24]   [FISM seed43] Ep 253/300 (2.5s, total 663s) | Loss 0.2198 (rank=0.2072, pen=0.0126, g=0.02) | Val NDCG@10 0.024464 | NDCG@20 0.029881 | Recall@20 0.066241 
+[2026-12-14 06:15:26]   [FISM seed43] Ep 254/300 (2.5s, total 666s) | Loss 0.2194 (rank=0.2068, pen=0.0126, g=0.02) | Val NDCG@10 0.024490 | NDCG@20 0.029941 | Recall@20 0.066493 [BEST]
+[2026-12-14 06:15:29]   [FISM seed43] Ep 255/300 (2.6s, total 668s) | Loss 0.2192 (rank=0.2065, pen=0.0127, g=0.02) | Val NDCG@10 0.024467 | NDCG@20 0.029933 | Recall@20 0.066390 
+[2026-12-14 06:15:32]   [FISM seed43] Ep 256/300 (2.6s, total 671s) | Loss 0.2187 (rank=0.2060, pen=0.0127, g=0.02) | Val NDCG@10 0.024473 | NDCG@20 0.029937 | Recall@20 0.066455 
+[2026-12-14 06:15:34]   [FISM seed43] Ep 257/300 (2.5s, total 674s) | Loss 0.2185 (rank=0.2058, pen=0.0128, g=0.02) | Val NDCG@10 0.024478 | NDCG@20 0.029901 | Recall@20 0.066371 
+[2026-12-14 06:15:37]   [FISM seed43] Ep 258/300 (2.6s, total 676s) | Loss 0.2183 (rank=0.2055, pen=0.0128, g=0.02) | Val NDCG@10 0.024495 | NDCG@20 0.029864 | Recall@20 0.066147 
+[2026-12-14 06:15:39]   [FISM seed43] Ep 259/300 (2.6s, total 679s) | Loss 0.2180 (rank=0.2051, pen=0.0128, g=0.02) | Val NDCG@10 0.024535 | NDCG@20 0.029897 | Recall@20 0.066241 
+[2026-12-14 06:15:42]   [FISM seed43] Ep 260/300 (2.6s, total 681s) | Loss 0.2176 (rank=0.2048, pen=0.0129, g=0.02) | Val NDCG@10 0.024547 | NDCG@20 0.029959 | Recall@20 0.066427 [BEST]
+[2026-12-14 06:15:45]   [FISM seed43] Ep 261/300 (2.5s, total 684s) | Loss 0.2174 (rank=0.2045, pen=0.0129, g=0.02) | Val NDCG@10 0.024560 | NDCG@20 0.030001 | Recall@20 0.066437 [BEST]
+[2026-12-14 06:15:47]   [FISM seed43] Ep 262/300 (2.6s, total 687s) | Loss 0.2171 (rank=0.2041, pen=0.0130, g=0.02) | Val NDCG@10 0.024485 | NDCG@20 0.029931 | Recall@20 0.066334 
+[2026-12-14 06:15:50]   [FISM seed43] Ep 263/300 (2.6s, total 689s) | Loss 0.2167 (rank=0.2037, pen=0.0130, g=0.02) | Val NDCG@10 0.024531 | NDCG@20 0.030023 | Recall@20 0.066642 [BEST]
+[2026-12-14 06:15:52]   [FISM seed43] Ep 264/300 (2.6s, total 692s) | Loss 0.2164 (rank=0.2034, pen=0.0130, g=0.02) | Val NDCG@10 0.024553 | NDCG@20 0.030010 | Recall@20 0.066530 
+[2026-12-14 06:15:55]   [FISM seed43] Ep 265/300 (2.6s, total 695s) | Loss 0.2162 (rank=0.2031, pen=0.0131, g=0.02) | Val NDCG@10 0.024596 | NDCG@20 0.030024 | Recall@20 0.066409 [BEST]
+[2026-12-14 06:15:58]   [FISM seed43] Ep 266/300 (2.5s, total 697s) | Loss 0.2160 (rank=0.2029, pen=0.0131, g=0.02) | Val NDCG@10 0.024519 | NDCG@20 0.029935 | Recall@20 0.066147 
+[2026-12-14 06:16:00]   [FISM seed43] Ep 267/300 (2.6s, total 700s) | Loss 0.2157 (rank=0.2026, pen=0.0131, g=0.02) | Val NDCG@10 0.024581 | NDCG@20 0.029915 | Recall@20 0.066092 
+[2026-12-14 06:16:03]   [FISM seed43] Ep 268/300 (2.5s, total 702s) | Loss 0.2151 (rank=0.2019, pen=0.0132, g=0.02) | Val NDCG@10 0.024578 | NDCG@20 0.029926 | Recall@20 0.066110 
+[2026-12-14 06:16:06]   [FISM seed43] Ep 269/300 (2.6s, total 705s) | Loss 0.2150 (rank=0.2018, pen=0.0132, g=0.02) | Val NDCG@10 0.024617 | NDCG@20 0.029928 | Recall@20 0.065998 
+[2026-12-14 06:16:08]   [FISM seed43] Ep 270/300 (2.6s, total 708s) | Loss 0.2147 (rank=0.2014, pen=0.0133, g=0.02) | Val NDCG@10 0.024621 | NDCG@20 0.030024 | Recall@20 0.066343 [BEST]
+[2026-12-14 06:16:11]   [FISM seed43] Ep 271/300 (2.6s, total 710s) | Loss 0.2144 (rank=0.2011, pen=0.0133, g=0.02) | Val NDCG@10 0.024598 | NDCG@20 0.030032 | Recall@20 0.066409 [BEST]
+[2026-12-14 06:16:13]   [FISM seed43] Ep 272/300 (2.6s, total 713s) | Loss 0.2141 (rank=0.2008, pen=0.0133, g=0.02) | Val NDCG@10 0.024625 | NDCG@20 0.030078 | Recall@20 0.066577 [BEST]
+[2026-12-14 06:16:16]   [FISM seed43] Ep 273/300 (2.5s, total 716s) | Loss 0.2138 (rank=0.2005, pen=0.0134, g=0.02) | Val NDCG@10 0.024586 | NDCG@20 0.029994 | Recall@20 0.066278 
+[2026-12-14 06:16:19]   [FISM seed43] Ep 274/300 (2.5s, total 718s) | Loss 0.2136 (rank=0.2002, pen=0.0134, g=0.02) | Val NDCG@10 0.024517 | NDCG@20 0.029983 | Recall@20 0.066343 
+[2026-12-14 06:16:21]   [FISM seed43] Ep 275/300 (2.6s, total 721s) | Loss 0.2132 (rank=0.1998, pen=0.0134, g=0.02) | Val NDCG@10 0.024544 | NDCG@20 0.030025 | Recall@20 0.066549 
+[2026-12-14 06:16:24]   [FISM seed43] Ep 276/300 (2.6s, total 723s) | Loss 0.2129 (rank=0.1995, pen=0.0135, g=0.02) | Val NDCG@10 0.024567 | NDCG@20 0.030082 | Recall@20 0.066558 [BEST]
+[2026-12-14 06:16:27]   [FISM seed43] Ep 277/300 (2.6s, total 726s) | Loss 0.2129 (rank=0.1993, pen=0.0135, g=0.02) | Val NDCG@10 0.024529 | NDCG@20 0.030048 | Recall@20 0.066651 
+[2026-12-14 06:16:29]   [FISM seed43] Ep 278/300 (2.6s, total 729s) | Loss 0.2125 (rank=0.1990, pen=0.0135, g=0.02) | Val NDCG@10 0.024522 | NDCG@20 0.029994 | Recall@20 0.066521 
+[2026-12-14 06:16:32]   [FISM seed43] Ep 279/300 (2.6s, total 731s) | Loss 0.2124 (rank=0.1988, pen=0.0136, g=0.02) | Val NDCG@10 0.024587 | NDCG@20 0.030037 | Recall@20 0.066614 
+[2026-12-14 06:16:34]   [FISM seed43] Ep 280/300 (2.6s, total 734s) | Loss 0.2118 (rank=0.1982, pen=0.0136, g=0.02) | Val NDCG@10 0.024645 | NDCG@20 0.030071 | Recall@20 0.066577 
+[2026-12-14 06:16:37]   [FISM seed43] Ep 281/300 (2.6s, total 737s) | Loss 0.2118 (rank=0.1981, pen=0.0137, g=0.02) | Val NDCG@10 0.024574 | NDCG@20 0.030007 | Recall@20 0.066483 
+[2026-12-14 06:16:40]   [FISM seed43] Ep 282/300 (2.5s, total 739s) | Loss 0.2114 (rank=0.1977, pen=0.0137, g=0.02) | Val NDCG@10 0.024651 | NDCG@20 0.030067 | Recall@20 0.066530 
+[2026-12-14 06:16:42]   [FISM seed43] Ep 283/300 (2.6s, total 742s) | Loss 0.2111 (rank=0.1973, pen=0.0137, g=0.02) | Val NDCG@10 0.024670 | NDCG@20 0.030103 | Recall@20 0.066670 [BEST]
+[2026-12-14 06:16:45]   [FISM seed43] Ep 284/300 (2.6s, total 744s) | Loss 0.2110 (rank=0.1972, pen=0.0138, g=0.02) | Val NDCG@10 0.024623 | NDCG@20 0.030035 | Recall@20 0.066418 
+[2026-12-14 06:16:47]   [FISM seed43] Ep 285/300 (2.6s, total 747s) | Loss 0.2108 (rank=0.1970, pen=0.0138, g=0.02) | Val NDCG@10 0.024609 | NDCG@20 0.030037 | Recall@20 0.066427 
+[2026-12-14 06:16:50]   [FISM seed43] Ep 286/300 (2.6s, total 750s) | Loss 0.2105 (rank=0.1967, pen=0.0138, g=0.02) | Val NDCG@10 0.024645 | NDCG@20 0.030093 | Recall@20 0.066530 
+[2026-12-14 06:16:53]   [FISM seed43] Ep 287/300 (2.7s, total 752s) | Loss 0.2102 (rank=0.1963, pen=0.0139, g=0.02) | Val NDCG@10 0.024599 | NDCG@20 0.030057 | Recall@20 0.066465 
+[2026-12-14 06:16:55]   [FISM seed43] Ep 288/300 (2.6s, total 755s) | Loss 0.2099 (rank=0.1960, pen=0.0139, g=0.02) | Val NDCG@10 0.024613 | NDCG@20 0.030088 | Recall@20 0.066614 
+[2026-12-14 06:16:58]   [FISM seed43] Ep 289/300 (2.5s, total 758s) | Loss 0.2098 (rank=0.1958, pen=0.0139, g=0.02) | Val NDCG@10 0.024632 | NDCG@20 0.030061 | Recall@20 0.066418 
+[2026-12-14 06:17:01]   [FISM seed43] Ep 290/300 (2.6s, total 760s) | Loss 0.2095 (rank=0.1955, pen=0.0140, g=0.02) | Val NDCG@10 0.024669 | NDCG@20 0.030097 | Recall@20 0.066381 
+[2026-12-14 06:17:03]   [FISM seed43] Ep 291/300 (2.6s, total 763s) | Loss 0.2091 (rank=0.1951, pen=0.0140, g=0.02) | Val NDCG@10 0.024610 | NDCG@20 0.030056 | Recall@20 0.066465 
+[2026-12-14 06:17:06]   [FISM seed43] Ep 292/300 (2.6s, total 765s) | Loss 0.2088 (rank=0.1948, pen=0.0141, g=0.02) | Val NDCG@10 0.024727 | NDCG@20 0.030146 | Recall@20 0.066567 [BEST]
+[2026-12-14 06:17:08]   [FISM seed43] Ep 293/300 (2.5s, total 768s) | Loss 0.2088 (rank=0.1947, pen=0.0141, g=0.02) | Val NDCG@10 0.024723 | NDCG@20 0.030109 | Recall@20 0.066446 
+[2026-12-14 06:17:11]   [FISM seed43] Ep 294/300 (2.5s, total 771s) | Loss 0.2085 (rank=0.1944, pen=0.0141, g=0.02) | Val NDCG@10 0.024636 | NDCG@20 0.030014 | Recall@20 0.066325 
+[2026-12-14 06:17:14]   [FISM seed43] Ep 295/300 (2.6s, total 773s) | Loss 0.2084 (rank=0.1942, pen=0.0142, g=0.02) | Val NDCG@10 0.024660 | NDCG@20 0.030013 | Recall@20 0.066418 
+[2026-12-14 06:17:16]   [FISM seed43] Ep 296/300 (2.5s, total 776s) | Loss 0.2078 (rank=0.1936, pen=0.0142, g=0.02) | Val NDCG@10 0.024699 | NDCG@20 0.030048 | Recall@20 0.066362 
+[2026-12-14 06:17:19]   [FISM seed43] Ep 297/300 (2.5s, total 778s) | Loss 0.2075 (rank=0.1933, pen=0.0142, g=0.02) | Val NDCG@10 0.024642 | NDCG@20 0.030051 | Recall@20 0.066353 
+[2026-12-14 06:17:21]   [FISM seed43] Ep 298/300 (2.6s, total 781s) | Loss 0.2073 (rank=0.1930, pen=0.0143, g=0.02) | Val NDCG@10 0.024691 | NDCG@20 0.030041 | Recall@20 0.066399 
+[2026-12-14 06:17:24]   [FISM seed43] Ep 299/300 (2.6s, total 784s) | Loss 0.2070 (rank=0.1927, pen=0.0143, g=0.02) | Val NDCG@10 0.024684 | NDCG@20 0.030121 | Recall@20 0.066632 
+[2026-12-14 06:17:27]   [FISM seed43] Ep 300/300 (2.6s, total 786s) | Loss 0.2070 (rank=0.1926, pen=0.0143, g=0.02) | Val NDCG@10 0.024709 | NDCG@20 0.030124 | Recall@20 0.066595 
+[2026-12-14 06:17:29] FINISHED | best_epoch=292 | train_seconds=786.3s | peak_vram=766.0MB
+[2026-12-14 06:17:29] --- Final VAL Stratified Metrics ---
+[2026-12-14 06:17:29]   [3<=n_u<=5] n= 68030 | NDCG@10=0.02671 | NDCG@20=0.03221 | Recall@10=0.04799 | Recall@20=0.06991 | Cov@20=0.1228 | PopOverlap@20=0.4141
+[2026-12-14 06:17:29]   [n_u>5    ] n= 39185 | NDCG@10=0.02128 | NDCG@20=0.02656 | Recall@10=0.03963 | Recall@20=0.06076 | Cov@20=0.1903 | PopOverlap@20=0.2967
+[2026-12-14 06:17:29]   [all      ] n=107215 | NDCG@10=0.02473 | NDCG@20=0.03015 | Recall@10=0.04494 | Recall@20=0.06657 | Cov@20=0.2259 | PopOverlap@20=0.3712
+[2026-12-14 06:17:29] --- Final TEST Stratified Metrics ---
+[2026-12-14 06:17:29]   [3<=n_u<=5] n= 67981 | NDCG@10=0.02120 | NDCG@20=0.02589 | Recall@10=0.03917 | Recall@20=0.05782 | Cov@20=0.1232 | PopOverlap@20=0.4143
+[2026-12-14 06:17:29]   [n_u>5    ] n= 39106 | NDCG@10=0.01799 | NDCG@20=0.02257 | Recall@10=0.03281 | Recall@20=0.05104 | Cov@20=0.1899 | PopOverlap@20=0.2970
+[2026-12-14 06:17:29]   [all      ] n=107087 | NDCG@10=0.02003 | NDCG@20=0.02468 | Recall@10=0.03685 | Recall@20=0.05535 | Cov@20=0.2258 | PopOverlap@20=0.3715

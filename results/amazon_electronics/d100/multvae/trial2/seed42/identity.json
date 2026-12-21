@@ -1,0 +1,28 @@
+{
+  "version": 4,
+  "model": "MultVAE",
+  "config": {
+    "latent_dim": 64,
+    "hidden_dim": 256,
+    "input_dropout": 0.5,
+    "anneal_cap": 0.5,
+    "total_anneal_steps": 200000,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0
+  },
+  "protocol": [
+    "amazon_electronics",
+    1.0,
+    42,
+    124895,
+    44843,
+    "0f5e07c1e35970ec978a4f1cff0c5b37be96060464560e31268c2a75c9aa8960"
+  ],
+  "seed": 42,
+  "epochs": 300,
+  "batch_size": 8192,
+  "patience": 0,
+  "eval_every": 1,
+  "eval_batch_size": 2048,
+  "device": "cuda"
+}

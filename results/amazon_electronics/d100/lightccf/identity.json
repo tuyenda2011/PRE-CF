@@ -1,0 +1,44 @@
+{
+  "version": 3,
+  "protocol": [
+    "amazon_electronics",
+    1.0,
+    42,
+    124895,
+    44843,
+    "0f5e07c1e35970ec978a4f1cff0c5b37be96060464560e31268c2a75c9aa8960"
+  ],
+  "model": "lightccf",
+  "grid": [
+    {
+      "num_layers": 3,
+      "ssl_weight": 5.0,
+      "temperature": 0.22,
+      "learning_rate": 0.001,
+      "reg_weight": 0.0001
+    },
+    {
+      "num_layers": 0,
+      "ssl_weight": 1.0,
+      "temperature": 0.28,
+      "learning_rate": 0.001,
+      "reg_weight": 0.0001
+    },
+    {
+      "num_layers": 0,
+      "ssl_weight": 5.0,
+      "temperature": 0.24,
+      "learning_rate": 0.001,
+      "reg_weight": 0.0001
+    }
+  ],
+  "dim": 64,
+  "tuning_seed": 42,
+  "training": {
+    "epochs": 300,
+    "batch_size": 8192,
+    "patience": 0,
+    "eval_every": 1,
+    "eval_batch_size": 2048
+  }
+}

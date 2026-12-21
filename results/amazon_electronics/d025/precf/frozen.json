@@ -1,0 +1,17 @@
+{
+  "config": {
+    "gamma": 3.0,
+    "kappa": 3.0,
+    "user_weight": 0.5,
+    "popularity": 0.5
+  },
+  "val_ndcg20_seed_mean": 0.018809007480740547,
+  "backbone_val_ndcg20": 0.01723187416791916,
+  "base": "results/amazon_electronics/d025/backbone_zero_diag",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "rule": "argmax of seed-averaged NDCG@20 on all validation users"
+}

@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "model": "LightCCF",
+  "config": {
+    "embedding_dim": 64,
+    "num_layers": 0,
+    "ssl_weight": 5.0,
+    "temperature": 0.24,
+    "learning_rate": 0.001,
+    "reg_weight": 0.0001
+  },
+  "protocol": [
+    "amazon2023_video_games",
+    1.0,
+    42,
+    210238,
+    28966,
+    "4ecf06ca939fdb8cfffd7c32ae19153a52ade9181d1a36d29d5b7c86b5bcc093"
+  ],
+  "seed": 42,
+  "epochs": 300,
+  "batch_size": 8192,
+  "patience": 0,
+  "eval_every": 1,
+  "eval_batch_size": 2048,
+  "device": "cuda"
+}

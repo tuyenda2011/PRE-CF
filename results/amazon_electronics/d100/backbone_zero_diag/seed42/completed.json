@@ -1,0 +1,182 @@
+{
+  "completed_at_utc": "2026-12-19T05:02:01.893448+00:00",
+  "model_class": "BackboneCF",
+  "dataset": "amazon_electronics",
+  "density": 1.0,
+  "seed": 42,
+  "config": {
+    "embedding_dim": 64,
+    "learning_rate": 0.0006,
+    "item_regularization": 0.1,
+    "item_bias_regularization": 0.0001,
+    "item_radius": 100.0,
+    "history_normalization": 0.5,
+    "singleton_history_weight": 1.0,
+    "ranking_temperature": 1.0,
+    "zero_diagonal": true,
+    "use_short_history_training": false,
+    "short_context_prob": 0.0,
+    "max_short_len": 5,
+    "short_length_dist": "inverse",
+    "mask_target_edges": false
+  },
+  "training_args": {
+    "seed": 42,
+    "epochs": 300,
+    "batch_size": 8192,
+    "patience": 0,
+    "eval_every": 1,
+    "eval_batch_size": 2048
+  },
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.14.0+cu130",
+    "cuda_version": "13.0",
+    "device": "cuda",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "gpu_name": "NVIDIA GeForce RTX 5050",
+    "gpu_total_vram_mb": 8150.6,
+    "cpu_threads": 8,
+    "cuda_tf32": true,
+    "amp_dtype": "torch.bfloat16"
+  },
+  "total_parameters": 5784747,
+  "extra_parameters": 0,
+  "learned_precision_parameters": null,
+  "best_epoch": 85,
+  "epochs_run": 300,
+  "train_seconds": 4299.7501178,
+  "peak_gpu_memory_mb": 4481.1,
+  "val_inference_ms_per_user": 0.005764190644964859,
+  "test_inference_ms_per_user": 0.005716572506461519,
+  "log_file": "train.log",
+  "config_file": "run_config.json",
+  "val_metrics": {
+    "Recall@10": 0.052231498062610626,
+    "NDCG@10": 0.02953378940571503,
+    "MRR@10": 0.02263184640860339,
+    "Recall@20": 0.07557711005210876,
+    "NDCG@20": 0.03539476706033603,
+    "MRR@20": 0.0242186776792851
+  },
+  "test_metrics": {
+    "Recall@10": 0.041013382375240326,
+    "NDCG@10": 0.02275726576311221,
+    "MRR@10": 0.01722110386140567,
+    "Recall@20": 0.060427501797676086,
+    "NDCG@20": 0.027627345277455376,
+    "MRR@20": 0.0185380068620934
+  },
+  "val_strata": {
+    "n_u==1": {
+      "n_users": 0
+    },
+    "n_u==2": {
+      "n_users": 0
+    },
+    "n_u<=2": {
+      "n_users": 0
+    },
+    "3<=n_u<=5": {
+      "n_users": 68030,
+      "NDCG@10": 0.03320166591654485,
+      "Recall@10": 0.05787152726738204,
+      "MRR@10": 0.025685616056408355,
+      "NDCG@20": 0.03943793297405527,
+      "Recall@20": 0.08272820814346611,
+      "MRR@20": 0.02737198067331627,
+      "Coverage@20": 0.3180144186773207,
+      "Gini@20": 0.9767822374232101,
+      "MeanLogPopRetained@20": 5.834550932186242,
+      "MeanLogPopFull@20": 5.834550932186242,
+      "MostPopOverlap@20": 0.29160811406732323,
+      "MostPopJaccard@20": 0.18835888656005137
+    },
+    "n_u>5": {
+      "n_users": 39185,
+      "NDCG@10": 0.023165902739088685,
+      "Recall@10": 0.04243970907234911,
+      "MRR@10": 0.017330125108611774,
+      "NDCG@20": 0.02837533163580318,
+      "Recall@20": 0.06316192420569096,
+      "MRR@20": 0.018744154196219123,
+      "Coverage@20": 0.18516617190813114,
+      "Gini@20": 0.9841506095029415,
+      "MeanLogPopRetained@20": 5.917608035805209,
+      "MeanLogPopFull@20": 5.917608035805209,
+      "MostPopOverlap@20": 0.25706392752328694,
+      "MostPopJaccard@20": 0.162476126535658
+    },
+    "all": {
+      "n_users": 107215,
+      "NDCG@10": 0.02953378940571503,
+      "Recall@10": 0.052231497458378025,
+      "MRR@10": 0.02263184640860339,
+      "NDCG@20": 0.03539476706033603,
+      "Recall@20": 0.0755771114116495,
+      "MRR@20": 0.0242186776792851,
+      "Coverage@20": 0.33196437738544293,
+      "Gini@20": 0.9786692866839004,
+      "MeanLogPopRetained@20": 5.8649066902920035,
+      "MeanLogPopFull@20": 5.8649066902920035,
+      "MostPopOverlap@20": 0.27898288485752926,
+      "MostPopJaccard@20": 0.17889924050720563
+    }
+  },
+  "test_strata": {
+    "n_u==1": {
+      "n_users": 0
+    },
+    "n_u==2": {
+      "n_users": 0
+    },
+    "n_u<=2": {
+      "n_users": 0
+    },
+    "3<=n_u<=5": {
+      "n_users": 67981,
+      "NDCG@10": 0.02473481882446438,
+      "Recall@10": 0.044159397478707285,
+      "MRR@10": 0.018852092893369133,
+      "NDCG@20": 0.029731420764556944,
+      "Recall@20": 0.06409143731336697,
+      "MRR@20": 0.02020145373698495,
+      "Coverage@20": 0.3182152980827177,
+      "Gini@20": 0.9767262484576542,
+      "MeanLogPopRetained@20": 5.832531192617618,
+      "MeanLogPopFull@20": 5.832531192617618,
+      "MostPopOverlap@20": 0.2914557008575926,
+      "MostPopJaccard@20": 0.18829117392848144
+    },
+    "n_u>5": {
+      "n_users": 39106,
+      "NDCG@10": 0.01931953153655408,
+      "Recall@10": 0.035544417736408734,
+      "MRR@10": 0.01438582882990391,
+      "NDCG@20": 0.023969667282041588,
+      "Recall@20": 0.05405820078760293,
+      "MRR@20": 0.015646307838874392,
+      "Coverage@20": 0.18507689217239917,
+      "Gini@20": 0.9841306222326023,
+      "MeanLogPopRetained@20": 5.916669539866375,
+      "MeanLogPopFull@20": 5.916669539866375,
+      "MostPopOverlap@20": 0.25712550503759013,
+      "MostPopJaccard@20": 0.16252406708761735
+    },
+    "all": {
+      "n_users": 107087,
+      "NDCG@10": 0.02275726576311221,
+      "Recall@10": 0.0410133816429632,
+      "MRR@10": 0.01722110386140567,
+      "NDCG@20": 0.027627345277455376,
+      "Recall@20": 0.06042750287149701,
+      "MRR@20": 0.0185380068620934,
+      "Coverage@20": 0.33207597705510794,
+      "Gini@20": 0.9786265016519139,
+      "MeanLogPopRetained@20": 5.86325681017633,
+      "MeanLogPopFull@20": 5.86325681017633,
+      "MostPopOverlap@20": 0.2789190097770971,
+      "MostPopJaccard@20": 0.17888154922969604
+    }
+  }
+}

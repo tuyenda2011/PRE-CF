@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "model": "FISM",
+  "config": {
+    "embedding_dim": 64,
+    "alpha": 0.5,
+    "learning_rate": 0.01,
+    "reg_weight": 1e-07,
+    "num_negatives": 4,
+    "loss_type": "bce"
+  },
+  "protocol": [
+    "amazon_electronics",
+    0.5,
+    42,
+    124895,
+    44843,
+    "9e8c3fd35d2c40bf211c19ef6525bd5f10e706bf0801567a40b63c53fa930a58"
+  ],
+  "seed": 42,
+  "epochs": 300,
+  "batch_size": 8192,
+  "patience": 0,
+  "eval_every": 1,
+  "eval_batch_size": 2048,
+  "device": "cuda"
+}

@@ -1,0 +1,323 @@
+[2026-12-14 04:45:07] ==========================================================================================
+[2026-12-14 04:45:07] START RUN | model=LightCCF | dataset=amazon_electronics | d=0.75 | seed=43
+[2026-12-14 04:45:07] Environment: {'python': '3.11.18', 'torch': '2.14.1+cu130', 'cuda_version': '13.0', 'device': 'cuda', 'platform': 'Windows-10-10.0.26200-SP0', 'gpu_name': 'NVIDIA GeForce RTX 5050', 'gpu_total_vram_mb': 8150.6, 'cpu_threads': 8, 'cuda_tf32': True, 'amp_dtype': 'torch.bfloat16'}
+[2026-12-14 04:45:07] Catalog: users=124,895, items=44,843, train_edges=643,644, active_items=44,803
+[2026-12-14 04:45:07] Parameters: total_trainable=10,863,232, extra_pefcf=0
+[2026-12-14 04:45:07] Model config: {'embedding_dim': 64, 'num_layers': 0, 'ssl_weight': 1.0, 'temperature': 0.28, 'learning_rate': 0.001, 'reg_weight': 0.0001}
+[2026-12-14 04:45:07] Training args: {'optimizer': 'Adam', 'sampling': 'shuffled_edges', 'seed': 43, 'epochs': 300, 'batch_size': 8192, 'patience': 0, 'eval_every': 1, 'eval_batch_size': 2048}
+[2026-12-14 04:45:07] ==========================================================================================
+[2026-12-14 04:45:13]   [LightCCF seed43] Ep 001/300 (3.9s, total 4s) | Loss 9.7965 (rank=0.6931, pen=9.1033, g=0.87) | Val NDCG@10 0.000188 | NDCG@20 0.000289 | Recall@20 0.000802 [BEST]
+[2026-12-14 04:45:17]   [LightCCF seed43] Ep 002/300 (3.8s, total 8s) | Loss 8.8054 (rank=0.6920, pen=8.1134, g=0.56) | Val NDCG@10 0.001285 | NDCG@20 0.001516 | Recall@20 0.003171 [BEST]
+[2026-12-14 04:45:21]   [LightCCF seed43] Ep 003/300 (4.0s, total 12s) | Loss 8.5150 (rank=0.6912, pen=7.8238, g=0.46) | Val NDCG@10 0.002890 | NDCG@20 0.003369 | Recall@20 0.006725 [BEST]
+[2026-12-14 04:45:25]   [LightCCF seed43] Ep 004/300 (3.8s, total 16s) | Loss 8.3807 (rank=0.6905, pen=7.6902, g=0.41) | Val NDCG@10 0.004256 | NDCG@20 0.004875 | Recall@20 0.009598 [BEST]
+[2026-12-14 04:45:29]   [LightCCF seed43] Ep 005/300 (3.8s, total 20s) | Loss 8.3011 (rank=0.6899, pen=7.6113, g=0.37) | Val NDCG@10 0.005223 | NDCG@20 0.006109 | Recall@20 0.012218 [BEST]
+[2026-12-14 04:45:33]   [LightCCF seed43] Ep 006/300 (3.8s, total 24s) | Loss 8.2471 (rank=0.6893, pen=7.5578, g=0.34) | Val NDCG@10 0.006213 | NDCG@20 0.007150 | Recall@20 0.014112 [BEST]
+[2026-12-14 04:45:37]   [LightCCF seed43] Ep 007/300 (3.8s, total 28s) | Loss 8.2081 (rank=0.6887, pen=7.5194, g=0.32) | Val NDCG@10 0.006852 | NDCG@20 0.007915 | Recall@20 0.015735 [BEST]
+[2026-12-14 04:45:41]   [LightCCF seed43] Ep 008/300 (3.8s, total 32s) | Loss 8.1779 (rank=0.6881, pen=7.4897, g=0.30) | Val NDCG@10 0.007417 | NDCG@20 0.008527 | Recall@20 0.017003 [BEST]
+[2026-12-14 04:45:45]   [LightCCF seed43] Ep 009/300 (3.8s, total 36s) | Loss 8.1538 (rank=0.6876, pen=7.4663, g=0.28) | Val NDCG@10 0.007856 | NDCG@20 0.009030 | Recall@20 0.017880 [BEST]
+[2026-12-14 04:45:49]   [LightCCF seed43] Ep 010/300 (3.8s, total 40s) | Loss 8.1343 (rank=0.6870, pen=7.4473, g=0.27) | Val NDCG@10 0.008401 | NDCG@20 0.009706 | Recall@20 0.019335 [BEST]
+[2026-12-14 04:45:53]   [LightCCF seed43] Ep 011/300 (3.8s, total 43s) | Loss 8.1176 (rank=0.6864, pen=7.4312, g=0.26) | Val NDCG@10 0.008733 | NDCG@20 0.009978 | Recall@20 0.019745 [BEST]
+[2026-12-14 04:45:57]   [LightCCF seed43] Ep 012/300 (3.8s, total 47s) | Loss 8.1035 (rank=0.6859, pen=7.4176, g=0.25) | Val NDCG@10 0.009062 | NDCG@20 0.010521 | Recall@20 0.020995 [BEST]
+[2026-12-14 04:46:01]   [LightCCF seed43] Ep 013/300 (3.8s, total 51s) | Loss 8.0911 (rank=0.6853, pen=7.4059, g=0.24) | Val NDCG@10 0.009344 | NDCG@20 0.010809 | Recall@20 0.021499 [BEST]
+[2026-12-14 04:46:05]   [LightCCF seed43] Ep 014/300 (3.8s, total 55s) | Loss 8.0802 (rank=0.6847, pen=7.3955, g=0.23) | Val NDCG@10 0.009682 | NDCG@20 0.011245 | Recall@20 0.022254 [BEST]
+[2026-12-14 04:46:09]   [LightCCF seed43] Ep 015/300 (3.8s, total 59s) | Loss 8.0706 (rank=0.6841, pen=7.3865, g=0.22) | Val NDCG@10 0.009977 | NDCG@20 0.011455 | Recall@20 0.022655 [BEST]
+[2026-12-14 04:46:13]   [LightCCF seed43] Ep 016/300 (3.8s, total 63s) | Loss 8.0619 (rank=0.6835, pen=7.3784, g=0.22) | Val NDCG@10 0.010297 | NDCG@20 0.011857 | Recall@20 0.023486 [BEST]
+[2026-12-14 04:46:17]   [LightCCF seed43] Ep 017/300 (3.8s, total 67s) | Loss 8.0541 (rank=0.6829, pen=7.3712, g=0.21) | Val NDCG@10 0.010452 | NDCG@20 0.012047 | Recall@20 0.023971 [BEST]
+[2026-12-14 04:46:21]   [LightCCF seed43] Ep 018/300 (3.8s, total 71s) | Loss 8.0470 (rank=0.6823, pen=7.3647, g=0.20) | Val NDCG@10 0.010819 | NDCG@20 0.012457 | Recall@20 0.024614 [BEST]
+[2026-12-14 04:46:25]   [LightCCF seed43] Ep 019/300 (4.2s, total 75s) | Loss 8.0402 (rank=0.6817, pen=7.3585, g=0.20) | Val NDCG@10 0.010956 | NDCG@20 0.012668 | Recall@20 0.025164 [BEST]
+[2026-12-14 04:46:29]   [LightCCF seed43] Ep 020/300 (3.9s, total 80s) | Loss 8.0341 (rank=0.6811, pen=7.3530, g=0.19) | Val NDCG@10 0.011221 | NDCG@20 0.012914 | Recall@20 0.025612 [BEST]
+[2026-12-14 04:46:33]   [LightCCF seed43] Ep 021/300 (4.0s, total 84s) | Loss 8.0285 (rank=0.6804, pen=7.3481, g=0.19) | Val NDCG@10 0.011382 | NDCG@20 0.013134 | Recall@20 0.025985 [BEST]
+[2026-12-14 04:46:37]   [LightCCF seed43] Ep 022/300 (3.8s, total 88s) | Loss 8.0232 (rank=0.6798, pen=7.3434, g=0.18) | Val NDCG@10 0.011715 | NDCG@20 0.013418 | Recall@20 0.026414 [BEST]
+[2026-12-14 04:46:41]   [LightCCF seed43] Ep 023/300 (3.8s, total 92s) | Loss 8.0181 (rank=0.6791, pen=7.3390, g=0.18) | Val NDCG@10 0.011936 | NDCG@20 0.013694 | Recall@20 0.026871 [BEST]
+[2026-12-14 04:46:45]   [LightCCF seed43] Ep 024/300 (3.8s, total 96s) | Loss 8.0135 (rank=0.6784, pen=7.3351, g=0.17) | Val NDCG@10 0.012043 | NDCG@20 0.013885 | Recall@20 0.027403 [BEST]
+[2026-12-14 04:46:49]   [LightCCF seed43] Ep 025/300 (3.8s, total 100s) | Loss 8.0088 (rank=0.6777, pen=7.3311, g=0.17) | Val NDCG@10 0.012311 | NDCG@20 0.014123 | Recall@20 0.027683 [BEST]
+[2026-12-14 04:46:53]   [LightCCF seed43] Ep 026/300 (3.8s, total 103s) | Loss 8.0046 (rank=0.6770, pen=7.3276, g=0.17) | Val NDCG@10 0.012563 | NDCG@20 0.014421 | Recall@20 0.028177 [BEST]
+[2026-12-14 04:46:57]   [LightCCF seed43] Ep 027/300 (3.8s, total 107s) | Loss 8.0005 (rank=0.6763, pen=7.3242, g=0.16) | Val NDCG@10 0.012771 | NDCG@20 0.014617 | Recall@20 0.028420 [BEST]
+[2026-12-14 04:47:01]   [LightCCF seed43] Ep 028/300 (3.8s, total 111s) | Loss 7.9966 (rank=0.6755, pen=7.3211, g=0.16) | Val NDCG@10 0.012912 | NDCG@20 0.014882 | Recall@20 0.029082 [BEST]
+[2026-12-14 04:47:05]   [LightCCF seed43] Ep 029/300 (3.8s, total 115s) | Loss 7.9929 (rank=0.6748, pen=7.3182, g=0.16) | Val NDCG@10 0.013226 | NDCG@20 0.015102 | Recall@20 0.029427 [BEST]
+[2026-12-14 04:47:09]   [LightCCF seed43] Ep 030/300 (3.8s, total 119s) | Loss 7.9893 (rank=0.6740, pen=7.3153, g=0.15) | Val NDCG@10 0.013405 | NDCG@20 0.015252 | Recall@20 0.029548 [BEST]
+[2026-12-14 04:47:13]   [LightCCF seed43] Ep 031/300 (3.8s, total 123s) | Loss 7.9857 (rank=0.6732, pen=7.3126, g=0.15) | Val NDCG@10 0.013582 | NDCG@20 0.015500 | Recall@20 0.030257 [BEST]
+[2026-12-14 04:47:17]   [LightCCF seed43] Ep 032/300 (3.8s, total 127s) | Loss 7.9823 (rank=0.6723, pen=7.3100, g=0.15) | Val NDCG@10 0.013881 | NDCG@20 0.015702 | Recall@20 0.030210 [BEST]
+[2026-12-14 04:47:21]   [LightCCF seed43] Ep 033/300 (3.8s, total 131s) | Loss 7.9789 (rank=0.6715, pen=7.3074, g=0.14) | Val NDCG@10 0.013973 | NDCG@20 0.016004 | Recall@20 0.030984 [BEST]
+[2026-12-14 04:47:25]   [LightCCF seed43] Ep 034/300 (3.8s, total 135s) | Loss 7.9758 (rank=0.6706, pen=7.3051, g=0.14) | Val NDCG@10 0.014118 | NDCG@20 0.016205 | Recall@20 0.031479 [BEST]
+[2026-12-14 04:47:29]   [LightCCF seed43] Ep 035/300 (3.8s, total 139s) | Loss 7.9726 (rank=0.6697, pen=7.3029, g=0.14) | Val NDCG@10 0.014425 | NDCG@20 0.016493 | Recall@20 0.031880 [BEST]
+[2026-12-14 04:47:32]   [LightCCF seed43] Ep 036/300 (3.8s, total 143s) | Loss 7.9695 (rank=0.6688, pen=7.3007, g=0.14) | Val NDCG@10 0.014623 | NDCG@20 0.016788 | Recall@20 0.032607 [BEST]
+[2026-12-14 04:47:36]   [LightCCF seed43] Ep 037/300 (3.8s, total 147s) | Loss 7.9664 (rank=0.6679, pen=7.2986, g=0.13) | Val NDCG@10 0.014891 | NDCG@20 0.016981 | Recall@20 0.032869 [BEST]
+[2026-12-14 04:47:40]   [LightCCF seed43] Ep 038/300 (3.8s, total 151s) | Loss 7.9634 (rank=0.6669, pen=7.2965, g=0.13) | Val NDCG@10 0.015058 | NDCG@20 0.017228 | Recall@20 0.033204 [BEST]
+[2026-12-14 04:47:44]   [LightCCF seed43] Ep 039/300 (4.0s, total 155s) | Loss 7.9605 (rank=0.6659, pen=7.2946, g=0.13) | Val NDCG@10 0.015202 | NDCG@20 0.017483 | Recall@20 0.033950 [BEST]
+[2026-12-14 04:47:48]   [LightCCF seed43] Ep 040/300 (3.8s, total 159s) | Loss 7.9576 (rank=0.6649, pen=7.2927, g=0.13) | Val NDCG@10 0.015465 | NDCG@20 0.017715 | Recall@20 0.034202 [BEST]
+[2026-12-14 04:47:52]   [LightCCF seed43] Ep 041/300 (3.8s, total 163s) | Loss 7.9547 (rank=0.6638, pen=7.2909, g=0.12) | Val NDCG@10 0.015725 | NDCG@20 0.018037 | Recall@20 0.034855 [BEST]
+[2026-12-14 04:47:56]   [LightCCF seed43] Ep 042/300 (3.8s, total 167s) | Loss 7.9519 (rank=0.6627, pen=7.2891, g=0.12) | Val NDCG@10 0.016063 | NDCG@20 0.018375 | Recall@20 0.035350 [BEST]
+[2026-12-14 04:48:00]   [LightCCF seed43] Ep 043/300 (3.8s, total 171s) | Loss 7.9490 (rank=0.6616, pen=7.2874, g=0.12) | Val NDCG@10 0.016322 | NDCG@20 0.018556 | Recall@20 0.035713 [BEST]
+[2026-12-14 04:48:04]   [LightCCF seed43] Ep 044/300 (3.8s, total 175s) | Loss 7.9463 (rank=0.6605, pen=7.2858, g=0.12) | Val NDCG@10 0.016457 | NDCG@20 0.018793 | Recall@20 0.036348 [BEST]
+[2026-12-14 04:48:08]   [LightCCF seed43] Ep 045/300 (3.8s, total 179s) | Loss 7.9434 (rank=0.6592, pen=7.2842, g=0.12) | Val NDCG@10 0.016743 | NDCG@20 0.019160 | Recall@20 0.037112 [BEST]
+[2026-12-14 04:48:12]   [LightCCF seed43] Ep 046/300 (3.9s, total 183s) | Loss 7.9405 (rank=0.6580, pen=7.2825, g=0.11) | Val NDCG@10 0.017065 | NDCG@20 0.019446 | Recall@20 0.037495 [BEST]
+[2026-12-14 04:48:16]   [LightCCF seed43] Ep 047/300 (3.9s, total 187s) | Loss 7.9377 (rank=0.6567, pen=7.2810, g=0.11) | Val NDCG@10 0.017189 | NDCG@20 0.019570 | Recall@20 0.037896 [BEST]
+[2026-12-14 04:48:20]   [LightCCF seed43] Ep 048/300 (3.8s, total 191s) | Loss 7.9350 (rank=0.6554, pen=7.2795, g=0.11) | Val NDCG@10 0.017465 | NDCG@20 0.019881 | Recall@20 0.038502 [BEST]
+[2026-12-14 04:48:24]   [LightCCF seed43] Ep 049/300 (3.8s, total 195s) | Loss 7.9321 (rank=0.6541, pen=7.2781, g=0.11) | Val NDCG@10 0.017610 | NDCG@20 0.020110 | Recall@20 0.039080 [BEST]
+[2026-12-14 04:48:28]   [LightCCF seed43] Ep 050/300 (3.9s, total 199s) | Loss 7.9292 (rank=0.6527, pen=7.2766, g=0.11) | Val NDCG@10 0.017956 | NDCG@20 0.020492 | Recall@20 0.039780 [BEST]
+[2026-12-14 04:48:32]   [LightCCF seed43] Ep 051/300 (3.8s, total 203s) | Loss 7.9265 (rank=0.6513, pen=7.2752, g=0.11) | Val NDCG@10 0.018252 | NDCG@20 0.020807 | Recall@20 0.040284 [BEST]
+[2026-12-14 04:48:36]   [LightCCF seed43] Ep 052/300 (3.9s, total 207s) | Loss 7.9236 (rank=0.6497, pen=7.2739, g=0.10) | Val NDCG@10 0.018406 | NDCG@20 0.021014 | Recall@20 0.040834 [BEST]
+[2026-12-14 04:48:40]   [LightCCF seed43] Ep 053/300 (3.9s, total 211s) | Loss 7.9208 (rank=0.6482, pen=7.2725, g=0.10) | Val NDCG@10 0.018665 | NDCG@20 0.021283 | Recall@20 0.041254 [BEST]
+[2026-12-14 04:48:44]   [LightCCF seed43] Ep 054/300 (3.9s, total 215s) | Loss 7.9178 (rank=0.6466, pen=7.2712, g=0.10) | Val NDCG@10 0.018953 | NDCG@20 0.021578 | Recall@20 0.041878 [BEST]
+[2026-12-14 04:48:48]   [LightCCF seed43] Ep 055/300 (3.8s, total 219s) | Loss 7.9148 (rank=0.6449, pen=7.2699, g=0.10) | Val NDCG@10 0.019128 | NDCG@20 0.021816 | Recall@20 0.042391 [BEST]
+[2026-12-14 04:48:52]   [LightCCF seed43] Ep 056/300 (3.8s, total 223s) | Loss 7.9119 (rank=0.6432, pen=7.2686, g=0.10) | Val NDCG@10 0.019315 | NDCG@20 0.022088 | Recall@20 0.043138 [BEST]
+[2026-12-14 04:48:56]   [LightCCF seed43] Ep 057/300 (3.8s, total 227s) | Loss 7.9089 (rank=0.6415, pen=7.2674, g=0.10) | Val NDCG@10 0.019648 | NDCG@20 0.022409 | Recall@20 0.043846 [BEST]
+[2026-12-14 04:49:00]   [LightCCF seed43] Ep 058/300 (4.0s, total 231s) | Loss 7.9058 (rank=0.6397, pen=7.2661, g=0.09) | Val NDCG@10 0.019780 | NDCG@20 0.022579 | Recall@20 0.044201 [BEST]
+[2026-12-14 04:49:04]   [LightCCF seed43] Ep 059/300 (3.8s, total 235s) | Loss 7.9027 (rank=0.6378, pen=7.2649, g=0.09) | Val NDCG@10 0.019926 | NDCG@20 0.022843 | Recall@20 0.044714 [BEST]
+[2026-12-14 04:49:08]   [LightCCF seed43] Ep 060/300 (3.8s, total 239s) | Loss 7.8996 (rank=0.6358, pen=7.2637, g=0.09) | Val NDCG@10 0.020204 | NDCG@20 0.022963 | Recall@20 0.045012 [BEST]
+[2026-12-14 04:49:12]   [LightCCF seed43] Ep 061/300 (3.8s, total 243s) | Loss 7.8963 (rank=0.6338, pen=7.2626, g=0.09) | Val NDCG@10 0.020355 | NDCG@20 0.023236 | Recall@20 0.045870 [BEST]
+[2026-12-14 04:49:16]   [LightCCF seed43] Ep 062/300 (3.8s, total 247s) | Loss 7.8931 (rank=0.6317, pen=7.2614, g=0.09) | Val NDCG@10 0.020544 | NDCG@20 0.023464 | Recall@20 0.046244 [BEST]
+[2026-12-14 04:49:20]   [LightCCF seed43] Ep 063/300 (3.8s, total 251s) | Loss 7.8897 (rank=0.6295, pen=7.2603, g=0.09) | Val NDCG@10 0.020721 | NDCG@20 0.023569 | Recall@20 0.046486 [BEST]
+[2026-12-14 04:49:24]   [LightCCF seed43] Ep 064/300 (3.8s, total 255s) | Loss 7.8864 (rank=0.6272, pen=7.2591, g=0.09) | Val NDCG@10 0.020935 | NDCG@20 0.023870 | Recall@20 0.047260 [BEST]
+[2026-12-14 04:49:28]   [LightCCF seed43] Ep 065/300 (3.8s, total 258s) | Loss 7.8830 (rank=0.6249, pen=7.2580, g=0.08) | Val NDCG@10 0.020932 | NDCG@20 0.024005 | Recall@20 0.047745 [BEST]
+[2026-12-14 04:49:32]   [LightCCF seed43] Ep 066/300 (3.8s, total 262s) | Loss 7.8794 (rank=0.6225, pen=7.2570, g=0.08) | Val NDCG@10 0.021164 | NDCG@20 0.024272 | Recall@20 0.048398 [BEST]
+[2026-12-14 04:49:36]   [LightCCF seed43] Ep 067/300 (3.8s, total 266s) | Loss 7.8758 (rank=0.6199, pen=7.2559, g=0.08) | Val NDCG@10 0.021310 | NDCG@20 0.024403 | Recall@20 0.048790 [BEST]
+[2026-12-14 04:49:40]   [LightCCF seed43] Ep 068/300 (3.8s, total 270s) | Loss 7.8722 (rank=0.6173, pen=7.2549, g=0.08) | Val NDCG@10 0.021350 | NDCG@20 0.024632 | Recall@20 0.049592 [BEST]
+[2026-12-14 04:49:44]   [LightCCF seed43] Ep 069/300 (3.8s, total 274s) | Loss 7.8684 (rank=0.6146, pen=7.2538, g=0.08) | Val NDCG@10 0.021520 | NDCG@20 0.024798 | Recall@20 0.049890 [BEST]
+[2026-12-14 04:49:48]   [LightCCF seed43] Ep 070/300 (3.8s, total 278s) | Loss 7.8645 (rank=0.6118, pen=7.2528, g=0.08) | Val NDCG@10 0.021656 | NDCG@20 0.024903 | Recall@20 0.050124 [BEST]
+[2026-12-14 04:49:52]   [LightCCF seed43] Ep 071/300 (3.8s, total 282s) | Loss 7.8607 (rank=0.6088, pen=7.2518, g=0.08) | Val NDCG@10 0.021749 | NDCG@20 0.025088 | Recall@20 0.050646 [BEST]
+[2026-12-14 04:49:56]   [LightCCF seed43] Ep 072/300 (3.8s, total 286s) | Loss 7.8566 (rank=0.6058, pen=7.2508, g=0.08) | Val NDCG@10 0.021805 | NDCG@20 0.025214 | Recall@20 0.051131 [BEST]
+[2026-12-14 04:50:00]   [LightCCF seed43] Ep 073/300 (3.8s, total 290s) | Loss 7.8524 (rank=0.6027, pen=7.2498, g=0.07) | Val NDCG@10 0.021967 | NDCG@20 0.025340 | Recall@20 0.051476 [BEST]
+[2026-12-14 04:50:04]   [LightCCF seed43] Ep 074/300 (3.8s, total 294s) | Loss 7.8482 (rank=0.5994, pen=7.2488, g=0.07) | Val NDCG@10 0.022000 | NDCG@20 0.025435 | Recall@20 0.051793 [BEST]
+[2026-12-14 04:50:07]   [LightCCF seed43] Ep 075/300 (3.8s, total 298s) | Loss 7.8439 (rank=0.5960, pen=7.2479, g=0.07) | Val NDCG@10 0.022062 | NDCG@20 0.025491 | Recall@20 0.051998 [BEST]
+[2026-12-14 04:50:12]   [LightCCF seed43] Ep 076/300 (4.0s, total 302s) | Loss 7.8395 (rank=0.5925, pen=7.2469, g=0.07) | Val NDCG@10 0.022110 | NDCG@20 0.025604 | Recall@20 0.052390 [BEST]
+[2026-12-14 04:50:16]   [LightCCF seed43] Ep 077/300 (3.8s, total 306s) | Loss 7.8349 (rank=0.5889, pen=7.2460, g=0.07) | Val NDCG@10 0.022191 | NDCG@20 0.025709 | Recall@20 0.052772 [BEST]
+[2026-12-14 04:50:19]   [LightCCF seed43] Ep 078/300 (3.8s, total 310s) | Loss 7.8302 (rank=0.5851, pen=7.2450, g=0.07) | Val NDCG@10 0.022224 | NDCG@20 0.025777 | Recall@20 0.052978 [BEST]
+[2026-12-14 04:50:23]   [LightCCF seed43] Ep 079/300 (3.8s, total 314s) | Loss 7.8254 (rank=0.5812, pen=7.2441, g=0.07) | Val NDCG@10 0.022277 | NDCG@20 0.025884 | Recall@20 0.053397 [BEST]
+[2026-12-14 04:50:27]   [LightCCF seed43] Ep 080/300 (3.8s, total 318s) | Loss 7.8204 (rank=0.5772, pen=7.2432, g=0.07) | Val NDCG@10 0.022248 | NDCG@20 0.025912 | Recall@20 0.053603 [BEST]
+[2026-12-14 04:50:31]   [LightCCF seed43] Ep 081/300 (3.8s, total 322s) | Loss 7.8154 (rank=0.5730, pen=7.2424, g=0.07) | Val NDCG@10 0.022296 | NDCG@20 0.025991 | Recall@20 0.053901 [BEST]
+[2026-12-14 04:50:35]   [LightCCF seed43] Ep 082/300 (3.8s, total 326s) | Loss 7.8102 (rank=0.5687, pen=7.2415, g=0.06) | Val NDCG@10 0.022309 | NDCG@20 0.026029 | Recall@20 0.054060 [BEST]
+[2026-12-14 04:50:39]   [LightCCF seed43] Ep 083/300 (3.8s, total 330s) | Loss 7.8049 (rank=0.5642, pen=7.2406, g=0.06) | Val NDCG@10 0.022327 | NDCG@20 0.026033 | Recall@20 0.054106 [BEST]
+[2026-12-14 04:50:43]   [LightCCF seed43] Ep 084/300 (3.8s, total 334s) | Loss 7.7994 (rank=0.5596, pen=7.2398, g=0.06) | Val NDCG@10 0.022348 | NDCG@20 0.026099 | Recall@20 0.054395 [BEST]
+[2026-12-14 04:50:47]   [LightCCF seed43] Ep 085/300 (3.8s, total 338s) | Loss 7.7937 (rank=0.5547, pen=7.2389, g=0.06) | Val NDCG@10 0.022379 | NDCG@20 0.026109 | Recall@20 0.054498 [BEST]
+[2026-12-14 04:50:51]   [LightCCF seed43] Ep 086/300 (3.8s, total 342s) | Loss 7.7880 (rank=0.5498, pen=7.2381, g=0.06) | Val NDCG@10 0.022354 | NDCG@20 0.026193 | Recall@20 0.054712 [BEST]
+[2026-12-14 04:50:55]   [LightCCF seed43] Ep 087/300 (3.8s, total 346s) | Loss 7.7821 (rank=0.5448, pen=7.2373, g=0.06) | Val NDCG@10 0.022374 | NDCG@20 0.026246 | Recall@20 0.055020 [BEST]
+[2026-12-14 04:50:59]   [LightCCF seed43] Ep 088/300 (3.8s, total 349s) | Loss 7.7760 (rank=0.5395, pen=7.2366, g=0.06) | Val NDCG@10 0.022287 | NDCG@20 0.026242 | Recall@20 0.055179 
+[2026-12-14 04:51:03]   [LightCCF seed43] Ep 089/300 (3.8s, total 353s) | Loss 7.7699 (rank=0.5341, pen=7.2357, g=0.06) | Val NDCG@10 0.022450 | NDCG@20 0.026339 | Recall@20 0.055151 [BEST]
+[2026-12-14 04:51:07]   [LightCCF seed43] Ep 090/300 (3.8s, total 357s) | Loss 7.7635 (rank=0.5285, pen=7.2350, g=0.06) | Val NDCG@10 0.022386 | NDCG@20 0.026310 | Recall@20 0.055319 
+[2026-12-14 04:51:11]   [LightCCF seed43] Ep 091/300 (3.8s, total 361s) | Loss 7.7569 (rank=0.5228, pen=7.2342, g=0.06) | Val NDCG@10 0.022345 | NDCG@20 0.026265 | Recall@20 0.055197 
+[2026-12-14 04:51:15]   [LightCCF seed43] Ep 092/300 (3.8s, total 365s) | Loss 7.7503 (rank=0.5169, pen=7.2334, g=0.06) | Val NDCG@10 0.022397 | NDCG@20 0.026320 | Recall@20 0.055337 
+[2026-12-14 04:51:19]   [LightCCF seed43] Ep 093/300 (3.8s, total 369s) | Loss 7.7436 (rank=0.5109, pen=7.2327, g=0.05) | Val NDCG@10 0.022420 | NDCG@20 0.026353 | Recall@20 0.055449 [BEST]
+[2026-12-14 04:51:23]   [LightCCF seed43] Ep 094/300 (4.0s, total 373s) | Loss 7.7366 (rank=0.5046, pen=7.2320, g=0.05) | Val NDCG@10 0.022318 | NDCG@20 0.026375 | Recall@20 0.055701 [BEST]
+[2026-12-14 04:51:27]   [LightCCF seed43] Ep 095/300 (3.8s, total 377s) | Loss 7.7296 (rank=0.4983, pen=7.2313, g=0.05) | Val NDCG@10 0.022290 | NDCG@20 0.026343 | Recall@20 0.055664 
+[2026-12-14 04:51:30]   [LightCCF seed43] Ep 096/300 (3.8s, total 381s) | Loss 7.7223 (rank=0.4918, pen=7.2306, g=0.05) | Val NDCG@10 0.022320 | NDCG@20 0.026351 | Recall@20 0.055720 
+[2026-12-14 04:51:34]   [LightCCF seed43] Ep 097/300 (3.8s, total 385s) | Loss 7.7150 (rank=0.4851, pen=7.2299, g=0.05) | Val NDCG@10 0.022308 | NDCG@20 0.026363 | Recall@20 0.055766 
+[2026-12-14 04:51:38]   [LightCCF seed43] Ep 098/300 (3.8s, total 389s) | Loss 7.7076 (rank=0.4783, pen=7.2292, g=0.05) | Val NDCG@10 0.022268 | NDCG@20 0.026327 | Recall@20 0.055710 
+[2026-12-14 04:51:42]   [LightCCF seed43] Ep 099/300 (3.8s, total 393s) | Loss 7.6999 (rank=0.4713, pen=7.2286, g=0.05) | Val NDCG@10 0.022224 | NDCG@20 0.026309 | Recall@20 0.055794 
+[2026-12-14 04:51:46]   [LightCCF seed43] Ep 100/300 (3.8s, total 397s) | Loss 7.6921 (rank=0.4642, pen=7.2279, g=0.05) | Val NDCG@10 0.022312 | NDCG@20 0.026367 | Recall@20 0.055897 
+[2026-12-14 04:51:50]   [LightCCF seed43] Ep 101/300 (3.9s, total 401s) | Loss 7.6844 (rank=0.4571, pen=7.2273, g=0.05) | Val NDCG@10 0.022216 | NDCG@20 0.026328 | Recall@20 0.055804 
+[2026-12-14 04:51:54]   [LightCCF seed43] Ep 102/300 (3.8s, total 405s) | Loss 7.6764 (rank=0.4497, pen=7.2267, g=0.05) | Val NDCG@10 0.022155 | NDCG@20 0.026304 | Recall@20 0.055869 
+[2026-12-14 04:51:58]   [LightCCF seed43] Ep 103/300 (3.8s, total 408s) | Loss 7.6683 (rank=0.4422, pen=7.2261, g=0.05) | Val NDCG@10 0.022184 | NDCG@20 0.026305 | Recall@20 0.055878 
+[2026-12-14 04:52:02]   [LightCCF seed43] Ep 104/300 (3.8s, total 412s) | Loss 7.6601 (rank=0.4346, pen=7.2255, g=0.05) | Val NDCG@10 0.022131 | NDCG@20 0.026282 | Recall@20 0.055869 
+[2026-12-14 04:52:06]   [LightCCF seed43] Ep 105/300 (3.8s, total 416s) | Loss 7.6520 (rank=0.4271, pen=7.2249, g=0.05) | Val NDCG@10 0.022179 | NDCG@20 0.026313 | Recall@20 0.055804 
+[2026-12-14 04:52:10]   [LightCCF seed43] Ep 106/300 (3.8s, total 420s) | Loss 7.6437 (rank=0.4193, pen=7.2244, g=0.05) | Val NDCG@10 0.022111 | NDCG@20 0.026306 | Recall@20 0.056000 
+[2026-12-14 04:52:13]   [LightCCF seed43] Ep 107/300 (3.8s, total 424s) | Loss 7.6353 (rank=0.4115, pen=7.2238, g=0.04) | Val NDCG@10 0.022054 | NDCG@20 0.026233 | Recall@20 0.055916 
+[2026-12-14 04:52:17]   [LightCCF seed43] Ep 108/300 (3.8s, total 428s) | Loss 7.6268 (rank=0.4035, pen=7.2233, g=0.04) | Val NDCG@10 0.022059 | NDCG@20 0.026194 | Recall@20 0.055664 
+[2026-12-14 04:52:21]   [LightCCF seed43] Ep 109/300 (3.8s, total 432s) | Loss 7.6184 (rank=0.3956, pen=7.2228, g=0.04) | Val NDCG@10 0.021989 | NDCG@20 0.026210 | Recall@20 0.055813 
+[2026-12-14 04:52:25]   [LightCCF seed43] Ep 110/300 (3.8s, total 436s) | Loss 7.6098 (rank=0.3876, pen=7.2222, g=0.04) | Val NDCG@10 0.022023 | NDCG@20 0.026194 | Recall@20 0.055729 
+[2026-12-14 04:52:29]   [LightCCF seed43] Ep 111/300 (3.8s, total 440s) | Loss 7.6013 (rank=0.3796, pen=7.2217, g=0.04) | Val NDCG@10 0.021983 | NDCG@20 0.026205 | Recall@20 0.055748 
+[2026-12-14 04:52:33]   [LightCCF seed43] Ep 112/300 (3.8s, total 444s) | Loss 7.5927 (rank=0.3715, pen=7.2212, g=0.04) | Val NDCG@10 0.021965 | NDCG@20 0.026169 | Recall@20 0.055580 
+[2026-12-14 04:52:37]   [LightCCF seed43] Ep 113/300 (4.0s, total 448s) | Loss 7.5840 (rank=0.3633, pen=7.2207, g=0.04) | Val NDCG@10 0.021993 | NDCG@20 0.026133 | Recall@20 0.055524 
+[2026-12-14 04:52:41]   [LightCCF seed43] Ep 114/300 (3.8s, total 452s) | Loss 7.5754 (rank=0.3552, pen=7.2202, g=0.04) | Val NDCG@10 0.021936 | NDCG@20 0.026117 | Recall@20 0.055561 
+[2026-12-14 04:52:45]   [LightCCF seed43] Ep 115/300 (3.8s, total 455s) | Loss 7.5668 (rank=0.3471, pen=7.2198, g=0.04) | Val NDCG@10 0.021980 | NDCG@20 0.026136 | Recall@20 0.055468 
+[2026-12-14 04:52:49]   [LightCCF seed43] Ep 116/300 (3.8s, total 459s) | Loss 7.5585 (rank=0.3391, pen=7.2194, g=0.04) | Val NDCG@10 0.021970 | NDCG@20 0.026053 | Recall@20 0.055225 
+[2026-12-14 04:52:53]   [LightCCF seed43] Ep 117/300 (3.8s, total 463s) | Loss 7.5497 (rank=0.3308, pen=7.2189, g=0.04) | Val NDCG@10 0.021903 | NDCG@20 0.026015 | Recall@20 0.055095 
+[2026-12-14 04:52:57]   [LightCCF seed43] Ep 118/300 (3.8s, total 467s) | Loss 7.5414 (rank=0.3229, pen=7.2185, g=0.04) | Val NDCG@10 0.021917 | NDCG@20 0.026039 | Recall@20 0.055095 
+[2026-12-14 04:53:01]   [LightCCF seed43] Ep 119/300 (3.8s, total 471s) | Loss 7.5329 (rank=0.3149, pen=7.2181, g=0.04) | Val NDCG@10 0.021884 | NDCG@20 0.025974 | Recall@20 0.054946 
+[2026-12-14 04:53:04]   [LightCCF seed43] Ep 120/300 (3.8s, total 475s) | Loss 7.5245 (rank=0.3069, pen=7.2177, g=0.04) | Val NDCG@10 0.021850 | NDCG@20 0.025933 | Recall@20 0.055002 
+[2026-12-14 04:53:08]   [LightCCF seed43] Ep 121/300 (3.8s, total 479s) | Loss 7.5162 (rank=0.2990, pen=7.2173, g=0.04) | Val NDCG@10 0.021801 | NDCG@20 0.025847 | Recall@20 0.054778 
+[2026-12-14 04:53:12]   [LightCCF seed43] Ep 122/300 (3.8s, total 483s) | Loss 7.5080 (rank=0.2911, pen=7.2169, g=0.04) | Val NDCG@10 0.021736 | NDCG@20 0.025869 | Recall@20 0.055011 
+[2026-12-14 04:53:16]   [LightCCF seed43] Ep 123/300 (3.8s, total 487s) | Loss 7.4999 (rank=0.2834, pen=7.2165, g=0.04) | Val NDCG@10 0.021726 | NDCG@20 0.025817 | Recall@20 0.054768 
+[2026-12-14 04:53:20]   [LightCCF seed43] Ep 124/300 (3.8s, total 491s) | Loss 7.4918 (rank=0.2757, pen=7.2162, g=0.03) | Val NDCG@10 0.021630 | NDCG@20 0.025737 | Recall@20 0.054619 
+[2026-12-14 04:53:24]   [LightCCF seed43] Ep 125/300 (3.8s, total 495s) | Loss 7.4839 (rank=0.2681, pen=7.2158, g=0.03) | Val NDCG@10 0.021616 | NDCG@20 0.025763 | Recall@20 0.054778 
+[2026-12-14 04:53:28]   [LightCCF seed43] Ep 126/300 (3.8s, total 498s) | Loss 7.4760 (rank=0.2606, pen=7.2154, g=0.03) | Val NDCG@10 0.021613 | NDCG@20 0.025706 | Recall@20 0.054535 
+[2026-12-14 04:53:32]   [LightCCF seed43] Ep 127/300 (3.8s, total 502s) | Loss 7.4685 (rank=0.2534, pen=7.2151, g=0.03) | Val NDCG@10 0.021594 | NDCG@20 0.025663 | Recall@20 0.054414 
+[2026-12-14 04:53:36]   [LightCCF seed43] Ep 128/300 (3.8s, total 506s) | Loss 7.4611 (rank=0.2463, pen=7.2148, g=0.03) | Val NDCG@10 0.021566 | NDCG@20 0.025645 | Recall@20 0.054367 
+[2026-12-14 04:53:40]   [LightCCF seed43] Ep 129/300 (3.8s, total 510s) | Loss 7.4535 (rank=0.2390, pen=7.2144, g=0.03) | Val NDCG@10 0.021564 | NDCG@20 0.025644 | Recall@20 0.054358 
+[2026-12-14 04:53:44]   [LightCCF seed43] Ep 130/300 (3.8s, total 514s) | Loss 7.4462 (rank=0.2321, pen=7.2141, g=0.03) | Val NDCG@10 0.021607 | NDCG@20 0.025615 | Recall@20 0.054237 
+[2026-12-14 04:53:48]   [LightCCF seed43] Ep 131/300 (4.0s, total 518s) | Loss 7.4390 (rank=0.2252, pen=7.2138, g=0.03) | Val NDCG@10 0.021567 | NDCG@20 0.025594 | Recall@20 0.054190 
+[2026-12-14 04:53:52]   [LightCCF seed43] Ep 132/300 (3.8s, total 522s) | Loss 7.4322 (rank=0.2187, pen=7.2135, g=0.03) | Val NDCG@10 0.021497 | NDCG@20 0.025518 | Recall@20 0.053985 
+[2026-12-14 04:53:55]   [LightCCF seed43] Ep 133/300 (3.8s, total 526s) | Loss 7.4253 (rank=0.2120, pen=7.2133, g=0.03) | Val NDCG@10 0.021543 | NDCG@20 0.025533 | Recall@20 0.053901 
+[2026-12-14 04:53:59]   [LightCCF seed43] Ep 134/300 (3.8s, total 530s) | Loss 7.4186 (rank=0.2057, pen=7.2129, g=0.03) | Val NDCG@10 0.021534 | NDCG@20 0.025517 | Recall@20 0.053929 
+[2026-12-14 04:54:03]   [LightCCF seed43] Ep 135/300 (3.8s, total 534s) | Loss 7.4121 (rank=0.1994, pen=7.2127, g=0.03) | Val NDCG@10 0.021481 | NDCG@20 0.025492 | Recall@20 0.053882 
+[2026-12-14 04:54:07]   [LightCCF seed43] Ep 136/300 (3.8s, total 538s) | Loss 7.4058 (rank=0.1934, pen=7.2124, g=0.03) | Val NDCG@10 0.021487 | NDCG@20 0.025457 | Recall@20 0.053742 
+[2026-12-14 04:54:11]   [LightCCF seed43] Ep 137/300 (3.8s, total 542s) | Loss 7.3996 (rank=0.1875, pen=7.2121, g=0.03) | Val NDCG@10 0.021440 | NDCG@20 0.025400 | Recall@20 0.053593 
+[2026-12-14 04:54:15]   [LightCCF seed43] Ep 138/300 (3.8s, total 546s) | Loss 7.3935 (rank=0.1816, pen=7.2119, g=0.03) | Val NDCG@10 0.021431 | NDCG@20 0.025342 | Recall@20 0.053463 
+[2026-12-14 04:54:19]   [LightCCF seed43] Ep 139/300 (3.8s, total 549s) | Loss 7.3876 (rank=0.1760, pen=7.2116, g=0.03) | Val NDCG@10 0.021369 | NDCG@20 0.025317 | Recall@20 0.053379 
+[2026-12-14 04:54:23]   [LightCCF seed43] Ep 140/300 (3.8s, total 553s) | Loss 7.3819 (rank=0.1705, pen=7.2114, g=0.03) | Val NDCG@10 0.021410 | NDCG@20 0.025289 | Recall@20 0.053267 
+[2026-12-14 04:54:27]   [LightCCF seed43] Ep 141/300 (3.8s, total 557s) | Loss 7.3763 (rank=0.1651, pen=7.2112, g=0.03) | Val NDCG@10 0.021382 | NDCG@20 0.025260 | Recall@20 0.053257 
+[2026-12-14 04:54:31]   [LightCCF seed43] Ep 142/300 (3.8s, total 561s) | Loss 7.3710 (rank=0.1600, pen=7.2110, g=0.03) | Val NDCG@10 0.021330 | NDCG@20 0.025251 | Recall@20 0.053295 
+[2026-12-14 04:54:35]   [LightCCF seed43] Ep 143/300 (3.8s, total 565s) | Loss 7.3657 (rank=0.1549, pen=7.2108, g=0.03) | Val NDCG@10 0.021248 | NDCG@20 0.025229 | Recall@20 0.053267 
+[2026-12-14 04:54:38]   [LightCCF seed43] Ep 144/300 (3.8s, total 569s) | Loss 7.3605 (rank=0.1500, pen=7.2105, g=0.03) | Val NDCG@10 0.021262 | NDCG@20 0.025189 | Recall@20 0.053183 
+[2026-12-14 04:54:42]   [LightCCF seed43] Ep 145/300 (3.8s, total 573s) | Loss 7.3556 (rank=0.1453, pen=7.2103, g=0.03) | Val NDCG@10 0.021231 | NDCG@20 0.025152 | Recall@20 0.053146 
+[2026-12-14 04:54:46]   [LightCCF seed43] Ep 146/300 (3.8s, total 577s) | Loss 7.3508 (rank=0.1407, pen=7.2101, g=0.03) | Val NDCG@10 0.021169 | NDCG@20 0.025103 | Recall@20 0.053043 
+[2026-12-14 04:54:50]   [LightCCF seed43] Ep 147/300 (3.8s, total 581s) | Loss 7.3464 (rank=0.1364, pen=7.2099, g=0.03) | Val NDCG@10 0.021209 | NDCG@20 0.025116 | Recall@20 0.053118 
+[2026-12-14 04:54:54]   [LightCCF seed43] Ep 148/300 (3.8s, total 585s) | Loss 7.3419 (rank=0.1321, pen=7.2097, g=0.03) | Val NDCG@10 0.021189 | NDCG@20 0.025081 | Recall@20 0.052931 
+[2026-12-14 04:54:58]   [LightCCF seed43] Ep 149/300 (4.0s, total 589s) | Loss 7.3375 (rank=0.1280, pen=7.2096, g=0.03) | Val NDCG@10 0.021124 | NDCG@20 0.025006 | Recall@20 0.052791 
+[2026-12-14 04:55:02]   [LightCCF seed43] Ep 150/300 (3.8s, total 593s) | Loss 7.3331 (rank=0.1238, pen=7.2094, g=0.02) | Val NDCG@10 0.021144 | NDCG@20 0.025056 | Recall@20 0.052838 
+[2026-12-14 04:55:06]   [LightCCF seed43] Ep 151/300 (3.8s, total 597s) | Loss 7.3293 (rank=0.1201, pen=7.2092, g=0.02) | Val NDCG@10 0.021100 | NDCG@20 0.024990 | Recall@20 0.052763 
+[2026-12-14 04:55:10]   [LightCCF seed43] Ep 152/300 (3.8s, total 600s) | Loss 7.3253 (rank=0.1163, pen=7.2090, g=0.02) | Val NDCG@10 0.021080 | NDCG@20 0.024959 | Recall@20 0.052651 
+[2026-12-14 04:55:14]   [LightCCF seed43] Ep 153/300 (3.8s, total 604s) | Loss 7.3215 (rank=0.1126, pen=7.2089, g=0.02) | Val NDCG@10 0.021025 | NDCG@20 0.024890 | Recall@20 0.052511 
+[2026-12-14 04:55:18]   [LightCCF seed43] Ep 154/300 (3.8s, total 608s) | Loss 7.3179 (rank=0.1092, pen=7.2087, g=0.02) | Val NDCG@10 0.020983 | NDCG@20 0.024857 | Recall@20 0.052437 
+[2026-12-14 04:55:22]   [LightCCF seed43] Ep 155/300 (3.8s, total 612s) | Loss 7.3142 (rank=0.1056, pen=7.2086, g=0.02) | Val NDCG@10 0.020978 | NDCG@20 0.024852 | Recall@20 0.052381 
+[2026-12-14 04:55:26]   [LightCCF seed43] Ep 156/300 (3.8s, total 616s) | Loss 7.3108 (rank=0.1024, pen=7.2084, g=0.02) | Val NDCG@10 0.021006 | NDCG@20 0.024856 | Recall@20 0.052353 
+[2026-12-14 04:55:29]   [LightCCF seed43] Ep 157/300 (3.8s, total 620s) | Loss 7.3076 (rank=0.0993, pen=7.2083, g=0.02) | Val NDCG@10 0.020935 | NDCG@20 0.024801 | Recall@20 0.052297 
+[2026-12-14 04:55:33]   [LightCCF seed43] Ep 158/300 (3.8s, total 624s) | Loss 7.3045 (rank=0.0964, pen=7.2081, g=0.02) | Val NDCG@10 0.020950 | NDCG@20 0.024769 | Recall@20 0.052138 
+[2026-12-14 04:55:37]   [LightCCF seed43] Ep 159/300 (3.8s, total 628s) | Loss 7.3013 (rank=0.0933, pen=7.2080, g=0.02) | Val NDCG@10 0.020936 | NDCG@20 0.024757 | Recall@20 0.052250 
+[2026-12-14 04:55:41]   [LightCCF seed43] Ep 160/300 (3.8s, total 632s) | Loss 7.2986 (rank=0.0907, pen=7.2079, g=0.02) | Val NDCG@10 0.020890 | NDCG@20 0.024725 | Recall@20 0.052120 
+[2026-12-14 04:55:45]   [LightCCF seed43] Ep 161/300 (3.8s, total 636s) | Loss 7.2956 (rank=0.0879, pen=7.2077, g=0.02) | Val NDCG@10 0.020877 | NDCG@20 0.024665 | Recall@20 0.051952 
+[2026-12-14 04:55:49]   [LightCCF seed43] Ep 162/300 (3.8s, total 640s) | Loss 7.2928 (rank=0.0852, pen=7.2076, g=0.02) | Val NDCG@10 0.020826 | NDCG@20 0.024654 | Recall@20 0.051914 
+[2026-12-14 04:55:53]   [LightCCF seed43] Ep 163/300 (3.8s, total 644s) | Loss 7.2902 (rank=0.0827, pen=7.2074, g=0.02) | Val NDCG@10 0.020846 | NDCG@20 0.024650 | Recall@20 0.051886 
+[2026-12-14 04:55:57]   [LightCCF seed43] Ep 164/300 (3.8s, total 647s) | Loss 7.2877 (rank=0.0803, pen=7.2073, g=0.02) | Val NDCG@10 0.020824 | NDCG@20 0.024661 | Recall@20 0.051942 
+[2026-12-14 04:56:01]   [LightCCF seed43] Ep 165/300 (3.8s, total 651s) | Loss 7.2851 (rank=0.0778, pen=7.2072, g=0.02) | Val NDCG@10 0.020758 | NDCG@20 0.024562 | Recall@20 0.051802 
+[2026-12-14 04:56:05]   [LightCCF seed43] Ep 166/300 (3.8s, total 655s) | Loss 7.2827 (rank=0.0756, pen=7.2071, g=0.02) | Val NDCG@10 0.020783 | NDCG@20 0.024557 | Recall@20 0.051644 
+[2026-12-14 04:56:09]   [LightCCF seed43] Ep 167/300 (4.0s, total 659s) | Loss 7.2804 (rank=0.0734, pen=7.2070, g=0.02) | Val NDCG@10 0.020769 | NDCG@20 0.024535 | Recall@20 0.051607 
+[2026-12-14 04:56:13]   [LightCCF seed43] Ep 168/300 (3.8s, total 663s) | Loss 7.2782 (rank=0.0713, pen=7.2069, g=0.02) | Val NDCG@10 0.020756 | NDCG@20 0.024502 | Recall@20 0.051532 
+[2026-12-14 04:56:17]   [LightCCF seed43] Ep 169/300 (3.8s, total 667s) | Loss 7.2761 (rank=0.0694, pen=7.2068, g=0.02) | Val NDCG@10 0.020726 | NDCG@20 0.024489 | Recall@20 0.051476 
+[2026-12-14 04:56:21]   [LightCCF seed43] Ep 170/300 (3.8s, total 671s) | Loss 7.2740 (rank=0.0673, pen=7.2067, g=0.02) | Val NDCG@10 0.020703 | NDCG@20 0.024415 | Recall@20 0.051261 
+[2026-12-14 04:56:24]   [LightCCF seed43] Ep 171/300 (3.8s, total 675s) | Loss 7.2720 (rank=0.0654, pen=7.2066, g=0.02) | Val NDCG@10 0.020649 | NDCG@20 0.024411 | Recall@20 0.051392 
+[2026-12-14 04:56:28]   [LightCCF seed43] Ep 172/300 (3.8s, total 679s) | Loss 7.2701 (rank=0.0636, pen=7.2065, g=0.02) | Val NDCG@10 0.020672 | NDCG@20 0.024388 | Recall@20 0.051261 
+[2026-12-14 04:56:32]   [LightCCF seed43] Ep 173/300 (3.8s, total 683s) | Loss 7.2682 (rank=0.0618, pen=7.2064, g=0.02) | Val NDCG@10 0.020709 | NDCG@20 0.024375 | Recall@20 0.051187 
+[2026-12-14 04:56:36]   [LightCCF seed43] Ep 174/300 (3.8s, total 687s) | Loss 7.2664 (rank=0.0601, pen=7.2062, g=0.02) | Val NDCG@10 0.020623 | NDCG@20 0.024341 | Recall@20 0.051224 
+[2026-12-14 04:56:40]   [LightCCF seed43] Ep 175/300 (3.8s, total 691s) | Loss 7.2646 (rank=0.0585, pen=7.2062, g=0.02) | Val NDCG@10 0.020628 | NDCG@20 0.024338 | Recall@20 0.051168 
+[2026-12-14 04:56:44]   [LightCCF seed43] Ep 176/300 (3.8s, total 695s) | Loss 7.2630 (rank=0.0570, pen=7.2060, g=0.02) | Val NDCG@10 0.020614 | NDCG@20 0.024322 | Recall@20 0.051122 
+[2026-12-14 04:56:48]   [LightCCF seed43] Ep 177/300 (3.8s, total 698s) | Loss 7.2614 (rank=0.0553, pen=7.2060, g=0.02) | Val NDCG@10 0.020573 | NDCG@20 0.024282 | Recall@20 0.051019 
+[2026-12-14 04:56:52]   [LightCCF seed43] Ep 178/300 (3.8s, total 702s) | Loss 7.2598 (rank=0.0539, pen=7.2059, g=0.02) | Val NDCG@10 0.020564 | NDCG@20 0.024285 | Recall@20 0.051047 
+[2026-12-14 04:56:56]   [LightCCF seed43] Ep 179/300 (3.8s, total 706s) | Loss 7.2582 (rank=0.0524, pen=7.2058, g=0.02) | Val NDCG@10 0.020547 | NDCG@20 0.024251 | Recall@20 0.050991 
+[2026-12-14 04:57:00]   [LightCCF seed43] Ep 180/300 (3.8s, total 710s) | Loss 7.2568 (rank=0.0510, pen=7.2057, g=0.02) | Val NDCG@10 0.020549 | NDCG@20 0.024259 | Recall@20 0.050982 
+[2026-12-14 04:57:04]   [LightCCF seed43] Ep 181/300 (3.8s, total 714s) | Loss 7.2554 (rank=0.0498, pen=7.2056, g=0.02) | Val NDCG@10 0.020552 | NDCG@20 0.024236 | Recall@20 0.050944 
+[2026-12-14 04:57:07]   [LightCCF seed43] Ep 182/300 (3.8s, total 718s) | Loss 7.2540 (rank=0.0485, pen=7.2056, g=0.02) | Val NDCG@10 0.020549 | NDCG@20 0.024195 | Recall@20 0.050804 
+[2026-12-14 04:57:11]   [LightCCF seed43] Ep 183/300 (3.8s, total 722s) | Loss 7.2528 (rank=0.0473, pen=7.2055, g=0.02) | Val NDCG@10 0.020557 | NDCG@20 0.024169 | Recall@20 0.050665 
+[2026-12-14 04:57:15]   [LightCCF seed43] Ep 184/300 (3.8s, total 726s) | Loss 7.2516 (rank=0.0462, pen=7.2054, g=0.02) | Val NDCG@10 0.020495 | NDCG@20 0.024141 | Recall@20 0.050655 
+[2026-12-14 04:57:19]   [LightCCF seed43] Ep 185/300 (3.8s, total 730s) | Loss 7.2504 (rank=0.0451, pen=7.2053, g=0.02) | Val NDCG@10 0.020533 | NDCG@20 0.024177 | Recall@20 0.050730 
+[2026-12-14 04:57:23]   [LightCCF seed43] Ep 186/300 (4.0s, total 734s) | Loss 7.2492 (rank=0.0439, pen=7.2052, g=0.02) | Val NDCG@10 0.020493 | NDCG@20 0.024167 | Recall@20 0.050702 
+[2026-12-14 04:57:27]   [LightCCF seed43] Ep 187/300 (3.8s, total 738s) | Loss 7.2480 (rank=0.0429, pen=7.2051, g=0.02) | Val NDCG@10 0.020473 | NDCG@20 0.024155 | Recall@20 0.050693 
+[2026-12-14 04:57:31]   [LightCCF seed43] Ep 188/300 (3.8s, total 742s) | Loss 7.2468 (rank=0.0417, pen=7.2051, g=0.02) | Val NDCG@10 0.020473 | NDCG@20 0.024104 | Recall@20 0.050534 
+[2026-12-14 04:57:35]   [LightCCF seed43] Ep 189/300 (3.8s, total 746s) | Loss 7.2458 (rank=0.0408, pen=7.2050, g=0.02) | Val NDCG@10 0.020433 | NDCG@20 0.024060 | Recall@20 0.050413 
+[2026-12-14 04:57:39]   [LightCCF seed43] Ep 190/300 (3.8s, total 750s) | Loss 7.2447 (rank=0.0398, pen=7.2049, g=0.02) | Val NDCG@10 0.020436 | NDCG@20 0.024089 | Recall@20 0.050534 
+[2026-12-14 04:57:43]   [LightCCF seed43] Ep 191/300 (3.8s, total 754s) | Loss 7.2437 (rank=0.0389, pen=7.2048, g=0.02) | Val NDCG@10 0.020407 | NDCG@20 0.024045 | Recall@20 0.050469 
+[2026-12-14 04:57:47]   [LightCCF seed43] Ep 192/300 (3.8s, total 757s) | Loss 7.2428 (rank=0.0380, pen=7.2048, g=0.02) | Val NDCG@10 0.020372 | NDCG@20 0.023995 | Recall@20 0.050385 
+[2026-12-14 04:57:51]   [LightCCF seed43] Ep 193/300 (3.8s, total 761s) | Loss 7.2418 (rank=0.0371, pen=7.2047, g=0.02) | Val NDCG@10 0.020345 | NDCG@20 0.023959 | Recall@20 0.050254 
+[2026-12-14 04:57:55]   [LightCCF seed43] Ep 194/300 (3.8s, total 765s) | Loss 7.2409 (rank=0.0363, pen=7.2046, g=0.02) | Val NDCG@10 0.020371 | NDCG@20 0.023982 | Recall@20 0.050254 
+[2026-12-14 04:57:59]   [LightCCF seed43] Ep 195/300 (3.8s, total 769s) | Loss 7.2400 (rank=0.0355, pen=7.2045, g=0.02) | Val NDCG@10 0.020383 | NDCG@20 0.023990 | Recall@20 0.050263 
+[2026-12-14 04:58:03]   [LightCCF seed43] Ep 196/300 (3.8s, total 773s) | Loss 7.2391 (rank=0.0347, pen=7.2044, g=0.02) | Val NDCG@10 0.020337 | NDCG@20 0.023934 | Recall@20 0.050124 
+[2026-12-14 04:58:06]   [LightCCF seed43] Ep 197/300 (3.8s, total 777s) | Loss 7.2384 (rank=0.0339, pen=7.2044, g=0.02) | Val NDCG@10 0.020326 | NDCG@20 0.023934 | Recall@20 0.050114 
+[2026-12-14 04:58:10]   [LightCCF seed43] Ep 198/300 (3.8s, total 781s) | Loss 7.2375 (rank=0.0332, pen=7.2043, g=0.02) | Val NDCG@10 0.020363 | NDCG@20 0.023930 | Recall@20 0.050105 
+[2026-12-14 04:58:14]   [LightCCF seed43] Ep 199/300 (3.8s, total 785s) | Loss 7.2367 (rank=0.0324, pen=7.2043, g=0.02) | Val NDCG@10 0.020273 | NDCG@20 0.023893 | Recall@20 0.050068 
+[2026-12-14 04:58:18]   [LightCCF seed43] Ep 200/300 (3.8s, total 789s) | Loss 7.2360 (rank=0.0318, pen=7.2042, g=0.02) | Val NDCG@10 0.020310 | NDCG@20 0.023855 | Recall@20 0.049937 
+[2026-12-14 04:58:22]   [LightCCF seed43] Ep 201/300 (3.8s, total 793s) | Loss 7.2352 (rank=0.0311, pen=7.2041, g=0.02) | Val NDCG@10 0.020267 | NDCG@20 0.023846 | Recall@20 0.049918 
+[2026-12-14 04:58:26]   [LightCCF seed43] Ep 202/300 (3.8s, total 797s) | Loss 7.2346 (rank=0.0305, pen=7.2041, g=0.02) | Val NDCG@10 0.020255 | NDCG@20 0.023827 | Recall@20 0.049900 
+[2026-12-14 04:58:30]   [LightCCF seed43] Ep 203/300 (3.8s, total 800s) | Loss 7.2338 (rank=0.0298, pen=7.2040, g=0.02) | Val NDCG@10 0.020213 | NDCG@20 0.023835 | Recall@20 0.049918 
+[2026-12-14 04:58:34]   [LightCCF seed43] Ep 204/300 (4.0s, total 805s) | Loss 7.2331 (rank=0.0292, pen=7.2039, g=0.02) | Val NDCG@10 0.020238 | NDCG@20 0.023772 | Recall@20 0.049760 
+[2026-12-14 04:58:38]   [LightCCF seed43] Ep 205/300 (3.8s, total 808s) | Loss 7.2326 (rank=0.0287, pen=7.2039, g=0.02) | Val NDCG@10 0.020210 | NDCG@20 0.023757 | Recall@20 0.049732 
+[2026-12-14 04:58:42]   [LightCCF seed43] Ep 206/300 (3.8s, total 812s) | Loss 7.2319 (rank=0.0281, pen=7.2038, g=0.02) | Val NDCG@10 0.020168 | NDCG@20 0.023732 | Recall@20 0.049723 
+[2026-12-14 04:58:46]   [LightCCF seed43] Ep 207/300 (3.8s, total 816s) | Loss 7.2313 (rank=0.0276, pen=7.2037, g=0.02) | Val NDCG@10 0.020156 | NDCG@20 0.023734 | Recall@20 0.049695 
+[2026-12-14 04:58:50]   [LightCCF seed43] Ep 208/300 (3.8s, total 820s) | Loss 7.2307 (rank=0.0271, pen=7.2037, g=0.02) | Val NDCG@10 0.020125 | NDCG@20 0.023698 | Recall@20 0.049676 
+[2026-12-14 04:58:54]   [LightCCF seed43] Ep 209/300 (3.8s, total 824s) | Loss 7.2301 (rank=0.0265, pen=7.2036, g=0.02) | Val NDCG@10 0.020099 | NDCG@20 0.023704 | Recall@20 0.049657 
+[2026-12-14 04:58:57]   [LightCCF seed43] Ep 210/300 (3.8s, total 828s) | Loss 7.2295 (rank=0.0259, pen=7.2036, g=0.02) | Val NDCG@10 0.020070 | NDCG@20 0.023681 | Recall@20 0.049620 
+[2026-12-14 04:59:01]   [LightCCF seed43] Ep 211/300 (3.8s, total 832s) | Loss 7.2289 (rank=0.0254, pen=7.2035, g=0.02) | Val NDCG@10 0.020091 | NDCG@20 0.023685 | Recall@20 0.049620 
+[2026-12-14 04:59:05]   [LightCCF seed43] Ep 212/300 (3.8s, total 836s) | Loss 7.2285 (rank=0.0250, pen=7.2034, g=0.02) | Val NDCG@10 0.020057 | NDCG@20 0.023656 | Recall@20 0.049601 
+[2026-12-14 04:59:09]   [LightCCF seed43] Ep 213/300 (3.8s, total 840s) | Loss 7.2278 (rank=0.0245, pen=7.2034, g=0.02) | Val NDCG@10 0.020086 | NDCG@20 0.023645 | Recall@20 0.049508 
+[2026-12-14 04:59:13]   [LightCCF seed43] Ep 214/300 (3.8s, total 844s) | Loss 7.2274 (rank=0.0241, pen=7.2033, g=0.02) | Val NDCG@10 0.020047 | NDCG@20 0.023635 | Recall@20 0.049536 
+[2026-12-14 04:59:17]   [LightCCF seed43] Ep 215/300 (3.8s, total 848s) | Loss 7.2269 (rank=0.0236, pen=7.2032, g=0.02) | Val NDCG@10 0.020063 | NDCG@20 0.023658 | Recall@20 0.049583 
+[2026-12-14 04:59:21]   [LightCCF seed43] Ep 216/300 (3.8s, total 851s) | Loss 7.2264 (rank=0.0232, pen=7.2032, g=0.02) | Val NDCG@10 0.020066 | NDCG@20 0.023668 | Recall@20 0.049583 
+[2026-12-14 04:59:25]   [LightCCF seed43] Ep 217/300 (3.8s, total 855s) | Loss 7.2260 (rank=0.0228, pen=7.2032, g=0.02) | Val NDCG@10 0.020084 | NDCG@20 0.023655 | Recall@20 0.049583 
+[2026-12-14 04:59:29]   [LightCCF seed43] Ep 218/300 (3.8s, total 859s) | Loss 7.2255 (rank=0.0224, pen=7.2030, g=0.02) | Val NDCG@10 0.020056 | NDCG@20 0.023649 | Recall@20 0.049611 
+[2026-12-14 04:59:33]   [LightCCF seed43] Ep 219/300 (3.8s, total 863s) | Loss 7.2250 (rank=0.0220, pen=7.2030, g=0.02) | Val NDCG@10 0.020013 | NDCG@20 0.023636 | Recall@20 0.049564 
+[2026-12-14 04:59:37]   [LightCCF seed43] Ep 220/300 (3.8s, total 867s) | Loss 7.2246 (rank=0.0216, pen=7.2030, g=0.02) | Val NDCG@10 0.019987 | NDCG@20 0.023575 | Recall@20 0.049359 
+[2026-12-14 04:59:40]   [LightCCF seed43] Ep 221/300 (3.8s, total 871s) | Loss 7.2242 (rank=0.0213, pen=7.2030, g=0.02) | Val NDCG@10 0.020010 | NDCG@20 0.023557 | Recall@20 0.049284 
+[2026-12-14 04:59:45]   [LightCCF seed43] Ep 222/300 (4.0s, total 875s) | Loss 7.2237 (rank=0.0209, pen=7.2029, g=0.02) | Val NDCG@10 0.019991 | NDCG@20 0.023594 | Recall@20 0.049452 
+[2026-12-14 04:59:48]   [LightCCF seed43] Ep 223/300 (3.8s, total 879s) | Loss 7.2234 (rank=0.0205, pen=7.2028, g=0.02) | Val NDCG@10 0.020009 | NDCG@20 0.023575 | Recall@20 0.049387 
+[2026-12-14 04:59:52]   [LightCCF seed43] Ep 224/300 (3.8s, total 883s) | Loss 7.2230 (rank=0.0202, pen=7.2028, g=0.02) | Val NDCG@10 0.019961 | NDCG@20 0.023547 | Recall@20 0.049377 
+[2026-12-14 04:59:56]   [LightCCF seed43] Ep 225/300 (3.8s, total 887s) | Loss 7.2226 (rank=0.0199, pen=7.2027, g=0.02) | Val NDCG@10 0.019987 | NDCG@20 0.023547 | Recall@20 0.049331 
+[2026-12-14 05:00:00]   [LightCCF seed43] Ep 226/300 (3.8s, total 891s) | Loss 7.2222 (rank=0.0195, pen=7.2026, g=0.02) | Val NDCG@10 0.019954 | NDCG@20 0.023532 | Recall@20 0.049321 
+[2026-12-14 05:00:04]   [LightCCF seed43] Ep 227/300 (3.8s, total 895s) | Loss 7.2219 (rank=0.0194, pen=7.2025, g=0.02) | Val NDCG@10 0.019921 | NDCG@20 0.023512 | Recall@20 0.049359 
+[2026-12-14 05:00:08]   [LightCCF seed43] Ep 228/300 (3.8s, total 899s) | Loss 7.2215 (rank=0.0190, pen=7.2026, g=0.02) | Val NDCG@10 0.019864 | NDCG@20 0.023466 | Recall@20 0.049238 
+[2026-12-14 05:00:12]   [LightCCF seed43] Ep 229/300 (3.8s, total 903s) | Loss 7.2211 (rank=0.0186, pen=7.2025, g=0.02) | Val NDCG@10 0.019880 | NDCG@20 0.023465 | Recall@20 0.049265 
+[2026-12-14 05:00:16]   [LightCCF seed43] Ep 230/300 (3.8s, total 906s) | Loss 7.2208 (rank=0.0183, pen=7.2025, g=0.02) | Val NDCG@10 0.019901 | NDCG@20 0.023437 | Recall@20 0.049163 
+[2026-12-14 05:00:20]   [LightCCF seed43] Ep 231/300 (3.8s, total 910s) | Loss 7.2204 (rank=0.0180, pen=7.2024, g=0.02) | Val NDCG@10 0.019926 | NDCG@20 0.023458 | Recall@20 0.049126 
+[2026-12-14 05:00:24]   [LightCCF seed43] Ep 232/300 (3.8s, total 914s) | Loss 7.2201 (rank=0.0177, pen=7.2023, g=0.02) | Val NDCG@10 0.019899 | NDCG@20 0.023400 | Recall@20 0.048911 
+[2026-12-14 05:00:28]   [LightCCF seed43] Ep 233/300 (3.8s, total 918s) | Loss 7.2198 (rank=0.0175, pen=7.2023, g=0.02) | Val NDCG@10 0.019850 | NDCG@20 0.023384 | Recall@20 0.049014 
+[2026-12-14 05:00:32]   [LightCCF seed43] Ep 234/300 (3.8s, total 922s) | Loss 7.2197 (rank=0.0174, pen=7.2023, g=0.02) | Val NDCG@10 0.019884 | NDCG@20 0.023419 | Recall@20 0.049032 
+[2026-12-14 05:00:35]   [LightCCF seed43] Ep 235/300 (3.8s, total 926s) | Loss 7.2192 (rank=0.0170, pen=7.2022, g=0.02) | Val NDCG@10 0.019854 | NDCG@20 0.023373 | Recall@20 0.048920 
+[2026-12-14 05:00:39]   [LightCCF seed43] Ep 236/300 (3.8s, total 930s) | Loss 7.2190 (rank=0.0168, pen=7.2022, g=0.02) | Val NDCG@10 0.019839 | NDCG@20 0.023362 | Recall@20 0.048874 
+[2026-12-14 05:00:43]   [LightCCF seed43] Ep 237/300 (3.8s, total 934s) | Loss 7.2187 (rank=0.0166, pen=7.2021, g=0.02) | Val NDCG@10 0.019825 | NDCG@20 0.023349 | Recall@20 0.048846 
+[2026-12-14 05:00:47]   [LightCCF seed43] Ep 238/300 (3.8s, total 938s) | Loss 7.2184 (rank=0.0163, pen=7.2021, g=0.02) | Val NDCG@10 0.019785 | NDCG@20 0.023329 | Recall@20 0.048846 
+[2026-12-14 05:00:51]   [LightCCF seed43] Ep 239/300 (3.8s, total 942s) | Loss 7.2181 (rank=0.0161, pen=7.2020, g=0.02) | Val NDCG@10 0.019765 | NDCG@20 0.023324 | Recall@20 0.048874 
+[2026-12-14 05:00:55]   [LightCCF seed43] Ep 240/300 (3.8s, total 946s) | Loss 7.2178 (rank=0.0159, pen=7.2019, g=0.02) | Val NDCG@10 0.019806 | NDCG@20 0.023360 | Recall@20 0.048920 
+[2026-12-14 05:00:59]   [LightCCF seed43] Ep 241/300 (4.0s, total 950s) | Loss 7.2175 (rank=0.0156, pen=7.2019, g=0.01) | Val NDCG@10 0.019799 | NDCG@20 0.023346 | Recall@20 0.048967 
+[2026-12-14 05:01:03]   [LightCCF seed43] Ep 242/300 (3.8s, total 954s) | Loss 7.2172 (rank=0.0154, pen=7.2018, g=0.01) | Val NDCG@10 0.019778 | NDCG@20 0.023343 | Recall@20 0.048892 
+[2026-12-14 05:01:07]   [LightCCF seed43] Ep 243/300 (3.8s, total 958s) | Loss 7.2170 (rank=0.0152, pen=7.2018, g=0.01) | Val NDCG@10 0.019744 | NDCG@20 0.023280 | Recall@20 0.048678 
+[2026-12-14 05:01:11]   [LightCCF seed43] Ep 244/300 (3.8s, total 961s) | Loss 7.2167 (rank=0.0150, pen=7.2018, g=0.01) | Val NDCG@10 0.019748 | NDCG@20 0.023281 | Recall@20 0.048706 
+[2026-12-14 05:01:15]   [LightCCF seed43] Ep 245/300 (3.8s, total 965s) | Loss 7.2165 (rank=0.0147, pen=7.2017, g=0.01) | Val NDCG@10 0.019733 | NDCG@20 0.023263 | Recall@20 0.048641 
+[2026-12-14 05:01:19]   [LightCCF seed43] Ep 246/300 (3.8s, total 969s) | Loss 7.2162 (rank=0.0146, pen=7.2016, g=0.01) | Val NDCG@10 0.019706 | NDCG@20 0.023210 | Recall@20 0.048482 
+[2026-12-14 05:01:23]   [LightCCF seed43] Ep 247/300 (3.8s, total 973s) | Loss 7.2160 (rank=0.0144, pen=7.2016, g=0.01) | Val NDCG@10 0.019713 | NDCG@20 0.023216 | Recall@20 0.048445 
+[2026-12-14 05:01:27]   [LightCCF seed43] Ep 248/300 (3.8s, total 977s) | Loss 7.2158 (rank=0.0142, pen=7.2016, g=0.01) | Val NDCG@10 0.019704 | NDCG@20 0.023233 | Recall@20 0.048566 
+[2026-12-14 05:01:31]   [LightCCF seed43] Ep 249/300 (3.8s, total 981s) | Loss 7.2156 (rank=0.0141, pen=7.2015, g=0.01) | Val NDCG@10 0.019684 | NDCG@20 0.023198 | Recall@20 0.048566 
+[2026-12-14 05:01:34]   [LightCCF seed43] Ep 250/300 (3.8s, total 985s) | Loss 7.2153 (rank=0.0139, pen=7.2015, g=0.01) | Val NDCG@10 0.019675 | NDCG@20 0.023194 | Recall@20 0.048557 
+[2026-12-14 05:01:38]   [LightCCF seed43] Ep 251/300 (3.8s, total 989s) | Loss 7.2151 (rank=0.0136, pen=7.2014, g=0.01) | Val NDCG@10 0.019680 | NDCG@20 0.023192 | Recall@20 0.048529 
+[2026-12-14 05:01:42]   [LightCCF seed43] Ep 252/300 (3.8s, total 993s) | Loss 7.2149 (rank=0.0135, pen=7.2014, g=0.01) | Val NDCG@10 0.019676 | NDCG@20 0.023227 | Recall@20 0.048603 
+[2026-12-14 05:01:46]   [LightCCF seed43] Ep 253/300 (3.8s, total 997s) | Loss 7.2147 (rank=0.0133, pen=7.2014, g=0.01) | Val NDCG@10 0.019652 | NDCG@20 0.023182 | Recall@20 0.048519 
+[2026-12-14 05:01:50]   [LightCCF seed43] Ep 254/300 (3.8s, total 1001s) | Loss 7.2145 (rank=0.0133, pen=7.2013, g=0.01) | Val NDCG@10 0.019649 | NDCG@20 0.023163 | Recall@20 0.048417 
+[2026-12-14 05:01:54]   [LightCCF seed43] Ep 255/300 (3.8s, total 1005s) | Loss 7.2143 (rank=0.0131, pen=7.2012, g=0.01) | Val NDCG@10 0.019645 | NDCG@20 0.023180 | Recall@20 0.048501 
+[2026-12-14 05:01:58]   [LightCCF seed43] Ep 256/300 (3.8s, total 1008s) | Loss 7.2141 (rank=0.0129, pen=7.2012, g=0.01) | Val NDCG@10 0.019651 | NDCG@20 0.023178 | Recall@20 0.048473 
+[2026-12-14 05:02:02]   [LightCCF seed43] Ep 257/300 (3.8s, total 1012s) | Loss 7.2139 (rank=0.0126, pen=7.2013, g=0.01) | Val NDCG@10 0.019612 | NDCG@20 0.023171 | Recall@20 0.048482 
+[2026-12-14 05:02:06]   [LightCCF seed43] Ep 258/300 (3.8s, total 1016s) | Loss 7.2137 (rank=0.0125, pen=7.2011, g=0.01) | Val NDCG@10 0.019610 | NDCG@20 0.023144 | Recall@20 0.048389 
+[2026-12-14 05:02:10]   [LightCCF seed43] Ep 259/300 (4.0s, total 1020s) | Loss 7.2134 (rank=0.0123, pen=7.2011, g=0.01) | Val NDCG@10 0.019629 | NDCG@20 0.023142 | Recall@20 0.048445 
+[2026-12-14 05:02:14]   [LightCCF seed43] Ep 260/300 (3.8s, total 1024s) | Loss 7.2133 (rank=0.0122, pen=7.2011, g=0.01) | Val NDCG@10 0.019602 | NDCG@20 0.023131 | Recall@20 0.048510 
+[2026-12-14 05:02:18]   [LightCCF seed43] Ep 261/300 (3.8s, total 1028s) | Loss 7.2131 (rank=0.0121, pen=7.2010, g=0.01) | Val NDCG@10 0.019561 | NDCG@20 0.023117 | Recall@20 0.048417 
+[2026-12-14 05:02:22]   [LightCCF seed43] Ep 262/300 (3.8s, total 1032s) | Loss 7.2130 (rank=0.0120, pen=7.2010, g=0.01) | Val NDCG@10 0.019566 | NDCG@20 0.023099 | Recall@20 0.048379 
+[2026-12-14 05:02:25]   [LightCCF seed43] Ep 263/300 (3.8s, total 1036s) | Loss 7.2127 (rank=0.0118, pen=7.2009, g=0.01) | Val NDCG@10 0.019560 | NDCG@20 0.023108 | Recall@20 0.048426 
+[2026-12-14 05:02:29]   [LightCCF seed43] Ep 264/300 (3.8s, total 1040s) | Loss 7.2126 (rank=0.0117, pen=7.2009, g=0.01) | Val NDCG@10 0.019544 | NDCG@20 0.023086 | Recall@20 0.048305 
+[2026-12-14 05:02:33]   [LightCCF seed43] Ep 265/300 (3.8s, total 1044s) | Loss 7.2124 (rank=0.0116, pen=7.2008, g=0.01) | Val NDCG@10 0.019573 | NDCG@20 0.023094 | Recall@20 0.048295 
+[2026-12-14 05:02:37]   [LightCCF seed43] Ep 266/300 (3.8s, total 1048s) | Loss 7.2123 (rank=0.0114, pen=7.2008, g=0.01) | Val NDCG@10 0.019578 | NDCG@20 0.023111 | Recall@20 0.048333 
+[2026-12-14 05:02:41]   [LightCCF seed43] Ep 267/300 (3.8s, total 1052s) | Loss 7.2121 (rank=0.0114, pen=7.2008, g=0.01) | Val NDCG@10 0.019558 | NDCG@20 0.023068 | Recall@20 0.048314 
+[2026-12-14 05:02:45]   [LightCCF seed43] Ep 268/300 (3.8s, total 1055s) | Loss 7.2120 (rank=0.0112, pen=7.2008, g=0.01) | Val NDCG@10 0.019501 | NDCG@20 0.023020 | Recall@20 0.048128 
+[2026-12-14 05:02:49]   [LightCCF seed43] Ep 269/300 (3.8s, total 1059s) | Loss 7.2118 (rank=0.0111, pen=7.2008, g=0.01) | Val NDCG@10 0.019553 | NDCG@20 0.023038 | Recall@20 0.048156 
+[2026-12-14 05:02:53]   [LightCCF seed43] Ep 270/300 (3.8s, total 1063s) | Loss 7.2117 (rank=0.0110, pen=7.2007, g=0.01) | Val NDCG@10 0.019554 | NDCG@20 0.023038 | Recall@20 0.048184 
+[2026-12-14 05:02:57]   [LightCCF seed43] Ep 271/300 (3.8s, total 1067s) | Loss 7.2115 (rank=0.0108, pen=7.2006, g=0.01) | Val NDCG@10 0.019456 | NDCG@20 0.023020 | Recall@20 0.048295 
+[2026-12-14 05:03:01]   [LightCCF seed43] Ep 272/300 (3.8s, total 1071s) | Loss 7.2113 (rank=0.0107, pen=7.2006, g=0.01) | Val NDCG@10 0.019457 | NDCG@20 0.023019 | Recall@20 0.048351 
+[2026-12-14 05:03:04]   [LightCCF seed43] Ep 273/300 (3.8s, total 1075s) | Loss 7.2112 (rank=0.0106, pen=7.2006, g=0.01) | Val NDCG@10 0.019452 | NDCG@20 0.022988 | Recall@20 0.048230 
+[2026-12-14 05:03:08]   [LightCCF seed43] Ep 274/300 (3.8s, total 1079s) | Loss 7.2111 (rank=0.0106, pen=7.2005, g=0.01) | Val NDCG@10 0.019456 | NDCG@20 0.022995 | Recall@20 0.048156 
+[2026-12-14 05:03:12]   [LightCCF seed43] Ep 275/300 (3.8s, total 1083s) | Loss 7.2108 (rank=0.0103, pen=7.2005, g=0.01) | Val NDCG@10 0.019412 | NDCG@20 0.022978 | Recall@20 0.048212 
+[2026-12-14 05:03:16]   [LightCCF seed43] Ep 276/300 (3.8s, total 1087s) | Loss 7.2107 (rank=0.0103, pen=7.2004, g=0.01) | Val NDCG@10 0.019486 | NDCG@20 0.022986 | Recall@20 0.048044 
+[2026-12-14 05:03:20]   [LightCCF seed43] Ep 277/300 (4.0s, total 1091s) | Loss 7.2106 (rank=0.0102, pen=7.2004, g=0.01) | Val NDCG@10 0.019512 | NDCG@20 0.023004 | Recall@20 0.048072 
+[2026-12-14 05:03:24]   [LightCCF seed43] Ep 278/300 (3.8s, total 1095s) | Loss 7.2105 (rank=0.0101, pen=7.2004, g=0.01) | Val NDCG@10 0.019470 | NDCG@20 0.022998 | Recall@20 0.048128 
+[2026-12-14 05:03:28]   [LightCCF seed43] Ep 279/300 (3.8s, total 1099s) | Loss 7.2104 (rank=0.0100, pen=7.2003, g=0.01) | Val NDCG@10 0.019443 | NDCG@20 0.022919 | Recall@20 0.047978 
+[2026-12-14 05:03:32]   [LightCCF seed43] Ep 280/300 (3.8s, total 1103s) | Loss 7.2102 (rank=0.0099, pen=7.2003, g=0.01) | Val NDCG@10 0.019449 | NDCG@20 0.022932 | Recall@20 0.047932 
+[2026-12-14 05:03:36]   [LightCCF seed43] Ep 281/300 (3.8s, total 1106s) | Loss 7.2100 (rank=0.0098, pen=7.2002, g=0.01) | Val NDCG@10 0.019471 | NDCG@20 0.022956 | Recall@20 0.047969 
+[2026-12-14 05:03:40]   [LightCCF seed43] Ep 282/300 (3.8s, total 1110s) | Loss 7.2100 (rank=0.0097, pen=7.2002, g=0.01) | Val NDCG@10 0.019454 | NDCG@20 0.022933 | Recall@20 0.047950 
+[2026-12-14 05:03:44]   [LightCCF seed43] Ep 283/300 (3.8s, total 1114s) | Loss 7.2099 (rank=0.0097, pen=7.2002, g=0.01) | Val NDCG@10 0.019448 | NDCG@20 0.022923 | Recall@20 0.047922 
+[2026-12-14 05:03:48]   [LightCCF seed43] Ep 284/300 (3.8s, total 1118s) | Loss 7.2097 (rank=0.0096, pen=7.2002, g=0.01) | Val NDCG@10 0.019453 | NDCG@20 0.022898 | Recall@20 0.047876 
+[2026-12-14 05:03:52]   [LightCCF seed43] Ep 285/300 (3.8s, total 1122s) | Loss 7.2096 (rank=0.0095, pen=7.2001, g=0.01) | Val NDCG@10 0.019440 | NDCG@20 0.022899 | Recall@20 0.047848 
+[2026-12-14 05:03:55]   [LightCCF seed43] Ep 286/300 (3.8s, total 1126s) | Loss 7.2095 (rank=0.0094, pen=7.2001, g=0.01) | Val NDCG@10 0.019458 | NDCG@20 0.022900 | Recall@20 0.047838 
+[2026-12-14 05:03:59]   [LightCCF seed43] Ep 287/300 (3.8s, total 1130s) | Loss 7.2094 (rank=0.0093, pen=7.2000, g=0.01) | Val NDCG@10 0.019442 | NDCG@20 0.022879 | Recall@20 0.047820 
+[2026-12-14 05:04:03]   [LightCCF seed43] Ep 288/300 (3.8s, total 1134s) | Loss 7.2092 (rank=0.0092, pen=7.2000, g=0.01) | Val NDCG@10 0.019411 | NDCG@20 0.022880 | Recall@20 0.047848 
+[2026-12-14 05:04:07]   [LightCCF seed43] Ep 289/300 (3.8s, total 1138s) | Loss 7.2091 (rank=0.0092, pen=7.2000, g=0.01) | Val NDCG@10 0.019440 | NDCG@20 0.022873 | Recall@20 0.047764 
+[2026-12-14 05:04:11]   [LightCCF seed43] Ep 290/300 (3.8s, total 1142s) | Loss 7.2090 (rank=0.0091, pen=7.1999, g=0.01) | Val NDCG@10 0.019445 | NDCG@20 0.022885 | Recall@20 0.047745 
+[2026-12-14 05:04:15]   [LightCCF seed43] Ep 291/300 (3.8s, total 1146s) | Loss 7.2089 (rank=0.0090, pen=7.1999, g=0.01) | Val NDCG@10 0.019384 | NDCG@20 0.022876 | Recall@20 0.047866 
+[2026-12-14 05:04:19]   [LightCCF seed43] Ep 292/300 (3.8s, total 1150s) | Loss 7.2087 (rank=0.0088, pen=7.1998, g=0.01) | Val NDCG@10 0.019387 | NDCG@20 0.022848 | Recall@20 0.047801 
+[2026-12-14 05:04:23]   [LightCCF seed43] Ep 293/300 (3.8s, total 1153s) | Loss 7.2086 (rank=0.0087, pen=7.1999, g=0.01) | Val NDCG@10 0.019399 | NDCG@20 0.022861 | Recall@20 0.047866 
+[2026-12-14 05:04:27]   [LightCCF seed43] Ep 294/300 (3.8s, total 1157s) | Loss 7.2086 (rank=0.0087, pen=7.1998, g=0.01) | Val NDCG@10 0.019428 | NDCG@20 0.022807 | Recall@20 0.047652 
+[2026-12-14 05:04:31]   [LightCCF seed43] Ep 295/300 (4.0s, total 1161s) | Loss 7.2084 (rank=0.0087, pen=7.1997, g=0.01) | Val NDCG@10 0.019382 | NDCG@20 0.022812 | Recall@20 0.047680 
+[2026-12-14 05:04:35]   [LightCCF seed43] Ep 296/300 (3.8s, total 1165s) | Loss 7.2083 (rank=0.0086, pen=7.1997, g=0.01) | Val NDCG@10 0.019397 | NDCG@20 0.022833 | Recall@20 0.047699 
+[2026-12-14 05:04:39]   [LightCCF seed43] Ep 297/300 (3.8s, total 1169s) | Loss 7.2082 (rank=0.0085, pen=7.1997, g=0.01) | Val NDCG@10 0.019378 | NDCG@20 0.022784 | Recall@20 0.047605 
+[2026-12-14 05:04:43]   [LightCCF seed43] Ep 298/300 (3.8s, total 1173s) | Loss 7.2080 (rank=0.0084, pen=7.1996, g=0.01) | Val NDCG@10 0.019377 | NDCG@20 0.022799 | Recall@20 0.047605 
+[2026-12-14 05:04:47]   [LightCCF seed43] Ep 299/300 (3.8s, total 1177s) | Loss 7.2080 (rank=0.0083, pen=7.1997, g=0.01) | Val NDCG@10 0.019385 | NDCG@20 0.022793 | Recall@20 0.047680 
+[2026-12-14 05:04:50]   [LightCCF seed43] Ep 300/300 (3.8s, total 1181s) | Loss 7.2079 (rank=0.0083, pen=7.1996, g=0.01) | Val NDCG@10 0.019380 | NDCG@20 0.022828 | Recall@20 0.047587 
+[2026-12-14 05:04:52] FINISHED | best_epoch=94 | train_seconds=1181.1s | peak_vram=863.8MB
+[2026-12-14 05:04:52] --- Final VAL Stratified Metrics ---
+[2026-12-14 05:04:52]   [n_u==1   ] n=  6657 | NDCG@10=0.02012 | NDCG@20=0.02384 | Recall@10=0.03530 | Recall@20=0.05017 | Cov@20=0.2363 | PopOverlap@20=0.1239
+[2026-12-14 05:04:52]   [n_u==2   ] n= 20297 | NDCG@10=0.02277 | NDCG@20=0.02671 | Recall@10=0.04060 | Recall@20=0.05622 | Cov@20=0.2950 | PopOverlap@20=0.1268
+[2026-12-14 05:04:52]   [n_u<=2   ] n= 26954 | NDCG@10=0.02212 | NDCG@20=0.02600 | Recall@10=0.03929 | Recall@20=0.05472 | Cov@20=0.3653 | PopOverlap@20=0.1261
+[2026-12-14 05:04:52]   [3<=n_u<=5] n= 54534 | NDCG@10=0.02484 | NDCG@20=0.02918 | Recall@10=0.04346 | Recall@20=0.06077 | Cov@20=0.3620 | PopOverlap@20=0.1262
+[2026-12-14 05:04:52]   [n_u>5    ] n= 25727 | NDCG@10=0.01719 | NDCG@20=0.02081 | Recall@10=0.03160 | Recall@20=0.04598 | Cov@20=0.2419 | PopOverlap@20=0.1161
+[2026-12-14 05:04:52]   [all      ] n=107215 | NDCG@10=0.02232 | NDCG@20=0.02637 | Recall@10=0.03957 | Recall@20=0.05570 | Cov@20=0.4932 | PopOverlap@20=0.1238
+[2026-12-14 05:04:52] --- Final TEST Stratified Metrics ---
+[2026-12-14 05:04:52]   [n_u==1   ] n=  6653 | NDCG@10=0.01555 | NDCG@20=0.01812 | Recall@10=0.02796 | Recall@20=0.03818 | Cov@20=0.2365 | PopOverlap@20=0.1236
+[2026-12-14 05:04:52]   [n_u==2   ] n= 20285 | NDCG@10=0.01712 | NDCG@20=0.02028 | Recall@10=0.03160 | Recall@20=0.04417 | Cov@20=0.2952 | PopOverlap@20=0.1265
+[2026-12-14 05:04:52]   [n_u<=2   ] n= 26938 | NDCG@10=0.01673 | NDCG@20=0.01974 | Recall@10=0.03070 | Recall@20=0.04269 | Cov@20=0.3656 | PopOverlap@20=0.1258
+[2026-12-14 05:04:52]   [3<=n_u<=5] n= 54491 | NDCG@10=0.01818 | NDCG@20=0.02172 | Recall@10=0.03237 | Recall@20=0.04639 | Cov@20=0.3625 | PopOverlap@20=0.1259
+[2026-12-14 05:04:52]   [n_u>5    ] n= 25658 | NDCG@10=0.01454 | NDCG@20=0.01761 | Recall@10=0.02670 | Recall@20=0.03894 | Cov@20=0.2422 | PopOverlap@20=0.1161
+[2026-12-14 05:04:52]   [all      ] n=107087 | NDCG@10=0.01695 | NDCG@20=0.02024 | Recall@10=0.03059 | Recall@20=0.04367 | Cov@20=0.4936 | PopOverlap@20=0.1235

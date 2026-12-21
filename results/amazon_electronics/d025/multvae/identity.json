@@ -1,0 +1,44 @@
+{
+  "version": 4,
+  "protocol": [
+    "amazon_electronics",
+    0.25,
+    42,
+    124895,
+    44843,
+    "c94fbcdd9dc5452eaebef3f55451330b32b7f16479dfef636682030267e502fa"
+  ],
+  "model": "multvae",
+  "grid": [
+    {
+      "latent_dim": 64,
+      "hidden_dim": 256,
+      "input_dropout": 0.5,
+      "anneal_cap": 0.2,
+      "learning_rate": 0.001
+    },
+    {
+      "latent_dim": 64,
+      "hidden_dim": 256,
+      "input_dropout": 0.3,
+      "anneal_cap": 0.1,
+      "learning_rate": 0.001
+    },
+    {
+      "latent_dim": 64,
+      "hidden_dim": 256,
+      "input_dropout": 0.5,
+      "anneal_cap": 0.5,
+      "learning_rate": 0.0005
+    }
+  ],
+  "dim": 64,
+  "tuning_seed": 42,
+  "training": {
+    "epochs": 300,
+    "batch_size": 8192,
+    "patience": 0,
+    "eval_every": 1,
+    "eval_batch_size": 2048
+  }
+}
