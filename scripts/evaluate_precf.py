@@ -22,6 +22,7 @@ from common import (
     load_protocol,
     per_user_ndcg20,
     read_json,
+    rel_path,
     write_json,
 )
 from validate_precf import grid, paired_ci
@@ -79,7 +80,7 @@ def score_and_save(
             val_eval,
             test_eval,
             mostpop,
-            {"seed": seed, "base": str(base / f"seed{seed}")},
+            {"seed": seed, "base": rel_path(base / f"seed{seed}")},
         )
         write_json(run / "completed.json", summary)
         print(
@@ -110,7 +111,7 @@ def main(argv: list[str] | None = None) -> None:
         "config": asdict(config),
         "val_ndcg20_seed_mean": float(mean[best]),
         "backbone_val_ndcg20": float(mean[0]),
-        "base": str(args.base),
+        "base": rel_path(args.base),
         "seeds": args.seeds,
         "rule": "argmax of seed-averaged NDCG@20 on all validation users",
     }

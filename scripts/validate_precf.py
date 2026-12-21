@@ -19,6 +19,7 @@ from common import (
     load_protocol,
     load_yaml,
     per_user_ndcg20,
+    rel_path,
     write_json,
 )
 
@@ -152,7 +153,7 @@ def main(argv: list[str] | None = None) -> None:
     report = {
         "dataset": args.dataset,
         "density": density,
-        "base": str(args.base),
+        "base": rel_path(args.base),
         "seeds": args.seeds,
         "picked": {k: [vars(configs[c - 1]) for c in v] for k, v in picked.items()},
         "strata": {},

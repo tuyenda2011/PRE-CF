@@ -12,6 +12,7 @@ from common import (
     finalize_predictions,
     load_protocol,
     read_json,
+    rel_path,
     write_json,
 )
 
@@ -89,7 +90,7 @@ def main(argv: list[str] | None = None) -> None:
                 for g in GROUPS
                 if g in runs[0]["test_strata"] and runs[0]["test_strata"][g]["n_users"] > 0
             }
-            table[name]["source"] = str(rdir)
+            table[name]["source"] = rel_path(rdir)
 
         label = f"{args.dataset} {int(density * 100)}%"
         report[label] = table

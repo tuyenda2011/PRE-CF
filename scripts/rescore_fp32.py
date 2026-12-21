@@ -14,6 +14,7 @@ from common import (
     load_protocol,
     per_user_ndcg20,
     read_json,
+    rel_path,
     write_json,
 )
 from validate_precf import paired_ci
@@ -107,7 +108,7 @@ def main(argv: list[str] | None = None) -> None:
         print(f"  {name:20s} test NDCG@20 bf16 {shift[name][0]:.5f} -> fp32 {shift[name][1]:.5f}", flush=True)
 
     degrees = protocol.user_train_degrees[np.asarray(test_eval.eval_users)]
-    report = {"runs": [str(p) for p in args.runs], "bf16_to_fp32": shift, "test": {}}
+    report = {"runs": [rel_path(p) for p in args.runs], "bf16_to_fp32": shift, "test": {}}
     for stratum, mask_fn in STRATA_DEFINITIONS:
         m = mask_fn(degrees)
         if not m.any():

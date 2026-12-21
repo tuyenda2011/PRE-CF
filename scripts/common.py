@@ -56,6 +56,15 @@ def run_root(results_dir: Path, dataset: str, density: float) -> Path:
     return Path(results_dir) / dataset / density_tag(density)
 
 
+def rel_path(path: Path) -> str:
+    """Portable POSIX path relative to the repository root when possible."""
+    resolved = Path(path).resolve()
+    try:
+        return resolved.relative_to(ROOT).as_posix()
+    except ValueError:
+        return Path(path).as_posix()
+
+
 def load_protocol(dataset: str, density: float, density_seed: int = 42) -> DensityProtocol:
     split = load_dataset_split(dataset_dir(dataset), name=dataset)
     return prepare_density_protocol(split, density=density, density_seed=density_seed)

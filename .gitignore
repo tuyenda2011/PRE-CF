@@ -5,6 +5,9 @@ __pycache__/
 dist/
 build/
 data/raw*/
-results/
+# Keep experiment logs/JSON/CSV/tables in Git, ignore heavy binaries
+*.pt
+*.npy
+*.npz
 logs/
 .DS_Store
