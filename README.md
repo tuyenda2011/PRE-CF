@@ -47,7 +47,7 @@ configs/
   datasets.yaml       dataset settings (reference only)
 data/                 processed train / validation / test splits
 docs/                 architecture figure
-results/              paper logs, JSON metrics, summary tables and figures (heavy binaries excluded)
+results/              paper logs, checkpoints, validation grids, metrics, summary tables and figures
 src/
   data/               data loading, density subsampling, zero-diagonal item graph
   models/
@@ -260,4 +260,4 @@ The tables are written to `results/summary/<dataset>/tables.md` and `results/sum
 
 ## Pre-computed results
 
-The `results/` directory includes the full logs, per-seed JSON metrics, frozen PRE-CF/ablation settings, float32 rescore reports, summary tables, and paper figures/LaTeX tables (`results/summary/paper/`) from the paper runs. Large binary artifacts (`*.pt`, `*.npy`, `*.npz`) are excluded by `.gitignore`. You can rebuild the summary tables directly from the included JSON files using Step 5 above, or pass `--results-dir <other_dir>` to `run_pipeline.py` to run fresh experiments without overwriting the paper results.
+The `results/` directory includes the full logs, best model checkpoints (`best.pt`), PRE-CF validation grids (`validation.npz`), per-seed JSON metrics, frozen PRE-CF/ablation settings, float32 rescore reports, summary tables, and paper figures/LaTeX tables (`results/summary/paper/`) from the paper runs. Regenerable `*.npy` prediction caches are excluded by `.gitignore`. You can rebuild the summary tables directly from the included JSON files using Step 5 above, or pass `--results-dir <other_dir>` to `run_pipeline.py` to run fresh experiments without overwriting the paper results.

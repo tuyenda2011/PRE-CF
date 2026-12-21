@@ -5,9 +5,7 @@ __pycache__/
 dist/
 build/
 data/raw*/
-# Keep experiment logs/JSON/CSV/tables in Git, ignore heavy binaries
-*.pt
+# Keep experiment logs/JSON/CSV/tables/checkpoints/validation.npz in Git; ignore cached MostPop .npy arrays
 *.npy
-*.npz
 logs/
 .DS_Store
